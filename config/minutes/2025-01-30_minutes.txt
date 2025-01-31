@@ -1,0 +1,91 @@
+Project: Group Project 16
+Meeting: Weekly Project Meeting 
+Persons present: All project members
+Place and date of meeting: LL-G3, Thursday, 30th January 2025
+Author: Yasir Saleem
+Version: 1.0
+Circulation list: 
+- ewb5: Ewan Begley
+- ard38: Artem Diakov	
+- kyh15: Kye Howard
+- kas149: Kacper Szymanczyk	
+- thn29: Thomas Newcombe
+- ray13: Ranithu Yamasinghege
+- kes36: Kenu Sumanasiri	
+- ryd15: Ryan Dunn
+- yss1 : Yasir Saleem (Team Coach)
+
+Matters arising from previous meetings 
+======================================
+
+Report from review meeting
+--------------------------
+NONE
+
+Other matters
+-------------
+NONE
+
+New business 
+============
+
+Retrospective
+-------------
+NONE
+
+Sprint planning
+---------------
+1.	Sprint goal defined.
+To read QA documents ready for the first development sprint and start learning technologies
+Action: All
+
+2.	User backlog epics broken down into new stories: 
+NONE
+
+3.	Agile planning game undertaken to size new stories.
+NONE
+
+4.	Sprint Backlog stories defined. 
+Spike-work Story SWS1 JavaFX worksop
+Action: All
+
+Process story PS1: Read SE.QA.1 (QA plan) and SE.QA.2 (doc standards)
+Action: kes36, kas149
+
+PS2: Read SE.QA.3 (PM standards)
+Action: ard38
+
+PS3: Read SE.QA.4 (UI prototype standards)
+Action: thn29, kyh15
+
+PS4: Read SE.QA.7 (sprint review standards)
+Action: ray13, ewb5
+
+PS5: Read SE.QA.8 (QA standards)
+Action: ryd15
+
+PS6: Watch UI prototyping video on Blackboard (all)
+Action: All
+
+5.	Product Backlog refined.
+NONE
+
+Blogs and planning spreadsheet
+------------------------------
+NONE
+
+Other new business
+------------------
+6.	Arrange Review meeting location and time
+Action: kes36
+
+7.	Upload meeting minutes at GitLab
+Action: kes36
+
+8.	Add stories in GitLab Sprint Backlog for each and identify those responsible
+For each GitLab story add to the In progress list: add title (with above ID), description, who is assigned (may need to use @uid in the description if multiple assignees not allowed in our free version)
+Action: 
+
+AOB 
+===
+NONE	
