@@ -1,0 +1,43 @@
+Project: Group Project 16
+Meeting: Weekly Review Meeting 
+Persons present: All project members
+Place and date of meeting: Hugh Owen Library Group Room 8, Wednesday 5th Feburary
+Author: Kenu Sumanasiri
+Version: 1.0
+Circulation list: 
+- ewb5: Ewan Begley
+- ard38: Artem Diakov	
+- kyh15: Kye Howard
+- kas149: Kacper Szymanczyk	
+- thn29: Thomas Newcombe
+- ray13: Ranithu Yamasinghege
+- kes36: Kenu Sumanasiri	
+- ryd15: Ryan Dunn
+
+
+Stories covered by review and their review status
+================================================
+
+Story DS2: Document story checklist (if appropriate)
+======================================
+See Appendix A of SE.QA.07. 
+
+Story DS1: User interface checklist (if appropriate)
+==========================================
+See Appendix B of SE.QA.07.
+
+
+Story DS2: Design specification checklist (if appropriate)
+===========================================================
+See Appendix C1 or C2 of SE.QA.07 for the checklist questions.
+Add the relevant questions and answers here.
+
+Story DS3: Test specification checklist (if appropriate)
+=========================================================
+See Appendix D of SE.QS.07.
+
+Story US4: Software verification checklist (if appropriate)
+=============================================================
+AOB 
+===
+NONE
