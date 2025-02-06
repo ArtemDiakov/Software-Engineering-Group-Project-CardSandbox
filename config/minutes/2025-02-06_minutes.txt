@@ -1,0 +1,145 @@
+Project: Group Project 16
+Meeting: Weekly Project Meeting 
+Persons present: All project members except ewb5(Ill), ryd15
+Place and date of meeting: LL-G3, Thursday, 6th February 2025
+Author: Kenu Sumanasiri
+Version: 1.0
+Circulation list:
+- ard38: Artem Diakov	
+- kyh15: Kye Howard
+- kas149: Kacper Szymanczyk	
+- thn29: Thomas Newcombe
+- ray13: Ranithu Yamasinghege
+- kes36: Kenu Sumanasiri	
+- ryd15: Ryan Dunn
+- yss1 : Yasir Saleem (Team Coach)
+
+Matters arising from previous meetings 
+======================================
+
+Report from review meeting
+--------------------------
+1. Add summary of review minute outcomes here
+
+Spike-work Story SWS1 JavaFX worksop
+Action: All, 
+Status: Done
+
+Process story PS1: Read SE.QA.1 (QA plan) and SE.QA.2 (doc standards)
+Action: kes36, kas149
+Status: Don
+
+PS2: Read SE.QA.3 (PM standards)
+Action: ard38
+Status: Done
+
+PS3: Read SE.QA.4 (UI prototype standards)
+Action: thn29, kyh15
+Status: Done
+
+PS4: Read SE.QA.7 (sprint review standards)
+Action: ray13, ewb5
+Status: Done
+
+PS5: Read SE.QA.8 (QA standards)
+Action: ryd15
+Status: Rolled Over
+
+PS6: Watch UI prototyping video on Blackboard (all)
+Action: All
+Status: Done
+
+2. Note changes made to GitLab lists, e.g. moves to Completed
+
+Other matters
+-------------
+3. Arrange Review meeting location and time
+Action: kes36
+Status: Done
+
+4. Upload meeting minutes at GitLab
+Action: kes36
+Status: Rolled Over
+
+5. Add stories in GitLab Sprint Backlog for each and identify those responsible
+For each GitLab story add to the In progress list: add title (with above ID), description, who is assigned (may need to use @uid in the description if multiple assignees not allowed in our free version)
+Action: kas149
+Status: Rolled Over
+
+6. Decide on QA manger and deputy QA manager
+They are kes36, kas149
+Action: Done
+
+New business 
+============
+
+Retrospective
+-------------
+Need to look at this
+
+Sprint planning
+---------------
+7.	Sprint goal defined.
+Decide what this is: Starting and working on the UI Prototype. 
+Action: All
+
+8.	User backlog epics broken down into new stories: 
+DS1: UI prototype. Broken down into multiple stories as follows:
+DS1.1 Create a UI that displays the option to define the number of decks on the table and display
+DS1.2 Display the option to define number of Jokers allowed in each card deck
+DS1.3 Display the option to define the image used for the cards
+DS1.4 Display the option to define the image used for the table background
+DS1.5 Display the option to chose what deck to shuffle
+DS1.6 Display the movement of cards on the table
+DS1.7 Display the repositioning of cards within a pack
+DS1.8 Display the ability to move a players card around the table
+DS1.9 Display the user being able to flip cards over on the table
+DS1.10 Display the user being able to select a group of cards to flip over
+DS1.11 Display the user being able to temporarily show the face of their cards
+DS1.12 Display the user being able to save their layout config
+DS1.13 Display the ability to deal out a previously saved layout
+DS1.14 Display the ability for a user to rotate the cards to any 2D Orientation
+DS1.15 Display the ability to record a game
+DS1.16 Display the ability to auto play a previously recorded game
+DS1.17 Display the ability to enable a snap to grid setting that allows the cards to be snapped to a grid
+DS1.18 Display the ability to turn on sound effects setting
+
+
+9.	Agile planning game undertaken to size new stories.
+Will start this next week.
+
+10.	Sprint Backlog stories defined. 
+Pick user stories and create related document sub-stories for DS1
+DS1.1 Create a UI that displays the option to define the number of decks on the table and display
+Action:
+PS5: Read SE.QA.8 (QA standards)
+Action: ryd15
+Add stories in GitLab Sprint Backlog for each and identify those responsible
+For each GitLab story add to the In progress list: add title (with above ID), description, who is assigned (may need to use @uid in the description if multiple assignees not allowed in our free version)
+Action: kas149
+Upload meeting minutes at GitLab
+Action: kes36
+
+
+11.Spike-work stories
+e.g. JUnit, start JavaFX possibly using SceneBuilder for UI in tandem with UI prototype, Maven or Gradle build tools
+SWS2 Experiment with JavaFX
+Action: kes36, thn29
+
+12.	Product Backlog refined.
+Do we need to fix any problems in Product backlog?
+
+Blogs and planning spreadsheet
+------------------------------
+We need to look at the blogs
+
+
+AOB 
+===
+
+kas149 - Update Gitlab stories
+kes36 - Update review minutes from last week
+All - Create folder for blog and create a blog for previous week
+All - Create and Assign Design Stories
+NONE	
+Anything anybody else wants to raise?
