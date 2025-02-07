@@ -3,7 +3,7 @@ Meeting: Weekly Review Meeting
 Persons present: All project members
 Place and date of meeting: Hugh Owen Library Group Room 8, Wednesday 5th Feburary
 Author: Kenu Sumanasiri
-Version: 1.0
+Version: 1.1
 Circulation list: 
 - ewb5: Ewan Begley
 - ard38: Artem Diakov	
@@ -38,6 +38,18 @@ See Appendix D of SE.QS.07.
 
 Story US4: Software verification checklist (if appropriate)
 =============================================================
+
+1. Read QA documents ready for the first development sprint and start learning technologies
+Action: Done
+2. Sprint Backlog stories defined. 
+Spike-work Story SWS1 JavaFX worksop
+Action: Done
+3. Watch UI prototyping video on Blackboard
+Action: Done
+
+
+
+
 AOB 
 ===
 NONE
