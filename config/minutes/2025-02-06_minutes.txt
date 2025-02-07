@@ -3,7 +3,7 @@ Meeting: Weekly Project Meeting
 Persons present: All project members except ewb5(Ill), ryd15
 Place and date of meeting: LL-G3, Thursday, 6th February 2025
 Author: Kenu Sumanasiri
-Version: 1.0
+Version: 1.1
 Circulation list:
 - ard38: Artem Diakov	
 - kyh15: Kye Howard
@@ -27,7 +27,7 @@ Status: Done
 
 Process story PS1: Read SE.QA.1 (QA plan) and SE.QA.2 (doc standards)
 Action: kes36, kas149
-Status: Don
+Status: Done
 
 PS2: Read SE.QA.3 (PM standards)
 Action: ard38
@@ -118,6 +118,8 @@ Add stories in GitLab Sprint Backlog for each and identify those responsible
 For each GitLab story add to the In progress list: add title (with above ID), description, who is assigned (may need to use @uid in the description if multiple assignees not allowed in our free version)
 Action: kas149
 Upload meeting minutes at GitLab
+Action: kes36
+Create skeleton for UI Prototype
 Action: kes36
 
 
