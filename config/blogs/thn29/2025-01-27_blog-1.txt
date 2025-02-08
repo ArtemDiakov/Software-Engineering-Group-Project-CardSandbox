@@ -10,9 +10,9 @@ Completed the JavaFX Workshop
 
 Hours: 2
 
-Action 2: Process story PS4: Read SE.QA.4 (UI Prototype Standards) 
+Action 2: Process story PS3: Read SE.QA.4 (UI Prototype Standards) 
 
-Read the Ui Prototype standards (SE.AQ.3), made notes on it and presented on it in the review meeting
+Read the Ui Prototype standards (SE.QA.4), made notes on it and presented on it in the review meeting
 
 Hours: 2
 
