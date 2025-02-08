@@ -1,0 +1,31 @@
+Author: THN29
+Week: 1 (27/01/25)
+
+Assigned actions
+==============
+
+Action 1: Spike-work Story SWS1 JavaFX Workshop
+
+Completed the JavaFX Workshop
+
+Hours: 2
+
+Action 2: Process story PS4: Read SE.QA.4 (UI Prototype Standards) 
+
+Read the Ui Prototype standards (SE.AQ.3), made notes on it and presented on it in the review meeting
+
+Hours: 2
+
+Action 3: Watch UI prototyping video on Blackboard
+
+watched the aforementioned video
+
+Hours: 1
+
+Other project work
+================
+None
+
+Hours: 0
+
+Total hours: 5
