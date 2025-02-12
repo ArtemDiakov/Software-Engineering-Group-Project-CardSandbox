@@ -3,7 +3,7 @@ Meeting: Weekly Review Meeting
 Persons present: All project members except ryd15
 Place and date of meeting: Hugh Owen Study Room 6, Wednesday 12th of February 2025
 Author: Kenu Sumanasiri
-Version: 1.0
+Version: 1.2
 Circulation list: 
 - ewb5: Ewan Begley(Project Leader)
 - ard38: Artem Diakov	
@@ -53,6 +53,33 @@ Action: Rolled Over
 
 PS5: Read SE.QA.8 (QA standards)
 Action: ryd15
+
+DS1.10 Display the user being able to select a group of cards to flip over
+Action: ewb5
+
+DS1.11 Display the user being able to temporarily show the face of their cards
+Action: ard38
+
+DS1.12 Display the user being able to save their layout config
+Action: kas149
+
+DS1.13 Display the ability to deal out a previously saved layout
+Action: kyh15
+
+DS1.14 Display the ability for a user to rotate the cards to any 2D Orientation
+Action: thn29
+
+DS1.15 Display the ability to record a game
+Action: ray13
+
+DS1.16 Display the ability to auto play a previously recorded game
+Action: thn29
+
+DS1.18 Display the ability to turn on sound effects setting
+Action: kes36
+
+
+
 
 AOB 
 ===
