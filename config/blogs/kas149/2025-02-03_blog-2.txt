@@ -16,10 +16,14 @@ Began working on DS1.4.
 
 Hours: 0.5
 
+Action 3: Created and updated all the gitlab stories assigning the appropriate team member
+
+Hours: 0.5
+
 Other project work
 ================
 Attended extra face-to-face meeting to review, plan and assign new tasks.
 
 Hours 2
 
-Total hours: 3
+Total hours: 3.5
