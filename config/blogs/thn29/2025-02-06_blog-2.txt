@@ -1,0 +1,31 @@
+Author: THN29
+Week: 1 (27/01/25)
+
+Assigned actions
+==============
+
+Action 1: DS1.1 + design of assets
+
+testing the layout of, creating assets for and structuring DS1.1
+
+Hours: 6
+
+Action 2: Ds1.2
+Structuring DS1.2 and creating the relevant assets not included under the first action
+
+Hours:3
+
+Other project work
+================
+Action 3: familiarising with javafx and scenebuilder
+familiarising with javafx, scenebuilder and how to make them work together
+
+Hours: 2
+
+Action 4: creating notes for SE.QA.8
+creating and emailing out notes for seqa8
+
+Hours: 1
+
+Total hours: 12
+
