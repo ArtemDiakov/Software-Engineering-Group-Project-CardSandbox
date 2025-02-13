@@ -1,0 +1,24 @@
+Author: ray13
+Week: 2 (03/02/25)
+
+Assigned actions
+==============
+
+Action 1: DS1.7 Display the repositioning of cards within a pack 
+
+Began working on DS1.7
+
+Hours: 0.5
+
+Action 2: DS1.15 Display the ability to record a game
+
+Began working on DS1.7
+
+Hours: 0.5
+
+Action 3: DS1.16 Display the ability to auto play a previously recorded game
+
+Hours: 0.5
+================
+
+Total hours: 1.5
