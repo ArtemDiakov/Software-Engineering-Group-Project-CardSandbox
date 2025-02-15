@@ -8,17 +8,17 @@ Action 1: DS1.3 Display the option to define the image used for the cards
 
 Began working on DS1.3.
 
-Hours: 0.5
+Hours: 1
 
 Action 2: DS1.4 Display the option to define the image used for the table background.
 
 Began working on DS1.4.
 
-Hours: 0.5
+Hours: 1
 
 Action 3: Created and updated all the gitlab stories assigning the appropriate team member
 
-Hours: 0.5
+Hours: 1
 
 Other project work
 ================
@@ -26,4 +26,4 @@ Attended extra face-to-face meeting to review, plan and assign new tasks.
 
 Hours 2
 
-Total hours: 3.5
+Total hours: 5
