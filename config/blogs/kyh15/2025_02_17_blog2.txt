@@ -5,7 +5,9 @@ Assigned actions
 ==============
 
 Action 1: DS1.8 Display the ability to move a players card around the table
+
 Completed slides
+
 Hours: 2
 
 
