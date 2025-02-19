@@ -3,7 +3,7 @@ Meeting: Weekly Review Meeting
 Persons present: All project members except ryd15
 Place and date of meeting: Home Cafe, Sunday 9th of February 2025
 Author: Kenu Sumanasiri
-Version: 1.2
+Version: 1.3
 Circulation list: 
 - ewb5: Ewan Begley(Project Leader)
 - ard38: Artem Diakov	
@@ -19,25 +19,6 @@ Circulation list:
 Stories covered by review and their review status
 ================================================
 
-Story DS2: Document story checklist (if appropriate)
-======================================
-See Appendix A of SE.QA.07. 
-
-Story DS1: User interface checklist (if appropriate)
-==========================================
-See Appendix B of SE.QA.07.
-
-
-Story DS2: Design specification checklist (if appropriate)
-===========================================================
-See Appendix C1 or C2 of SE.QA.07 for the checklist questions.
-Add the relevant questions and answers here.
-
-Story DS3: Test specification checklist (if appropriate)
-=========================================================
-See Appendix D of SE.QS.07.
-Story US4: Software verification checklist (if appropriate)
-=============================================================
 
 1. Create Skeleton for DS1.1 to DS1.18
 Action: Done
