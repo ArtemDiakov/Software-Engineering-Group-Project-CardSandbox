@@ -24,8 +24,8 @@ Hours: 1
 
 Other project work
 ================
-None
+Action 4: attended review meeting
 
-Hours: 0
+Hours: 2
 
-Total hours: 5
+Total hours: 7
