@@ -11,7 +11,9 @@ Circulation list:
 - kas149: Kacper Szymanczyk	
 - thn29: Thomas Newcombe
 - ray13: Ranithu Yamasinghege
-- kes36: Kenu Sumanasiri(QA Manager)
+- kes36: Kenu Sumanasiri(QA Manager)	
+- ryd15: Ryan Dunn
+- yss1 : Yasir Saleem (Team Coach)
 
 Stories covered by review and their review status
 ================================================
