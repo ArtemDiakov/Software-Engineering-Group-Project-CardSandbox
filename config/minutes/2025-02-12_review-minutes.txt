@@ -24,7 +24,23 @@ Action: Done
 2.Update the product backlog
 Action: Done
 
-DS1.1 & DS1.3-1.9 & DS1.17
+DS1.1 Create a UI that displays the option to define the number of decks on the table and display
+Action: Rolled Over
+DS1.3 Display the option to define the image used for the cards
+Action: Rolled Over
+DS1.4 Display the option to define the image used for the table background
+Action: Rolled Over
+DS1.5 Display the option to chose what deck to shuffle
+Action: Rolled Over
+DS1.6 Display the movement of cards on the table
+Action: Rolled Over
+DS1.7 Display the repositioning of cards within a pack
+Action: Rolled Over
+DS1.8 Display the ability to move a players card around the table
+Action: Rolled Over
+DS1.9 Display the user being able to flip cards over on the table
+Action: Rolled Over
+DS1.17 Display the ability to enable a snap to grid setting that allows the cards to be snapped to a grid
 Action: Rolled Over
 
 DS1.2 Display the option to define number of Jokers allowed in each card deck
