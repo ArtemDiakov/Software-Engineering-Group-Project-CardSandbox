@@ -98,25 +98,7 @@ Decide what this is: Finish working on UI Prototype.
 Action: All
 
 8.	User backlog epics broken down into new stories: 
-DS1: UI prototype. Broken down into multiple stories as follows:
-DS1.1 Create a UI that displays the option to define the number of decks on the table and display
-DS1.2 Display the option to define number of Jokers allowed in each card deck
-DS1.3 Display the option to define the image used for the cards
-DS1.4 Display the option to define the image used for the table background
-DS1.5 Display the option to chose what deck to shuffle
-DS1.6 Display the movement of cards on the table
-DS1.7 Display the repositioning of cards within a pack
-DS1.8 Display the ability to move a players card around the table
-DS1.9 Display the user being able to flip cards over on the table
-DS1.10 Display the user being able to select a group of cards to flip over
-DS1.11 Display the user being able to temporarily show the face of their cards
-DS1.12 Display the user being able to save their layout config
-DS1.13 Display the ability to deal out a previously saved layout
-DS1.14 Display the ability for a user to rotate the cards to any 2D Orientation
-DS1.15 Display the ability to record a game
-DS1.16 Display the ability to auto play a previously recorded game
-DS1.17 Display the ability to enable a snap to grid setting that allows the cards to be snapped to a grid
-DS1.18 Display the ability to turn on sound effects setting
+NONE
 
 
 9.	Agile planning game undertaken to size new stories.
