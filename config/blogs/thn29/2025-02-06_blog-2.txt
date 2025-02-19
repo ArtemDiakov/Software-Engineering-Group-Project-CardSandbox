@@ -27,5 +27,9 @@ creating and emailing out notes for seqa8
 
 Hours: 1
 
+Action 5: attending review meeting
+
+Hours: 1
+
 Total hours: 12
 
