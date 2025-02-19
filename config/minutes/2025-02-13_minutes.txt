@@ -1,0 +1,200 @@
+Project: Group Project 16
+Meeting: Weekly Project Meeting 
+Persons present: All project members except kyh15, ray13, kes36
+Place and date of meeting: LL-G3, Thursday, 13th February 2025
+Author: Kacper Szymanczyk
+Version: 1.0
+Circulation list:
+- ewb5: Ewan Begley
+- ard38: Artem Diakov	
+- kyh15: Kye Howard
+- kas149: Kacper Szymanczyk	
+- thn29: Thomas Newcombe
+- ray13: Ranithu Yamasinghege
+- kes36: Kenu Sumanasiri	
+- ryd15: Ryan Dunn
+- yss1 : Yasir Saleem (Team Coach)
+
+Matters arising from previous meetings 
+======================================
+
+Report from review meeting
+--------------------------
+1. Add summary of review minute outcomes here
+
+Fill out team questionnaire
+Action: All
+Status: Done
+ 
+Update the sprint backlog
+Action: kas149
+Status: Done
+
+DS1.1 & DS1.3-1.9 & DS1.17
+Action: thn29, kas149, ard38, ewb5, ray13, kyh15, kes36
+Status: Rolled Over
+
+DS1.2 Display the option to define number of Jokers allowed in each card deck
+Action: thn29
+Status: Done
+
+PS5: Read SE.QA.8 (QA standards)
+Action: ryd15
+Status: Rolled Over
+
+DS1.10 Display the user being able to select a group of cards to flip over
+Action: ewb5
+Status: Rolled Over
+
+DS1.11 Display the user being able to temporarily show the face of their cards
+Action: ard38
+Status: Rolled Over
+
+DS1.12 Display the user being able to save their layout config
+Action: kas149
+Status: Rolled Over
+
+DS1.13 Display the ability to deal out a previously saved layout
+Action: kyh15
+Status: Rolled Over
+
+DS1.14 Display the ability for a user to rotate the cards to any 2D Orientation
+Action: thn29
+Status: Rolled Over
+
+DS1.15 Display the ability to record a game
+Action: ray13
+Status: Rolled Over
+
+DS1.16 Display the ability to auto play a previously recorded game
+Action: thn29
+Status: Rolled Over
+
+DS1.18 Display the ability to turn on sound effects setting
+Action: kes36
+Status: Rolled Over
+
+2. Note changes made to GitLab lists, e.g. moves to Completed
+
+Other matters
+-------------
+Decide on project leader and deputy project leader
+They are ewb5, ard38
+Action: Done
+
+New business 
+============
+
+Retrospective
+-------------
+Need to look at this
+- Work on communication.
+- Discuss times for meetings. Not directly after 12 o clock no break to retain information.
+
+Sprint planning
+---------------
+7.	Sprint goal defined.
+Decide what this is: Finish working on UI Prototype. 
+Action: All
+
+8.	User backlog epics broken down into new stories: 
+DS1: UI prototype. Broken down into multiple stories as follows:
+DS1.1 Create a UI that displays the option to define the number of decks on the table and display
+DS1.2 Display the option to define number of Jokers allowed in each card deck
+DS1.3 Display the option to define the image used for the cards
+DS1.4 Display the option to define the image used for the table background
+DS1.5 Display the option to chose what deck to shuffle
+DS1.6 Display the movement of cards on the table
+DS1.7 Display the repositioning of cards within a pack
+DS1.8 Display the ability to move a players card around the table
+DS1.9 Display the user being able to flip cards over on the table
+DS1.10 Display the user being able to select a group of cards to flip over
+DS1.11 Display the user being able to temporarily show the face of their cards
+DS1.12 Display the user being able to save their layout config
+DS1.13 Display the ability to deal out a previously saved layout
+DS1.14 Display the ability for a user to rotate the cards to any 2D Orientation
+DS1.15 Display the ability to record a game
+DS1.16 Display the ability to auto play a previously recorded game
+DS1.17 Display the ability to enable a snap to grid setting that allows the cards to be snapped to a grid
+DS1.18 Display the ability to turn on sound effects setting
+
+
+9.	Agile planning game undertaken to size new stories.
+Will start this next week.
+
+10.	Sprint Backlog stories defined. 
+
+DS1.1 Create a UI that displays the option to define the number of decks on the table and display
+Action: thn29
+
+DS1.3 Display the option to define the image used for the cards
+Action: kas149 
+
+DS1.4 Display the option to define the image used for the table background
+Action: kas149
+
+DS1.5 Display the option to chose what deck to shuffle
+Action: ard38
+
+DS1.6 Display the movement of cards on the table
+Action: ewb5
+
+DS1.7 Display the repositioning of cards within a pack
+Action: ray13
+
+DS1.8 Display the ability to move a players card around the table
+Action: kyh15
+
+DS1.9 Display the user being able to flip cards over on the table
+Action: kes36
+
+DS1.10 Display the user being able to select a group of cards to flip over
+Action: ewb5
+
+DS1.11 Display the user being able to temporarily show the face of their cards
+Action: ard38
+
+DS1.12 Display the user being able to save their layout config
+Action: kas149
+
+DS1.13 Display the ability to deal out a previously saved layout
+Action: kyh15
+
+DS1.14 Display the ability for a user to rotate the cards to any 2D Orientation
+Action: ryd15
+
+DS1.15 Display the ability to record a game
+Action: ray13
+
+DS1.16 Display the ability to auto play a previously recorded game
+Action: thn29
+
+DS1.17 Display the ability to enable a snap to grid setting that allows the cards to be snapped to a grid
+Action: ard38
+
+DS1.18 Display the ability to turn on sound effects setting
+Action: kes36
+
+
+12.	Product Backlog refined.
+Do we need to fix any problems in Product backlog?
+
+Blogs and planning spreadsheet
+------------------------------
+We need to look at the blogs
+Missing blogs from:
+- kas149
+- kes36
+- kyh15
+- ray13
+
+
+AOB 
+===
+
+kas149 - Update Gitlab stories
+kes36 - Update review minutes from last week
+All - Create folder for blog and create a blog for previous week
+All - Create and Assign Design Stories
+NONE	
+Anything anybody else wants to raise?
