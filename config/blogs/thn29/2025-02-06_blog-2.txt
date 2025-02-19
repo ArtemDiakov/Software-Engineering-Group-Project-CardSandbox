@@ -31,5 +31,5 @@ Action 5: attending review meeting
 
 Hours: 1
 
-Total hours: 12
+Total hours: 13
 
