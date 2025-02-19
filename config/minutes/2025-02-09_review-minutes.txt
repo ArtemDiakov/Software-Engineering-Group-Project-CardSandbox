@@ -3,7 +3,7 @@ Meeting: Weekly Review Meeting
 Persons present: All project members except ryd15
 Place and date of meeting: Home Cafe, Sunday 9th of February 2025
 Author: Kenu Sumanasiri
-Version: 1.1
+Version: 1.2
 Circulation list: 
 - ewb5: Ewan Begley(Project Leader)
 - ard38: Artem Diakov	
@@ -11,7 +11,10 @@ Circulation list:
 - kas149: Kacper Szymanczyk	
 - thn29: Thomas Newcombe
 - ray13: Ranithu Yamasinghege
-- kes36: Kenu Sumanasiri(QA Manager)
+- kes36: Kenu Sumanasiri(QA Manager)	
+- ryd15: Ryan Dunn
+- yss1 : Yasir Saleem (Team Coach)
+
 
 Stories covered by review and their review status
 ================================================
