@@ -30,4 +30,8 @@ Attended extra on call meeting to review current UI Prototype slides and analyse
 
 Hours 1
 
-Total hours: 5
+Attended sprint review meeting
+
+Hours 2
+
+Total hours: 7
