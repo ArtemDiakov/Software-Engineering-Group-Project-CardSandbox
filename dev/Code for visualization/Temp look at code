@@ -1,0 +1,136 @@
+import javax.swing.*;
+import java.awt.*;
+import java.awt.event.ActionEvent;
+import java.awt.event.ActionListener;
+import javax.swing.event.ChangeEvent;
+import javax.swing.event.ChangeListener;
+import java.awt.event.ComponentAdapter;
+import java.awt.event.ComponentEvent;
+import java.awt.event.MouseAdapter;
+import java.awt.event.MouseEvent;
+
+public class GreenBackgroundExample {
+
+    static class CustomSlider extends JSlider {
+        public CustomSlider(int min, int max, int value) {
+            super(JSlider.HORIZONTAL, min, max, value);
+            setMajorTickSpacing(1);
+            setMinorTickSpacing(0);
+            setSnapToTicks(true);
+            setPaintTicks(true);
+            setPaintLabels(true);
+        }
+
+        @Override
+        protected void paintComponent(Graphics g) {
+            super.paintComponent(g);
+        }
+    }
+
+    static int draggedBoxOffsetX = 0;
+    static int draggedBoxOffsetY = 0;
+
+    public static void main(String[] args) {
+        JFrame frame = new JFrame("Green Background Example");
+        frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+        frame.setSize(1000, 500);
+        frame.setResizable(false);
+
+        JPanel menuPanel = new JPanel() {
+            @Override
+            protected void paintComponent(Graphics g) {
+                super.paintComponent(g);
+                setBackground(Color.GREEN);
+                g.setColor(Color.LIGHT_GRAY);
+                for (int x = 0; x < getWidth(); x += 50) {
+                    g.drawLine(x, 0, x, getHeight());
+                }
+                for (int y = 0; y < getHeight(); y += 50) {
+                    g.drawLine(0, y, getWidth(), y);
+                }
+            }
+        };
+
+        JPanel newMenuPanel = new JPanel();
+        newMenuPanel.setBackground(Color.BLUE);
+        newMenuPanel.add(new JLabel("This is the new menu"));
+
+        CardLayout cardLayout = new CardLayout();
+        JPanel cardPanel = new JPanel(cardLayout);
+        cardPanel.add(menuPanel, "Menu 1");
+        cardPanel.add(newMenuPanel, "New Menu");
+
+        JButton button = new JButton("Press Me");
+
+        button.addActionListener(new ActionListener() {
+            @Override
+            public void actionPerformed(ActionEvent e) {
+                cardLayout.show(cardPanel, "New Menu");
+            }
+        });
+
+        CustomSlider slider = new CustomSlider(1, 4, 1);
+        slider.setPreferredSize(new Dimension(500, 50));
+
+        slider.addChangeListener(new ChangeListener() {
+            @Override
+            public void stateChanged(ChangeEvent e) {
+                int value = slider.getValue();
+                System.out.println("Slider Value: " + value);
+            }
+        });
+
+        frame.addComponentListener(new ComponentAdapter() {
+            @Override
+            public void componentResized(ComponentEvent e) {
+                slider.setPreferredSize(new Dimension(frame.getWidth() / 2, 50));
+                menuPanel.revalidate();
+            }
+        });
+
+        JPanel draggableBox = new JPanel();
+        draggableBox.setBackground(Color.RED);
+        draggableBox.setSize(100, 50);
+        draggableBox.setLocation((menuPanel.getWidth() / 2 / 50) * 50, (menuPanel.getHeight() / 2 / 50) * 50);
+
+        draggableBox.addMouseListener(new MouseAdapter() {
+            public void mousePressed(MouseEvent e) {
+                draggedBoxOffsetX = e.getX();
+                draggedBoxOffsetY = e.getY();
+
+                if (e.getButton() == MouseEvent.BUTTON3) {
+                    System.out.println("Right-clicked on the box!");
+                }
+            }
+
+            public void mouseReleased(MouseEvent e) {
+                int newX = e.getXOnScreen() - draggedBoxOffsetX;
+                int newY = e.getYOnScreen() - draggedBoxOffsetY;
+
+                newX = (newX / 50) * 50;
+                newY = (newY / 50) * 50;
+
+                draggableBox.setLocation(newX, newY);
+                System.out.println("Box snapped to position: (" + newX + ", " + newY + ")");
+            }
+        });
+
+        draggableBox.addMouseMotionListener(new MouseAdapter() {
+            public void mouseDragged(MouseEvent e) {
+                int newX = e.getXOnScreen() - draggedBoxOffsetX;
+                int newY = e.getYOnScreen() - draggedBoxOffsetY;
+                draggableBox.setLocation(newX, newY);
+            }
+        });
+
+        menuPanel.setLayout(new FlowLayout(FlowLayout.CENTER));
+
+        menuPanel.add(button);
+        menuPanel.add(slider);
+        menuPanel.add(draggableBox);
+
+        frame.add(cardPanel);
+
+        frame.setVisible(true);
+    }
+}
