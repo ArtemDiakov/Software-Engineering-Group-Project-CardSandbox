@@ -1,0 +1,8 @@
+newPanel.addMouseMotionListener(new MouseAdapter() {
+    public void mouseDragged(MouseEvent e) {
+        int newX = newPanel.getX() + e.getX() - 0;
+        int newY = newPanel.getY() + e.getY() - 0;
+        newPanel.setLocation(newX, newY);
+    }
+});
+
