@@ -1,0 +1,9 @@
+// Move the panel to follow the mouse position
+newPanel.addMouseMotionListener(new MouseAdapter() {
+    @Override
+    public void mouseMoved(MouseEvent e) {
+        int mouseX = e.getXOnScreen();
+        int mouseY = e.getYOnScreen();
+        newPanel.setLocation(mouseX - newPanel.getWidth() / 2, mouseY - newPanel.getHeight() / 2);
+    }
+});
