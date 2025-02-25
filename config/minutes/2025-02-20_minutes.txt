@@ -98,7 +98,20 @@ Decide what this is: Start working on DS2
 Action: All
 
 8.	User backlog epics broken down into new stories: 
-NONE -TO DO
+DS2.1 Deployment diagram
+Action: kyh15
+
+DS2.2 Package diagram
+Action: ray13
+
+DS2.3 Class diagram
+Action: ewb5
+
+DS2.4 Discussion of key data structures
+Action: kas149
+
+DS2.5 Table mapping user stories to classes
+Action: ryd15
 
 
 9.	Agile planning game undertaken to size new stories.
