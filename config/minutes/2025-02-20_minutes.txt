@@ -108,10 +108,16 @@ DS2.3 Class diagram
 Action: ewb5
 
 DS2.4 Discussion of key data structures
-Action: kas149
+Action: kas149,???
 
 DS2.5 Table mapping user stories to classes
 Action: ryd15
+
+DS2.6 Sequence diagrams and pseudo code
+Action: ard38, kes36
+
+DS2.7 State diagram
+Action: thn29
 
 
 9.	Agile planning game undertaken to size new stories.
