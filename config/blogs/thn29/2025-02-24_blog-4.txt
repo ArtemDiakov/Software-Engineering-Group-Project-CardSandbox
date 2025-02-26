@@ -1,0 +1,26 @@
+Author: thn29
+Week: 4 (24/02/25)
+
+Assigned actions
+==============
+
+Action 1: Working on DS2.7 - producing state diagrams
+familiarised myself with mermaid and began working on a state diagram for ds2.7
+
+Hours: 4
+
+Action 2: producing UI assets for use in the project
+
+Hours: 2
+
+Other project work
+================
+
+Action 3: Attended Review meeting 
+Hours: 2
+
+Action 4: Read seqa 5 and studied provided example
+
+Hours: 1
+
+Total hours: 9
