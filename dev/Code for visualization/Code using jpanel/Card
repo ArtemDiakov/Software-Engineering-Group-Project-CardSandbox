@@ -1,0 +1,69 @@
+import javax.swing.*;
+import java.awt.*;
+
+public class Card extends JPanel {
+    private int cardNumber;
+    private String cardSuit;
+    private int rotation = 0; // Rotation in degrees
+    private boolean backSideShowing = true;
+    private int sizeX = 0;
+    private int sizeY = 0;
+
+    public Card(String cardSuit, int cardNumber, int cardSizeX, int cardSizeY) {
+        this.cardSuit = cardSuit;
+        this.cardNumber = cardNumber;
+        this.sizeX = cardSizeX;
+        this.sizeY = cardSizeY;
+
+        setPreferredSize(new Dimension(cardSizeX, cardSizeY));
+        setBackground(Color.WHITE);  // Background color for the card
+        setBorder(BorderFactory.createLineBorder(Color.BLACK)); // Optional: Border for the card
+    }
+
+    @Override
+    protected void paintComponent(Graphics g) {
+        super.paintComponent(g);
+
+        // Set text color and font
+        g.setColor(Color.BLACK);
+        g.setFont(new Font("Arial", Font.PLAIN, 20));
+
+        // Draw the card's number and suit
+        g.drawString(String.valueOf(cardNumber), 10, 30);
+        g.drawString(cardSuit, 10, 60);
+    }
+
+    // Getters for card number and suit
+    public int getCardNumber() {
+        return cardNumber;
+    }
+
+    public String getCardSuit() {
+        return cardSuit;
+    }
+
+
+
+    public void setbackSideShowing(boolean passed) {
+        this.backSideShowing = passed;
+    }
+    public boolean getbackSideShowing() {
+        return backSideShowing;
+    }
+
+
+    public int getXsize() {
+        return sizeX;
+    }
+
+    public int getYsize() {
+        return sizeY;
+    }
+
+    public void increaseRotation() {
+        this.rotation += 45;  // Increase rotation by 45 degrees
+        this.rotation %= 360; // Keep it within 0-359 degrees
+        System.out.println(rotation);
+    }
+
+}
