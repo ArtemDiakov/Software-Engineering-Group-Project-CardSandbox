@@ -7,11 +7,6 @@ Assigned actions
 Action 1: DS1.14
 Complete rotation of cards task and add description for UI prototype.
 
-Discussion of task: 2 1/2 Hours
-Dealing with creating UI prototype for rotation of cards: 1 1/2 Hours.
-
-Hours: 4 hours
-
 ================
 
-Total hours: 4
+Total hours: 0
