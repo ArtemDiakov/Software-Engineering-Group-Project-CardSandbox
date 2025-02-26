@@ -1,31 +1,17 @@
 Author: ryd15
-Week: 3 (20/02/25)
+Week: 3 (13/02/25)
 
 Assigned actions
 ==============
 
 Action 1: DS1.14
-Completed rotation of cards task for UI prototype.
+Complete rotation of cards task and add description for UI prototype.
 
+Discussion of task: 2 1/2 Hours
+Dealing with creating UI prototype for rotation of cards: 1 1/2 Hours.
 
-Hours: 5 hours
-
-Action 2: 
-
-
-
-Hours: 
-
-Action3: 
-
-
-
-Hours:
-
+Hours: 4 hours
 
 ================
-None
 
-Hours: 0
-
-Total hours: 5
+Total hours: 4
