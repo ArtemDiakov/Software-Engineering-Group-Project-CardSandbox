@@ -1,9 +1,11 @@
 Author: ryd15
-Week: 1 (30/01/25)
+Week: 1 (06/02/25)
 
 Assigned actions
 ==============
 
+Action 1: Read SeQA1
+(Note: Sickness during week. Unable to complete task.)
 
 ================
 None
