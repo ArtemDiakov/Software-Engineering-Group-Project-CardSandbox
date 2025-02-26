@@ -1,0 +1,55 @@
+import javax.swing.*;
+import java.awt.*;
+
+public class Main {
+    public static void main(String[] args) {
+        // Create the background frame
+        JFrame frame = new JFrame("Group project");
+        int frameSizeX = 1000;
+        int frameSizeY = 500;
+
+        int cardSizeX = 80;
+        int cardSizeY = 120;
+
+        frame.setSize(frameSizeX, frameSizeY);
+        frame.setResizable(false);
+        frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+
+        // Create the background panel with dark green color
+        JPanel backgroundPanel = new JPanel();
+        backgroundPanel.setBackground(new Color(0, 51, 0)); // Dark Green Color
+        backgroundPanel.setLayout(null); // Set layout to null for manual positioning
+        frame.add(backgroundPanel);
+
+        // Create the Deck and add cards (pass position and size)
+        Deck deck = new Deck(400, 100, cardSizeX, cardSizeY, backgroundPanel);  // Set position at (100, 100) with size 120x120
+        Card card1 = new Card("Hearts", 10, cardSizeX, cardSizeY);
+        Card card2 = new Card("Spades", 7, cardSizeX, cardSizeY);
+
+
+        // Create the Deck and add cards (pass position and size)
+        Deck deck2 = new Deck(700, 100, cardSizeX, cardSizeY, backgroundPanel);  // Set position at (100, 100) with size 120x120
+
+        deck.addCard(card1);
+        deck.addCard(card2);
+
+        deck2.addCard(card1);
+        deck2.addCard(card2);
+
+        deck.fillVisualTopCard();
+        deck2.fillVisualTopCard();
+
+
+
+        // Add the deck to the background panel
+        backgroundPanel.add(deck);
+        backgroundPanel.add(deck2);
+
+        // Make the frame visible
+        frame.setVisible(true);
+
+        // Revalidate and repaint the frame to ensure proper layout and rendering
+        backgroundPanel.revalidate();
+        backgroundPanel.repaint();
+    }
+}
