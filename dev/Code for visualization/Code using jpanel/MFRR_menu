@@ -1,0 +1,154 @@
+import javax.swing.*;
+import java.awt.*;
+import java.awt.event.*;
+
+public class MFRR_menu {
+    private static JPopupMenu menu; // Menu to be shown
+    private static JLabel burnedCardLabel; // Label to display the burned card
+
+    // Show the MFRR menu at the specified position
+    public static void showMenu(int x, int y, Component parentComponent, Deck deck, JPanel backgroundPanel) {
+        // Create the menu and add options
+        menu = new JPopupMenu();
+
+        JMenuItem moveOption = new JMenuItem("Move");
+        JMenuItem flipOption = new JMenuItem("Flip");
+        JMenuItem revealOption = new JMenuItem("Reveal");
+        JMenuItem rotateOption = new JMenuItem("Rotate");
+
+        // Add action listeners for the menu options
+        moveOption.addActionListener(e -> {
+            System.out.println("Move clicked");
+            // Burn the top card (remove it from the deck)
+            Card burnedCard = deck.drawTopCard();
+            if (burnedCard != null) {
+                System.out.println("Burned card: " + burnedCard.getCardNumber() + " of " + burnedCard.getCardSuit());
+
+                // Create a JPanel for the card
+                JPanel copyOfMovedCard = new JPanel();
+                copyOfMovedCard.setBackground(Color.RED);
+                copyOfMovedCard.setSize(burnedCard.getXsize(), burnedCard.getYsize());
+                copyOfMovedCard.setLocation(deck.deckXPosition + burnedCard.getXsize(), deck.deckYPosition);
+
+                backgroundPanel.add(copyOfMovedCard);
+                backgroundPanel.setComponentZOrder(copyOfMovedCard, 0);  // 0 is typically the topmost layer
+
+                // Class-level variable to control whether dragging is enabled
+                final boolean[] drag = {true};
+
+                // Mouse motion listener for moving the card when dragging is enabled
+                copyOfMovedCard.addMouseMotionListener(new MouseAdapter() {
+                    @Override
+                    public void mouseMoved(MouseEvent e) {
+                        if (drag[0]) {
+                            int mouseX = e.getXOnScreen();
+                            int mouseY = e.getYOnScreen();
+
+
+
+                            copyOfMovedCard.setLocation(mouseX - copyOfMovedCard.getWidth() / 2, mouseY - copyOfMovedCard.getHeight() / 2);
+
+                            // Check if the moved card intersects with any of the decks
+                            //checkCollision(copyOfMovedCard, backgroundPanel);
+                        }
+                    }
+                });
+
+                // Mouse listener for detecting left-click to toggle dragging
+                copyOfMovedCard.addMouseListener(new MouseAdapter() {
+                    @Override
+                    public void mousePressed(MouseEvent e) {
+                        if (e.getButton() == MouseEvent.BUTTON1) {
+                            // If dragging is enabled, disable it and stop moving the card
+                            if (drag[0]) {
+                                boolean isThereAThingUnder = checkCollision(copyOfMovedCard, backgroundPanel);
+                                System.out.println(isThereAThingUnder);
+
+                                if (isThereAThingUnder){
+                                    System.out.println("Should display the gui for place at top or bottom");
+                                } else {
+                                    System.out.println("Should make a new deck and place");
+
+                                    // Optionally, place the card exactly where the mouse click happens
+                                    int mouseX = e.getXOnScreen();
+                                    int mouseY = e.getYOnScreen();
+                                    copyOfMovedCard.setLocation(mouseX - copyOfMovedCard.getWidth() / 2, mouseY - copyOfMovedCard.getHeight() / 2);
+
+                                    Deck deck = new Deck(mouseX - copyOfMovedCard.getWidth()/2, mouseY - copyOfMovedCard.getHeight()/2 , copyOfMovedCard.getWidth(), copyOfMovedCard.getHeight(), backgroundPanel);  // Set position at (100, 100) with size 120x120
+                                    backgroundPanel.remove(copyOfMovedCard);  // Remove the card from the background panel
+
+
+                                    deck.addCard(burnedCard);
+                                    deck.fillVisualTopCard();
+                                    backgroundPanel.add(deck);
+                                    backgroundPanel.revalidate();
+                                    backgroundPanel.repaint();
+
+
+
+                                }
+
+
+                                drag[0] = false;
+                            }
+                        }
+                    }
+                });
+
+                // Refresh the parent component to show the label
+                parentComponent.repaint();
+
+                deck.fillVisualTopCard(); // Update the top card visual
+            }
+        });
+
+        flipOption.addActionListener(e -> System.out.println("Flip clicked"));
+        revealOption.addActionListener(e -> {
+            System.out.println("Reveal clicked");
+            Card topCard = deck.getTopCard();  // Assuming you have a getTopCard method to access the top card
+            topCard.setbackSideShowing(!topCard.getbackSideShowing());
+            deck.fillVisualTopCard();
+        });
+
+        rotateOption.addActionListener(e -> {
+            System.out.println("Rotate clicked");
+
+            Card topCard = deck.getTopCard();  // Assuming you have a getTopCard method to access the top card
+            topCard.increaseRotation();
+            deck.fillVisualTopCard();
+
+        });
+
+
+        // Add items to the menu
+        menu.add(moveOption);
+        menu.add(flipOption);
+        menu.add(revealOption);
+        menu.add(rotateOption);
+
+        // Show the menu at the specified position (x, y)
+        menu.show(parentComponent, x, y);
+    }
+
+    // Check if the moved card intersects with any deck
+    private static boolean checkCollision(JPanel movedCard, JPanel backgroundPanel) {
+        Component[] components = backgroundPanel.getComponents();
+        for (Component component : components) {
+            if (component instanceof Deck) {
+                Deck deck = (Deck) component;
+                Rectangle deckBounds = deck.getBounds();
+                Rectangle cardBounds = movedCard.getBounds();
+
+                if (deckBounds.intersects(cardBounds)) {
+                    System.out.println("Colliding");
+                    return true;
+                } else {
+                    //System.out.println("Free");
+
+                }
+            }
+        }
+
+        return false;
+    }
+}
