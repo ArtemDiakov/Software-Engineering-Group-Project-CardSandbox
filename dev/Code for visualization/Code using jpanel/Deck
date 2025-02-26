@@ -1,0 +1,124 @@
+import javax.swing.*;
+import java.awt.*;
+import java.awt.event.MouseAdapter;
+import java.awt.event.MouseEvent; // Import the MouseEvent and MouseAdapter
+import java.util.ArrayList;
+import java.util.List; // Correct import for List
+
+public class Deck extends JPanel {
+    private List<Card> cards; // List to store the cards in the deck
+    private String topCardText; // To hold the top card's text (number and suit)
+    int deckXPosition = 0;
+    int deckYPosition = 0;
+
+    public Deck(int x, int y, int width, int height, JPanel backgroundPanel) {
+        this.deckXPosition = x;
+        this.deckYPosition = y;
+
+        cards = new ArrayList<>(); // Initialize the list correctly
+        setLayout(null);  // Allow manual positioning of cards
+        setBounds(x, y, width, height);  // Set position and size of the Deck panel
+        topCardText = "";  // Initially no top card
+
+        // In Deck class, update the mousePressed method to pass the Deck object
+        addMouseListener(new MouseAdapter() {
+            @Override
+            public void mousePressed(MouseEvent e) {
+                if (e.getButton() == MouseEvent.BUTTON1) {
+                    int deckWidth = getWidth();  // Get the width of the deck
+
+                    // Show the menu next to the deck (adjust position accordingly)
+                    int menuX = deckWidth; // Place menu 10px to the right of the deck
+                    int menuY = 0; // Keep the menu at the same vertical position as the deck
+                    MouseOneMenu.showMenu(menuX, menuY, Deck.this, Deck.this, backgroundPanel); // Pass 'Deck.this' to the method
+                }
+            }
+        });
+    }
+
+    // Add a card to the deck
+    public void addCard(Card card) {
+        cards.add(card);
+        add(card); // Add card to the panel to be displayed
+    }
+
+    public Card getTopCard() {
+        if (!cards.isEmpty()) {
+            return cards.get(cards.size() - 1);  // Return the top card without removing it
+        }
+        return null;  // Return null if the deck is empty
+    }
+
+
+        // Get the top card (removes it from the deck)
+    public Card drawTopCard() {
+        if (cards.isEmpty()) {
+            System.out.println("The deck is empty.");
+            return null;
+        }
+        // Remove and return the top card
+        Card drawnCard = cards.remove(cards.size() - 1);
+
+        // If the deck is empty, remove the deck from its parent panel
+        if (cards.isEmpty()) {
+            JPanel parentPanel = (JPanel) getParent(); // Get the parent panel
+            if (parentPanel != null) {
+                parentPanel.remove(this); // Remove this deck from the parent panel
+                parentPanel.revalidate(); // Revalidate the parent panel after removal
+                parentPanel.repaint(); // Repaint to update the UI
+                System.out.println("Deck is empty, and has been removed.");
+            }
+        }
+
+        return drawnCard;
+    }
+
+    // This method updates the visual top card's text to show its number and suit
+    public void fillVisualTopCard() {
+        if (!cards.isEmpty()) {
+            Card topCard = cards.get(cards.size() - 1); // Get the top card
+            topCardText = topCard.getCardNumber() + " of " + topCard.getCardSuit(); // Set the text to display
+
+
+            // Change the deck's background color based on whether the back side of the card is showing
+            if (topCard.getbackSideShowing()) {
+                setBackground(Color.BLACK);  // Set deck background to grey when the back side is showing
+            } else {
+                setBackground(Color.WHITE);  // Set deck background to white when the front side is showing
+            }
+
+
+
+
+            repaint();  // Repaint to show the updated text
+        }
+    }
+
+
+    public int getDecksXPos(){
+        return deckXPosition;
+    }
+    public int getDecksYPos(){
+        return deckYPosition;
+    }
+
+
+    @Override
+    public void paintComponent(Graphics g) {
+        super.paintComponent(g);
+
+        // Display the top card text if there is a card in the deck
+        if (!topCardText.isEmpty()) {
+            g.setFont(new Font("Arial", Font.PLAIN, 24)); // Set the font for text
+            g.setColor(Color.BLACK);  // Set text color to black
+            g.drawString(topCardText, 0, 50);  // Position the text (x, y) on the panel
+        }
+
+        // Display the number of cards in the deck below the deck
+        String cardCountText = String.valueOf(cards.size());  // Convert the card count to a String
+        g.setFont(new Font("Arial", Font.PLAIN, 18));  // Set a smaller font for the count
+        g.setColor(Color.WHITE);  // Set text color to black
+        g.drawString(cardCountText, (getWidth()/2) - 5, getHeight() - 3);  // Position the card count at the bottom
+    }
+
+}
