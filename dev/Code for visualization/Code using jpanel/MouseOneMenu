@@ -1,0 +1,32 @@
+import javax.swing.*;
+import java.awt.*;
+
+public class MouseOneMenu {
+    private static JPopupMenu menu; // Menu to be shown
+
+    // Show the menu at the specified position
+    public static void showMenu(int x, int y, Component parentComponent, Deck deck, JPanel backgroundPanel) {
+
+        // Create the menu and add options
+        menu = new JPopupMenu();
+
+        JMenuItem option1 = new JMenuItem("Select one");
+
+
+        JMenuItem option2 = new JMenuItem("Select multiple");
+
+        // Add action listeners for the menu options
+        option1.addActionListener(e -> {
+            // When "Select one" is clicked, show the second menu (MFRR_menu)
+            MFRR_menu.showMenu(x, y, parentComponent, deck, backgroundPanel); // Pass the deck along with the other parameters
+        });
+        option2.addActionListener(e -> System.out.println("Option 2 clicked"));
+
+        // Add items to the menu
+        menu.add(option1);
+        menu.add(option2);
+
+        // Show the menu at the specified position (x, y)
+        menu.show(parentComponent, x, y);
+    }
+}
