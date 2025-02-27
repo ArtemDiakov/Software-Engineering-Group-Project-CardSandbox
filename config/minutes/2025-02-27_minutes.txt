@@ -128,10 +128,10 @@ Action: thn29
 DS2.8 Quality Assurance check
 Action: kas149
 
-SWS? Research on JUnit
+SWS2 Research on JUnit
 Action: All
 
-SWS? Research on Maven or Gradle
+SWS3 Research on Maven or Gradle
 Action: kas149
 
 US3 Define the images to be used for the cards.
