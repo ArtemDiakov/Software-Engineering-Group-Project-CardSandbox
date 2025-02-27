@@ -16,14 +16,11 @@ Completed slides
 
 Hours: 3
 
+Other project work
+================
+
 Action 2: Attend Sprint Review Meeting
 
 Hours: 3
-
-Other project work
-================
-None
-
-Hours: 0
 
 Total hours: 12
