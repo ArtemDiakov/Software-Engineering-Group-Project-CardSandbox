@@ -1,22 +1,39 @@
 Author: kas149
-Week: 1 (03/03/25)
+Week: 5 (03/03/25)
 
 Assigned actions
 ==============
 
-Action 1: 
+Action 1: DS2.4 Discussion of Key Data Structures.
 
 
 Hours: 
 
-Action 2:
+Action 2: DS2.8 Quality Assurance Check.
+
+
+Hours:
+
+Action 3: SWS2 Research on JUnit.
+
+
+Hours:
+
+Action 4: SWS3 Research on Maven and Gradle.
+
+
+Hours:
+
+Action 5: US3.6 Check Whether It Conforms to Coding Standards.
 
 
 Hours:
 
 Other project work
 ================
+Updated minutes & assigned all tasks on gitlab accordingly.
 
-Hours 0
 
-Total hours: 0
+Hours: 1
+
+Total hours: 1
