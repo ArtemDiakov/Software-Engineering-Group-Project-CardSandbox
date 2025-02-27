@@ -1,0 +1,25 @@
+Author: ryd15
+Week: 4 (26/02/25)
+
+Assigned actions
+==============
+
+Action 1: DS1.14 - Display the ability for a user to rotate the cards to any 2D Orientation.
+Completed UI Prototype.
+
+Hours: 2
+
+
+Action 2: DS2.5 - Table mapping user stories to classes.
+Read through task & relevant resources and structure to follow.
+
+Hours: 2
+
+
+Other project work
+================
+Action 3: Attended review meeting for review.  
+
+Hours: 2
+
+Total hours: 6 hours
