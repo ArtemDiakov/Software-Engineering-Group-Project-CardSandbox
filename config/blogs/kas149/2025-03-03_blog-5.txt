@@ -36,4 +36,8 @@ Updated minutes & assigned all tasks on gitlab accordingly.
 
 Hours: 1
 
-Total hours: 1
+Attended extra meeting with group to look analyse code.
+
+Hours: 1
+
+Total hours: 2
