@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.control.*?>
+<?import java.lang.*?>
+<?import javafx.scene.layout.*?>
+
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <Button contentDisplay="GRAPHIC_ONLY" graphicTextGap="0.0" layoutX="226.0" layoutY="93.0" mnemonicParsing="false" prefHeight="49.0" prefWidth="148.0" style="-fx-background-color: transparent;" text="Set Specific Cardface" AnchorPane.bottomAnchor="258.0" AnchorPane.leftAnchor="226.0" AnchorPane.rightAnchor="226.0" AnchorPane.topAnchor="93.0">
+         <graphic>
+            <ImageView fitHeight="62.0" fitWidth="183.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../dev/UI%20assets/cardface%20options/Set%20Specific%20Cardface%20x4.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Button contentDisplay="GRAPHIC_ONLY" graphicTextGap="0.0" layoutX="236.0" layoutY="152.0" mnemonicParsing="false" prefHeight="58.0" prefWidth="129.0" style="-fx-background-color: transparent;" text="Set All Cardfaces" textOverrun="CLIP" AnchorPane.bottomAnchor="190.0" AnchorPane.leftAnchor="236.0" AnchorPane.rightAnchor="235.0" AnchorPane.topAnchor="152.0">
+         <graphic>
+            <ImageView fitHeight="65.0" fitWidth="175.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../dev/UI%20assets/cardface%20options/Set%20All%20Cardfaces%20x4.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Button contentDisplay="GRAPHIC_ONLY" graphicTextGap="0.0" layoutX="236.0" layoutY="223.0" mnemonicParsing="false" prefHeight="49.0" prefWidth="129.0" style="-fx-background-color: transparent;" text="Restore Cardfaces" AnchorPane.bottomAnchor="128.0" AnchorPane.leftAnchor="236.0" AnchorPane.rightAnchor="235.0" AnchorPane.topAnchor="223.0">
+         <graphic>
+            <ImageView fitHeight="77.0" fitWidth="174.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../dev/UI%20assets/cardface%20options/Restore%20Cardfaces%20x4.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Button alignment="CENTER" contentDisplay="GRAPHIC_ONLY" graphicTextGap="0.0" layoutX="29.0" layoutY="349.0" mnemonicParsing="false" prefHeight="37.0" prefWidth="56.0" style="-fx-background-color: transparent;" text="Button" AnchorPane.bottomAnchor="14.0" AnchorPane.leftAnchor="29.0" AnchorPane.rightAnchor="515.0" AnchorPane.topAnchor="349.0">
+         <graphic>
+            <ImageView fitHeight="58.0" fitWidth="97.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../dev/UI%20assets/settings%20buttons/titles/exit%20x4.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+   </children>
+</AnchorPane>
