@@ -13,7 +13,7 @@
          <graphic>
             <ImageView fitHeight="62.0" fitWidth="183.0" pickOnBounds="true" preserveRatio="true">
                <image>
-                  <Image url="@../dev/UI%20assets/cardface%20options/Set%20Specific%20Cardface%20x4.png" />
+                  <Image url="@../dev/UI%20assets/settings%20buttons/CardFace%20Menus/Set%20Specific%20Cardface%20x4.png" />
                </image>
             </ImageView>
          </graphic>
@@ -22,7 +22,7 @@
          <graphic>
             <ImageView fitHeight="65.0" fitWidth="175.0" pickOnBounds="true" preserveRatio="true">
                <image>
-                  <Image url="@../dev/UI%20assets/cardface%20options/Set%20All%20Cardfaces%20x4.png" />
+                  <Image url="@../dev/UI%20assets/settings%20buttons/CardFace%20Menus/Set%20All%20Cardfaces%20x4.png" />
                </image>
             </ImageView>
          </graphic>
@@ -31,7 +31,7 @@
          <graphic>
             <ImageView fitHeight="77.0" fitWidth="174.0" pickOnBounds="true" preserveRatio="true">
                <image>
-                  <Image url="@../dev/UI%20assets/cardface%20options/Restore%20Cardfaces%20x4.png" />
+                  <Image url="@../dev/UI%20assets/settings%20buttons/CardFace%20Menus/Restore%20Cardfaces%20x4.png" />
                </image>
             </ImageView>
          </graphic>
