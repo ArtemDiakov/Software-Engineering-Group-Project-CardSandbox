@@ -13,8 +13,9 @@ public class Deck {
         this.positionY = positionY_Passed;
     }
 
-    public void addCard(GameSetup gameSetup) {
-        Cards.add(new Card(Cards.size(), gameSetup));  // Add the card with its UID and game setup
+    public void addCard(GameSetup gameSetup, int cardIteration) {
+        Cards.add(new Card(cardIteration, gameSetup));  // Add the card with its ID and game setup
+        // Uses the card cardIteration because we want to be able to set a card by ID, in this example using the Decks size would work but later on it would lead to problems.
         // NOTE Could shuffle every time when a new card is added
     }
 

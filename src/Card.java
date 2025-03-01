@@ -2,7 +2,7 @@ import java.awt.*;
 
 public class Card {
     // Passed in
-    private int uniqueID;
+    private int ID;
 
     // Default
     private int rotation = 0;
@@ -14,10 +14,10 @@ public class Card {
     private Image cardBack;
 
     public Card(int uniqueID_Passed, GameSetup gameSetup) {
-        this.uniqueID = uniqueID_Passed;
-        this.cardName = gameSetup.getCardNameByUID(uniqueID_Passed);
+        this.ID = uniqueID_Passed;
+        this.cardName = gameSetup.getCardNameByID(uniqueID_Passed);
 
-        //this.cardFront = gameSetup.getCardFrontByUID(uniqueID_Passed);    // Just removed atm you should do this
+        //this.cardFront = gameSetup.getCardFrontByID(uniqueID_Passed);    // Just removed atm you should do this
         // Also back
     }
 
