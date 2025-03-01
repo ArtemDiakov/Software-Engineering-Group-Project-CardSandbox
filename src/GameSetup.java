@@ -1,4 +1,8 @@
+import javax.imageio.ImageIO;
 import java.awt.*;
+import java.awt.image.BufferedImage;
+import java.io.File;
+import java.io.IOException;
 import java.util.HashMap;
 import java.util.Map;
 
@@ -24,11 +28,10 @@ public class GameSetup {
         cardsFront = new Image[52 + maxJokers];
         cardsBack = null;
 
-        initializeCardNames();  // Set up the cards and the names at the start
+        initializeCards();  // Set up the cards and the names at the start
     }
 
-
-    private void initializeCardNames() {
+    private void initializeCards() {
         String[] cardNames = new String[] { // These card names will never change.
                 "Ace of Hearts", "2 of Hearts", "3 of Hearts", "4 of Hearts", "5 of Hearts", "6 of Hearts", "7 of Hearts", "8 of Hearts", "9 of Hearts", "10 of Hearts", "Jack of Hearts", "Queen of Hearts", "King of Hearts",
                 "Ace of Diamonds", "2 of Diamonds", "3 of Diamonds", "4 of Diamonds", "5 of Diamonds", "6 of Diamonds", "7 of Diamonds", "8 of Diamonds", "9 of Diamonds", "10 of Diamonds", "Jack of Diamonds", "Queen of Diamonds", "King of Diamonds",
@@ -37,14 +40,18 @@ public class GameSetup {
         };
 
         for (int i = 0; i < cardNames.length; i++) {
+            //Initialize Names
             cardNameByUID_MAP.put(i, cardNames[i]);
-            // TODO     // Kenu
-            // Load the default images for the cards
-            // This will be included in US1.3
-            // Use this hashmap system
+            //Initialize Images
+            try {
+                BufferedImage img = ImageIO.read(new File("dev/Cards/" + cardNames[i] + ".png"));
+                cardFrontByUID_MAP.put(i, img);
+            } catch (IOException e) {
+                e.printStackTrace();
+            }
         }
-
     }
+
 
 
 
