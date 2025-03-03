@@ -1,46 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import javafx.geometry.*?>
-<?import javafx.scene.image.*?>
 <?import javafx.scene.control.*?>
-<?import java.lang.*?>
+<?import javafx.scene.image.*?>
 <?import javafx.scene.layout.*?>
 
-
-<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1">
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="768.0" prefWidth="1024.0" style="-fx-background-image: 'dev/UI assets/BackGround/DefaultBackground.jpg';" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="SceneController">
    <children>
-      <Button contentDisplay="GRAPHIC_ONLY" graphicTextGap="0.0" layoutX="226.0" layoutY="93.0" mnemonicParsing="false" prefHeight="49.0" prefWidth="148.0" style="-fx-background-color: transparent;" text="Set Specific Cardface" AnchorPane.bottomAnchor="258.0" AnchorPane.leftAnchor="226.0" AnchorPane.rightAnchor="226.0" AnchorPane.topAnchor="93.0">
+      <Button fx:id="SetSpecific" contentDisplay="GRAPHIC_ONLY" graphicTextGap="0.0" layoutX="397.0" layoutY="266.0" mnemonicParsing="false" onAction="#SpecificClicked" prefHeight="74.0" prefWidth="232.0" style="-fx-background-color: transparent;" text="Set Specific Cardface" AnchorPane.bottomAnchor="428.0" AnchorPane.leftAnchor="397.0" AnchorPane.rightAnchor="395.0" AnchorPane.topAnchor="266.0">
          <graphic>
-            <ImageView fitHeight="62.0" fitWidth="183.0" pickOnBounds="true" preserveRatio="true">
+            <ImageView pickOnBounds="true" preserveRatio="true">
                <image>
-                  <Image url="@../dev/UI%20assets/settings%20buttons/CardFace%20Menus/Set%20Specific%20Cardface%20x4.png" />
+                  <Image url="@../dev/UI assets/settings buttons/CardFace Menus/Set_Specific_Cardface_x4.png" />
                </image>
             </ImageView>
          </graphic>
       </Button>
-      <Button contentDisplay="GRAPHIC_ONLY" graphicTextGap="0.0" layoutX="236.0" layoutY="152.0" mnemonicParsing="false" prefHeight="58.0" prefWidth="129.0" style="-fx-background-color: transparent;" text="Set All Cardfaces" textOverrun="CLIP" AnchorPane.bottomAnchor="190.0" AnchorPane.leftAnchor="236.0" AnchorPane.rightAnchor="235.0" AnchorPane.topAnchor="152.0">
+      <Button fx:id="SetAll" contentDisplay="GRAPHIC_ONLY" graphicTextGap="0.0" layoutX="417.0" layoutY="362.0" mnemonicParsing="false" onAction="#AllClicked" prefHeight="74.0" prefWidth="191.0" style="-fx-background-color: transparent;" text="Set All Cardfaces" textOverrun="CLIP" AnchorPane.bottomAnchor="332.0" AnchorPane.leftAnchor="417.0" AnchorPane.rightAnchor="416.0" AnchorPane.topAnchor="362.0">
          <graphic>
-            <ImageView fitHeight="65.0" fitWidth="175.0" pickOnBounds="true" preserveRatio="true">
+            <ImageView pickOnBounds="true" preserveRatio="true">
                <image>
-                  <Image url="@../dev/UI%20assets/settings%20buttons/CardFace%20Menus/Set%20All%20Cardfaces%20x4.png" />
+                  <Image url="@../dev/UI assets/settings buttons/CardFace Menus/Set_All_Cardfaces_x4.png" />
                </image>
             </ImageView>
          </graphic>
       </Button>
-      <Button contentDisplay="GRAPHIC_ONLY" graphicTextGap="0.0" layoutX="236.0" layoutY="223.0" mnemonicParsing="false" prefHeight="49.0" prefWidth="129.0" style="-fx-background-color: transparent;" text="Restore Cardfaces" AnchorPane.bottomAnchor="128.0" AnchorPane.leftAnchor="236.0" AnchorPane.rightAnchor="235.0" AnchorPane.topAnchor="223.0">
+      <Button fx:id="RestoreCardface" contentDisplay="GRAPHIC_ONLY" graphicTextGap="0.0" layoutX="422.0" layoutY="456.0" mnemonicParsing="false" onAction="#RestoreCardfaceClicked" prefHeight="74.0" prefWidth="181.0" style="-fx-background-color: transparent;" text="Restore Cardfaces" AnchorPane.bottomAnchor="238.0" AnchorPane.leftAnchor="422.0" AnchorPane.rightAnchor="421.0" AnchorPane.topAnchor="456.0">
          <graphic>
-            <ImageView fitHeight="77.0" fitWidth="174.0" pickOnBounds="true" preserveRatio="true">
+            <ImageView fitWidth="248.0" pickOnBounds="true" preserveRatio="true">
                <image>
-                  <Image url="@../dev/UI%20assets/settings%20buttons/CardFace%20Menus/Restore%20Cardfaces%20x4.png" />
+                  <Image url="@../dev/UI assets/settings buttons/CardFace Menus/Restore_Cardfaces_x4.png" />
                </image>
             </ImageView>
          </graphic>
       </Button>
-      <Button alignment="CENTER" contentDisplay="GRAPHIC_ONLY" graphicTextGap="0.0" layoutX="29.0" layoutY="349.0" mnemonicParsing="false" prefHeight="37.0" prefWidth="56.0" style="-fx-background-color: transparent;" text="Button" AnchorPane.bottomAnchor="14.0" AnchorPane.leftAnchor="29.0" AnchorPane.rightAnchor="515.0" AnchorPane.topAnchor="349.0">
+      <Button fx:id="exit" alignment="CENTER" contentDisplay="GRAPHIC_ONLY" graphicTextGap="0.0" layoutX="50.0" layoutY="687.0" mnemonicParsing="false" onAction="#exitClicked" prefHeight="41.0" prefWidth="84.0" style="-fx-background-color: transparent;" text="Button" AnchorPane.bottomAnchor="40.0" AnchorPane.leftAnchor="50.0" AnchorPane.rightAnchor="890.0" AnchorPane.topAnchor="687.0">
          <graphic>
-            <ImageView fitHeight="58.0" fitWidth="97.0" pickOnBounds="true" preserveRatio="true">
+            <ImageView pickOnBounds="true" preserveRatio="true">
                <image>
-                  <Image url="@../dev/UI%20assets/settings%20buttons/titles/exit%20x4.png" />
+                  <Image url="@../dev/UI assets/settings buttons/titles/exit x4.png" />
                </image>
             </ImageView>
          </graphic>
