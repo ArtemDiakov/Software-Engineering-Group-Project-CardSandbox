@@ -80,7 +80,17 @@ public class GameSetup {
         }
         return cardFront;
     }
-
+    public void setCardsBack(Image cardBack) {
+        cardsBack = cardBack;
+    }
+    public void setCardFrontByID(int ID, Image cardFront) {
+        cardFrontByID_MAP.put(ID, cardFront);
+    }
+    public void setMultipleCardFront(Image[] cardFronts) {
+        for (int i = 0; i < cardFronts.length; i++) {
+            cardFrontByID_MAP.put(i, cardFronts[i]);
+        }
+    }
 
     public int getCurrentDecks(){
         return currentDecks;
