@@ -1,43 +1,56 @@
 import javafx.event.ActionEvent;
-import javafx.event.Event;
-import javafx.scene.control.Button;
-import javafx.scene.input.MouseEvent;
+import javafx.scene.image.Image;
+import javafx.stage.FileChooser;
+import java.io.File;
 
 public class SceneController {
+    private GameSetup gameSetup;
 
-
-
-
-
-    public void exitClicked(ActionEvent e){
-        // handles what happens when the exit button is clicked
-
-
-    }
-    public void RestoreCardfaceClicked(ActionEvent e){
-        //handles what happens when Restore cardfaces button is clicked
-
-
-    }
-    public void SpecificClicked(ActionEvent e){
-        //handles what happens when select specific cardface clicked
-
-    }
-    public void AllClicked(ActionEvent e){
-        //handles what happens when select all cardface clicked
-
+    public SceneController(GameSetup gameSetup) {
+        this.gameSetup = gameSetup;
     }
 
-
-    public void FrontSetClicked(ActionEvent e) {
+    public void RestoreCardfaceClicked(ActionEvent e) {
+        // Reinitialize the card faces
+        gameSetup.initializeCards();
+        System.out.println("Card faces restored to original images.");
     }
 
-    public void BackSetClicked(ActionEvent e) {
+    public void SpecificClicked(ActionEvent e) {
+        FileChooser fileChooser = new FileChooser();
+        fileChooser.setTitle("Select a new card face");
+        File file = fileChooser.showOpenDialog(null);
+
+        if (file != null) {
+            Image newCardImage = new Image(file.toURI().toString());
+
+            // Assuming user selects a valid card ID, replace this with an actual method to get ID.
+            int cardID = getSelectedCardID();
+            gameSetup.setCardFrontByID(cardID, newCardImage);
+            System.out.println("Updated card face for ID: " + cardID);
+        }
     }
 
-    public void CDtoSlideBackClicked(ActionEvent e) {
+    public void AllClicked(ActionEvent e) {
+        FileChooser fileChooser = new FileChooser();
+        fileChooser.setTitle("Select a new card face for all cards");
+        File file = fileChooser.showOpenDialog(null);
+
+        if (file != null) {
+            Image newCardImage = new Image(file.toURI().toString());
+            Image[] newCardFronts = new Image[52 + gameSetup.getCurrentJokers()];
+
+            for (int i = 0; i < newCardFronts.length; i++) {
+                newCardFronts[i] = newCardImage;
+            }
+
+            gameSetup.setMultipleCardFront(newCardFronts);
+            System.out.println("Updated all card faces.");
+        }
     }
 
-    public void CwDCardDesignClicked(ActionEvent e) {
+    private int getSelectedCardID() {
+        // This method should be connected to the UI logic to get the selected card ID.
+        return 0; // Placeholder for now
     }
 }
