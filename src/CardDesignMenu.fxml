@@ -8,6 +8,11 @@
 
 <AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="768.0" prefWidth="1024.0" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="SceneController">
    <children>
+      <ImageView pickOnBounds="true" fitWidth="1024" fitHeight="768">
+         <image>
+            <Image url="@../dev/UI assets/BackGround/DefaultBackground.jpg" />
+         </image>
+      </ImageView>
       <Button contentDisplay="GRAPHIC_ONLY" graphicTextGap="0.0" layoutX="768.0" layoutY="655.0" mnemonicParsing="false"  onAction="#CwDCardDesignClicked" prefHeight="77.0" prefWidth="221.0" style="-fx-background-color: transparent;" text="Continue With Default" AnchorPane.bottomAnchor="36.0" AnchorPane.leftAnchor="768.0" AnchorPane.rightAnchor="35.0" AnchorPane.topAnchor="655.0">
          <graphic>
             <ImageView fx:id="ContinueWithDefaultCD"  pickOnBounds="true" preserveRatio="true">

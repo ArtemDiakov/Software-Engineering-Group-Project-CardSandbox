@@ -6,6 +6,11 @@
 
 <AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="768.0" prefWidth="1024.0" style="-fx-background-image: 'dev/UI assets/BackGround/DefaultBackground.jpg';" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="SceneController">
    <children>
+      <ImageView pickOnBounds="true" fitWidth="1024" fitHeight="768">
+         <image>
+            <Image url="@../dev/UI assets/BackGround/DefaultBackground.jpg" />
+         </image>
+      </ImageView>
       <Button fx:id="SetSpecific" contentDisplay="GRAPHIC_ONLY" graphicTextGap="0.0" layoutX="397.0" layoutY="266.0" mnemonicParsing="false" onAction="#SpecificClicked" prefHeight="74.0" prefWidth="232.0" style="-fx-background-color: transparent;" text="Set Specific Cardface" AnchorPane.bottomAnchor="428.0" AnchorPane.leftAnchor="397.0" AnchorPane.rightAnchor="395.0" AnchorPane.topAnchor="266.0">
          <graphic>
             <ImageView pickOnBounds="true" preserveRatio="true">
