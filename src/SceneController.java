@@ -53,4 +53,26 @@ public class SceneController {
         // This method should be connected to the UI logic to get the selected card ID.
         return 0; // Placeholder for now
     }
+
+    public void CardbackBackClicked(ActionEvent e) {
+
+    }
+
+    public void UploadDesignClicked(ActionEvent e) {
+    }
+
+    public void ContinueSliderClicked(ActionEvent e) {
+    }
+
+    public void BackSetClicked(ActionEvent e) {
+    }
+
+    public void CwDCardDesignClicked(ActionEvent e) {
+    }
+
+    public void FrontSetClicked(ActionEvent e) {
+    }
+
+    public void CDtoSlideBackClicked(ActionEvent e) {
+    }
 }
