@@ -12,8 +12,11 @@ public class Main extends Application {
     public void start(Stage stage) {
         try {
             Scene scene = FXMLLoader.load(getClass().getResource("CardDesignMenu.fxml"));
+            stage.setTitle("Card Sandbox");
+            stage.setScene(scene);
+            stage.show();
         } catch (IOException e){}
-
+        
 
 
     }

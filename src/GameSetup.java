@@ -59,6 +59,10 @@ public class GameSetup {
     }
 
 
+    public void InitializeCardsRemote()
+    {
+        initializeCards();
+    }
 
 
 

@@ -12,7 +12,7 @@ public class SceneController {
 
     public void RestoreCardfaceClicked(ActionEvent e) {
         // Reinitialize the card faces
-        gameSetup.initializeCards();
+        gameSetup.InitializeCardsRemote();
         System.out.println("Card faces restored to original images.");
     }
 
