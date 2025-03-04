@@ -8,16 +8,16 @@ public class CurrentGame {
         Decks = new ArrayList<>();
 
         // Create the amount of decks that have been passed from gameSetup.
-        for (int itterationOfCurrentDecks = 0; itterationOfCurrentDecks < gameSetup.getCurrentDecks(); itterationOfCurrentDecks++) {
+        for (int iterationOfCurrentDecks = 0; iterationOfCurrentDecks < gameSetup.getCurrentDecks(); iterationOfCurrentDecks++) {
             //TODO Need to calculate where to place the decks depending on how many decks exist this will be done with an array most likely
             // IE positionsForCards = {0}, {-5, 5}, {-10, 0, -10} and so on
             Deck deck = new Deck(0,0);  // Create a new deck
             Decks.add(deck);  // Add the deck to the list of decks inside the current game
 
 
-            for (int cardItteration = 0; cardItteration < 52 + gameSetup.getCurrentJokers(); cardItteration++) {   // 52 + jokers
+            for (int cardIteration = 0; cardIteration < 52 + gameSetup.getCurrentJokers(); cardIteration++) {   // 52 + jokers
                 //System.out.println(gameSetup.getCardNameByID(cardIteration));
-                deck.addCard(gameSetup, cardItteration);
+                deck.addCard(gameSetup, cardIteration);
             }
 
         }
