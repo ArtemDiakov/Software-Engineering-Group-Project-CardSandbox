@@ -31,11 +31,10 @@ The Card Manipulation Game allows players to interact with a deck of cards in dy
 - **Project Leader (PL)**: Ewan Begley
 - **Deputy Project Leader (DPL)**: Artem Diakov
 - **Quality Assurance Manager (QAM)**: Kacper Szymanczyk
-- **Deputy Quality Assurance Manager (DQAM)**: 
+- **Deputy Quality Assurance Manager (DQAM)**: Kye Howard
 - **Team Coach**: Yasir Saleem Shaikh
 - **Team Members**:
     - Kenu Sumanasiri
-    - Kye Howard
     - Ranithu Yamasinghege
     - Ryan Dunn
     - Thomas Newcombe
