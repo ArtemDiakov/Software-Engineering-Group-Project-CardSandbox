@@ -4,23 +4,37 @@ import java.util.HashMap;
 import java.util.Map;
 
 public class GameSetup {
+    private boolean debugPrints = false;
+
     private int minJokers = 0;
     private int maxJokers = 6;
-    private int currentJokers = 3;
+    private int currentJokers = 0;
 
     private int minDecks = 1;
     private int maxDecks = 4;
     private int currentDecks = 1;
 
-    private Image[] cardsFront;
     private Image cardsBack;
 
     private Map<Integer, Image> cardFrontByID_MAP = new HashMap<>();
     private Map<Integer, String> cardNameByID_MAP = new HashMap<>();
 
     public GameSetup() {
-        cardsFront = new Image[52 + maxJokers];
-        cardsBack = null;
+        //cardsBack = new Image("file:dev/NewCards/DefaultStyle/BackGround/Back%20of%20Card.png");
+        cardsBack = new Image("file:C:\\Users\\Ewan\\IdeaProjects\\group16\\dev\\NewCards\\DefaultStyle\\Back of Card.png");
+
+
+        File imageFile = new File("dev/NewCards/DefaultStyle/Back of Card.png");
+        System.out.println("Image absolute path: " + imageFile.getAbsolutePath());
+
+        if (!imageFile.exists()) {
+            System.out.println("Image file not found at: " + imageFile.getAbsolutePath());
+        } else {
+            Image image = new Image("file:" + imageFile.getAbsolutePath());
+            System.out.println("Image loaded successfully!");
+        }
+
+
         initializeCards();
     }
 
@@ -33,16 +47,34 @@ public class GameSetup {
                 "Red joker", "Black joker", "Red joker", "Black joker", "Red joker", "Black joker"
         };
 
+
+
         for (int i = 0; i < cardNames.length; i++) {
             cardNameByID_MAP.put(i, cardNames[i]);
+
+            // NOTE I USE ABS PATH FOR STUFF ATM SOMEONE FIX THIS LATER
+            String imagePath = "file:C:\\Users\\Ewan\\IdeaProjects\\group16\\dev\\NewCards\\DefaultStyle\\" + cardNames[i] + ".png";
+            //System.out.println("\nTrying to load card front from: " + imagePath);
+
             try {
-                Image img = new Image(new File("dev/Cards/" + cardNames[i] + ".png").toURI().toString());
-                cardFrontByID_MAP.put(i, img);
+                Image image = new Image(imagePath);    // Try to load the image
+
+
+                if (image.isError()) {
+                    System.out.println("Failed to load image: " + imagePath);
+                } else {
+                    if (debugPrints){System.out.println("Successfully loaded image for: " + cardNames[i]);}
+                    cardFrontByID_MAP.put(i, image);
+                }
             } catch (Exception e) {
-                System.out.println("Failed to find card: " + cardNames[i]);
+                System.out.println("Error loading image for: " + cardNames[i]);
                 e.printStackTrace();
             }
+
         }
+
+
+
     }
 
     public String getCardNameByID(int ID) {
@@ -61,12 +93,18 @@ public class GameSetup {
         cardFrontByID_MAP.put(ID, cardFront);
     }
 
+    public Image getCardsBack() {
+        return cardsBack;
+    }
+
     public void setMultipleCardFront(Image[] cardFronts) {
         for (int i = 0; i < cardFronts.length; i++) {
             cardFrontByID_MAP.put(i, cardFronts[i]);
         }
     }
 
+    // NOTE FROM EWAN
+    // Why redefine cardNames? It can be defined once to stop errors over time like changing one and not the other.
     public void resetCardFront(){
         String[] cardNames = new String[] {
                 "Ace of Hearts", "2 of Hearts", "3 of Hearts", "4 of Hearts", "5 of Hearts", "6 of Hearts", "7 of Hearts", "8 of Hearts", "9 of Hearts", "10 of Hearts", "Jack of Hearts", "Queen of Hearts", "King of Hearts",

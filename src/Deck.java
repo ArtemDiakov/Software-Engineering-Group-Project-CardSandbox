@@ -1,3 +1,10 @@
+import javafx.scene.image.Image;
+import javafx.scene.image.ImageView;
+import javafx.scene.layout.StackPane;
+import javafx.scene.paint.Color;
+import javafx.scene.shape.Rectangle;
+
+import java.io.File;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
@@ -7,7 +14,7 @@ public class Deck {
     private int positionX;
     private int positionY;
 
-    public Deck(int positionX_Passed, int positionY_Passed){
+    public Deck(int positionX_Passed, int positionY_Passed, StackPane root){
         this.Cards = new ArrayList<>();
         this.positionX = positionX_Passed;
         this.positionY = positionY_Passed;
@@ -19,7 +26,20 @@ public class Deck {
         // NOTE Could shuffle every time when a new card is added
     }
 
-    //TODO      // Kasper
+
+    public Card getTopCard() {
+        return Cards.getLast();     // NOTE someone should test this stuff works correctly should be in the right order for in and out throughout the code
+    }
+
+
+    public void drawTopCard(GameSetup gameSetup, StackPane root) {
+        Card topCard = getTopCard();
+        topCard.drawCard(this.positionX, this.positionY, gameSetup, root);
+    }
+
+
+
+    //TODO
     //Remove card
     // If a card is removed and a deck is empty delete deck
 
