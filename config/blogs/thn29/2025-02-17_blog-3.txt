@@ -1,5 +1,5 @@
 Author: THN29
-Week: 3 (17/02/25)
+Sprint: 3 (17/02/25)
 
 Assigned actions
 ==============
@@ -14,12 +14,14 @@ UI asset design to be used for various other design stories
 
 Hours: 7
 
+
+
+Other project work
+================
 Action 3: attending the review meeting 
 
 hours: 3
 
-Other project work
-================
 Action 4: attended extra meeting via call for a final review of UI prototype 
 
 Hours: 2
