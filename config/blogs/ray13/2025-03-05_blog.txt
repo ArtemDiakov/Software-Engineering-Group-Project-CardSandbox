@@ -7,7 +7,7 @@ Assigned actions
 Action 1: DS2.2 Package diagram.
 
 
-Hours: 5
+Hours: 2
 
 
 Other project work
@@ -17,5 +17,5 @@ Attended extra meeting with group to look analyse code.
 
 Hours: 1
 
-Total hours: 6
+Total hours:3 
 
