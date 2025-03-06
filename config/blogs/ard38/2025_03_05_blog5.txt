@@ -1,0 +1,35 @@
+Author: ard38
+Sprint: 4 (24/02/25)
+
+Assigned actions
+==============
+
+Action 1: DS2.6 Sequence diagram and pseudo code
+
+I have finished the current / most up-to-date version of sequence diagram that is ready for review.
+
+Hours:2
+
+Action 3: Updating README.md file
+
+I have applied changes to README.md file according to a feedback on Monday seminar.
+
+Hours:1
+
+Other project work
+================
+Action: Attend group review meeting
+
+I have attended face-to-face meeting and we have sorted out things like: diagrams review,
+submission of diagrams, assignment of new work for next sprint and applying changes 
+according to UI slides feedback from the owner.
+
+Hours: 2
+
+Action: Coordinating work among group members, monitoring quality of work and other 
+live comunication with group members.
+
+Hours: 2
+
+
+Total hours:7
