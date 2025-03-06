@@ -28,27 +28,36 @@ The Card Manipulation Game allows players to interact with a deck of cards in dy
 
 ## Team
 
-- **Project Leader (PL)**: Ewan Begley
-- **Deputy Project Leader (DPL)**: Artem Diakov
-- **Quality Assurance Manager (QAM)**: Kacper Szymanczyk
-- **Deputy Quality Assurance Manager (DQAM)**: Kye Howard
-- **Team Coach**: Yasir Saleem Shaikh
+- **Project Leader (PL)**: Ewan Begley(ewb5)
+- **Deputy Project Leader (DPL)**: Artem Diakov(ard38)
+- **Quality Assurance Manager (QAM)**: Kacper Szymanczyk(kas149)
+- **Deputy Quality Assurance Manager (DQAM)**: Kye Howard(kyh15)
+- **Team Coach**: Yasir Saleem Shaikh(yss1)
 - **Team Members**:
-    - Kenu Sumanasiri
-    - Ranithu Yamasinghege
-    - Ryan Dunn
-    - Thomas Newcombe
+    - Kenu Sumanasiri(kes36)
+    - Ranithu Yamasinghege(ray13)
+    - Ryan Dunn(ryd15)
+    - Thomas Newcombe(thn29)
 
 ## Current Status
 
 - **Completed:**
-    - UI preview
+    - DS1: UI preview (in slides) for US1-18
+    - DS2: deployment diagram, package diagram, sequence diagram and pseudo code
+    - US3: complete coding logic, unit testing
+    - US8: complete coding logic
+    - US9: partial coding logic, partial UI
 - **In Progress:**
-    - Project Diagrams
-    - Pseudo code
+    - DS2: UML diagram, Discussion of key data structures, Table mapping user stories, State diagram
+    - US1: coding logic, UI-JavaFX, unit testing, system testing
+    - US2: coding logic, UI-JavaFX, unit testing, system testing
+    - US3: UI-JavaFX, system testing
+    - US8: UI-JavaFX, unit testing, system testing
+    - US9: coding logic, UI-JavaFX, unit testing, system testing
 - **Upcoming:**
-    - Project preview
-    - Testing units
+    - US4-7 and US10-18
+    - Change in UI slides according to feedback
+    - New package diagram
 
 ## How to Build and Run
 
