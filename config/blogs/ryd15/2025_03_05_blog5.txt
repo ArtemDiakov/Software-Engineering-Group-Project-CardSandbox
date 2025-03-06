@@ -5,7 +5,7 @@ Assigned actions
 ==============
 
 Action 1: DS2.5 - Table mapping user stories to classes.
-Read through table structure to meet user stories.
+Read through and find correct table structure to meet user stories.
 
 Hours: 1
 
