@@ -1,4 +1,8 @@
+package uk.ac.aber.dcs.gp16.Testing;
+
 import org.junit.jupiter.api.Test;
+import uk.ac.aber.dcs.gp16.System.GameSetup;
+
 import static org.junit.jupiter.api.Assertions.*;
 
 public class GameSetupTests {
@@ -11,6 +15,7 @@ public class GameSetupTests {
     }
     @Test
     void FailTest(){
+        GameSetup gameSetup = new GameSetup();
         assertEquals("Invalid ID", gameSetup.getCardNameByID(60), "Out of range given. Invalid expected.");
     }
 }

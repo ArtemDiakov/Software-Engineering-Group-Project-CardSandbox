@@ -1,10 +1,7 @@
-import javafx.scene.image.Image;
-import javafx.scene.image.ImageView;
-import javafx.scene.layout.StackPane;
-import javafx.scene.paint.Color;
-import javafx.scene.shape.Rectangle;
+package uk.ac.aber.dcs.gp16.System;
 
-import java.io.File;
+import javafx.scene.layout.StackPane;
+
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;

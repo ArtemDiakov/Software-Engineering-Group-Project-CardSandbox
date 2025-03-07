@@ -1,3 +1,5 @@
+package uk.ac.aber.dcs.gp16.System;
+
 import javafx.scene.image.Image;
 import java.io.File;
 import java.util.HashMap;
@@ -21,10 +23,10 @@ public class GameSetup {
 
     public GameSetup() {
         //cardsBack = new Image("file:dev/NewCards/DefaultStyle/BackGround/Back%20of%20Card.png");
-        cardsBack = new Image("file:C:\\Users\\Ewan\\IdeaProjects\\group16\\dev\\NewCards\\DefaultStyle\\Back of Card.png");
+        cardsBack = new Image("file:C:\\Users\\Ewan\\IdeaProjects\\group16\\dev\\NewCards\\DefaultStyle\\Back of uk.ac.aber.dcs.gp16.System.Card.png");
 
 
-        File imageFile = new File("dev/NewCards/DefaultStyle/Back of Card.png");
+        File imageFile = new File("dev/NewCards/DefaultStyle/Back of uk.ac.aber.dcs.gp16.System.Card.png");
         System.out.println("Image absolute path: " + imageFile.getAbsolutePath());
 
         if (!imageFile.exists()) {
@@ -90,7 +92,7 @@ public class GameSetup {
     }
 
     public void setCardFrontByID(int ID, Image cardFront) {
-        cardFrontByID_MAP.put(ID, cardFront);
+        cardFrontByID_MAP.replace(ID, cardFront);
     }
 
     public Image getCardsBack() {
@@ -99,7 +101,7 @@ public class GameSetup {
 
     public void setMultipleCardFront(Image[] cardFronts) {
         for (int i = 0; i < cardFronts.length; i++) {
-            cardFrontByID_MAP.put(i, cardFronts[i]);
+            cardFrontByID_MAP.replace(i, cardFronts[i]);
         }
     }
 

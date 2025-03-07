@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="768.0" prefWidth="1024.0" style="-fx-background-image: 'dev/UI assets/BackGround/DefaultBackground.jpg';" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="uk.ac.aber.dcs.gp16.UI.SceneController">
+   <children>
+      <Button fx:id="SetSpecific" contentDisplay="GRAPHIC_ONLY" graphicTextGap="0.0" layoutX="397.0" layoutY="266.0" mnemonicParsing="false" onAction="#SpecificClicked" prefHeight="74.0" prefWidth="232.0" style="-fx-background-color: transparent;" text="Set Specific Cardface" AnchorPane.bottomAnchor="428.0" AnchorPane.leftAnchor="397.0" AnchorPane.rightAnchor="395.0" AnchorPane.topAnchor="266.0">
+         <graphic>
+            <ImageView pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../dev/UI assets/settings buttons/CardFace Menus/Set_Specific_Cardface_x4.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Button fx:id="SetAll" contentDisplay="GRAPHIC_ONLY" graphicTextGap="0.0" layoutX="417.0" layoutY="362.0" mnemonicParsing="false" onAction="#AllClicked" prefHeight="74.0" prefWidth="191.0" style="-fx-background-color: transparent;" text="Set All Cardfaces" textOverrun="CLIP" AnchorPane.bottomAnchor="332.0" AnchorPane.leftAnchor="417.0" AnchorPane.rightAnchor="416.0" AnchorPane.topAnchor="362.0">
+         <graphic>
+            <ImageView pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../dev/UI assets/settings buttons/CardFace Menus/Set_All_Cardfaces_x4.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Button fx:id="RestoreCardface" contentDisplay="GRAPHIC_ONLY" graphicTextGap="0.0" layoutX="422.0" layoutY="456.0" mnemonicParsing="false" onAction="#RestoreCardfaceClicked" prefHeight="74.0" prefWidth="181.0" style="-fx-background-color: transparent;" text="Restore Cardfaces" AnchorPane.bottomAnchor="238.0" AnchorPane.leftAnchor="422.0" AnchorPane.rightAnchor="421.0" AnchorPane.topAnchor="456.0">
+         <graphic>
+            <ImageView fitWidth="248.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../dev/UI assets/settings buttons/CardFace Menus/Restore_Cardfaces_x4.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Button fx:id="exit" alignment="CENTER" contentDisplay="GRAPHIC_ONLY" graphicTextGap="0.0" layoutX="50.0" layoutY="687.0" mnemonicParsing="false" onAction="#exitClicked" prefHeight="41.0" prefWidth="84.0" style="-fx-background-color: transparent;" text="Button" AnchorPane.bottomAnchor="40.0" AnchorPane.leftAnchor="50.0" AnchorPane.rightAnchor="890.0" AnchorPane.topAnchor="687.0">
+         <graphic>
+            <ImageView pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../dev/UI assets/settings buttons/titles/exit x4.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+   </children>
+</AnchorPane>

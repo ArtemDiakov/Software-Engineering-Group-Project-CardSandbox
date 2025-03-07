@@ -1,6 +1,10 @@
+package uk.ac.aber.dcs.gp16.UI;
+
 import javafx.event.ActionEvent;
 import javafx.scene.image.Image;
 import javafx.stage.FileChooser;
+import uk.ac.aber.dcs.gp16.System.GameSetup;
+
 import java.io.File;
 
 public class SceneController {
@@ -13,7 +17,7 @@ public class SceneController {
     public void RestoreCardfaceClicked(ActionEvent e) {
         // Reinitialize the card faces
         gameSetup.resetCardFront();
-        System.out.println("Card faces restored to original images.");
+        System.out.println("uk.ac.aber.dcs.gp16.System.Card faces restored to original images.");
     }
 
     public void SpecificClicked(ActionEvent e) {

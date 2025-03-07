@@ -5,22 +5,22 @@ import java.awt.event.MouseEvent; // Import the MouseEvent and MouseAdapter
 import java.util.ArrayList;
 import java.util.List; // Correct import for List
 
-public class Deck extends JPanel {
-    private List<Card> cards; // List to store the cards in the deck
+public class uk.ac.aber.dcs.gp16.System.Deck extends JPanel {
+    private List<uk.ac.aber.dcs.gp16.System.Card> cards; // List to store the cards in the deck
     private String topCardText; // To hold the top card's text (number and suit)
     int deckXPosition = 0;
     int deckYPosition = 0;
 
-    public Deck(int x, int y, int width, int height, JPanel backgroundPanel) {
+    public uk.ac.aber.dcs.gp16.System.Deck(int x, int y, int width, int height, JPanel backgroundPanel) {
         this.deckXPosition = x;
         this.deckYPosition = y;
 
         cards = new ArrayList<>(); // Initialize the list correctly
         setLayout(null);  // Allow manual positioning of cards
-        setBounds(x, y, width, height);  // Set position and size of the Deck panel
+        setBounds(x, y, width, height);  // Set position and size of the uk.ac.aber.dcs.gp16.System.Deck panel
         topCardText = "";  // Initially no top card
 
-        // In Deck class, update the mousePressed method to pass the Deck object
+        // In uk.ac.aber.dcs.gp16.System.Deck class, update the mousePressed method to pass the uk.ac.aber.dcs.gp16.System.Deck object
         addMouseListener(new MouseAdapter() {
             @Override
             public void mousePressed(MouseEvent e) {
@@ -30,19 +30,19 @@ public class Deck extends JPanel {
                     // Show the menu next to the deck (adjust position accordingly)
                     int menuX = deckWidth; // Place menu 10px to the right of the deck
                     int menuY = 0; // Keep the menu at the same vertical position as the deck
-                    MouseOneMenu.showMenu(menuX, menuY, Deck.this, Deck.this, backgroundPanel); // Pass 'Deck.this' to the method
+                    MouseOneMenu.showMenu(menuX, menuY, uk.ac.aber.dcs.gp16.System.Deck.this, uk.ac.aber.dcs.gp16.System.Deck.this, backgroundPanel); // Pass 'uk.ac.aber.dcs.gp16.System.Deck.this' to the method
                 }
             }
         });
     }
 
     // Add a card to the deck
-    public void addCard(Card card) {
+    public void addCard(uk.ac.aber.dcs.gp16.System.Card card) {
         cards.add(card);
         add(card); // Add card to the panel to be displayed
     }
 
-    public Card getTopCard() {
+    public uk.ac.aber.dcs.gp16.System.Card getTopCard() {
         if (!cards.isEmpty()) {
             return cards.get(cards.size() - 1);  // Return the top card without removing it
         }
@@ -51,13 +51,13 @@ public class Deck extends JPanel {
 
 
         // Get the top card (removes it from the deck)
-    public Card drawTopCard() {
+    public uk.ac.aber.dcs.gp16.System.Card drawTopCard() {
         if (cards.isEmpty()) {
             System.out.println("The deck is empty.");
             return null;
         }
         // Remove and return the top card
-        Card drawnCard = cards.remove(cards.size() - 1);
+        uk.ac.aber.dcs.gp16.System.Card drawnCard = cards.remove(cards.size() - 1);
 
         // If the deck is empty, remove the deck from its parent panel
         if (cards.isEmpty()) {
@@ -66,7 +66,7 @@ public class Deck extends JPanel {
                 parentPanel.remove(this); // Remove this deck from the parent panel
                 parentPanel.revalidate(); // Revalidate the parent panel after removal
                 parentPanel.repaint(); // Repaint to update the UI
-                System.out.println("Deck is empty, and has been removed.");
+                System.out.println("uk.ac.aber.dcs.gp16.System.Deck is empty, and has been removed.");
             }
         }
 
@@ -76,7 +76,7 @@ public class Deck extends JPanel {
     // This method updates the visual top card's text to show its number and suit
     public void fillVisualTopCard() {
         if (!cards.isEmpty()) {
-            Card topCard = cards.get(cards.size() - 1); // Get the top card
+            uk.ac.aber.dcs.gp16.System.Card topCard = cards.get(cards.size() - 1); // Get the top card
             topCardText = topCard.getCardNumber() + " of " + topCard.getCardSuit(); // Set the text to display
 
 

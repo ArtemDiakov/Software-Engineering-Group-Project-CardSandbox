@@ -15,7 +15,7 @@ This project is a card manipulation game where players can shuffle, move, flip, 
 
 ## Project Description
 
-The Card Manipulation Game allows players to interact with a deck of cards in dynamic and strategic ways. Players can:
+The uk.ac.aber.dcs.gp16.System.Card Manipulation Game allows players to interact with a deck of cards in dynamic and strategic ways. Players can:
 - **Shuffle** the deck randomly.
 - **Move cards** to the top, bottom, or a random position.
 - **Flip, reveal, or rotate** single or multiple cards.
@@ -76,7 +76,7 @@ The Card Manipulation Game allows players to interact with a deck of cards in dy
 - **Images and Icons**:
     - Playing Cards: Sourced from [OpenGameArt](https://opengameart.org/content/playing-cards-vector-png).
     - Poker Table Background: Designed by [Freepik](https://www.freepik.com/free-vector/flat-design-poker-table-background_88532181.htm), used under a [Freepik License](https://www.freepik.com).
-    - Card Icons: PNG images sourced from [PNGEgg](https://www.pngegg.com/en/png-crrve) and [PNGEgg](https://www.pngegg.com/en/png-czrqi).
+    - uk.ac.aber.dcs.gp16.System.Card Icons: PNG images sourced from [PNGEgg](https://www.pngegg.com/en/png-crrve) and [PNGEgg](https://www.pngegg.com/en/png-czrqi).
 - **Fonts**:
     - Font used: [Press Start 2P](https://fonts.google.com/specimen/Press+Start+2P) from Google Fonts.
 - **Sound Effects and Music**: Licensed from [Freesound](https://freesound.org) and [OpenGameArt](https://opengameart.org).

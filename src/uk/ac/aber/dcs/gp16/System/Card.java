@@ -1,8 +1,7 @@
+package uk.ac.aber.dcs.gp16.System;
+
 import javafx.scene.image.ImageView;
 import javafx.scene.layout.StackPane;
-
-import java.awt.*;
-import java.io.File;
 
 public class Card {
     // Passed in

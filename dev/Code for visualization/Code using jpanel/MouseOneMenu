@@ -5,7 +5,7 @@ public class MouseOneMenu {
     private static JPopupMenu menu; // Menu to be shown
 
     // Show the menu at the specified position
-    public static void showMenu(int x, int y, Component parentComponent, Deck deck, JPanel backgroundPanel) {
+    public static void showMenu(int x, int y, Component parentComponent, uk.ac.aber.dcs.gp16.System.Deck deck, JPanel backgroundPanel) {
 
         // Create the menu and add options
         menu = new JPopupMenu();

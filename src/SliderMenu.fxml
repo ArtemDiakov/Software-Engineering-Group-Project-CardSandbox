@@ -6,7 +6,7 @@
 <?import javafx.scene.layout.*?>
 
 
-<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="768.0" prefWidth="1024.0" style="" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="SceneController">
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="768.0" prefWidth="1024.0" style="" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="uk.ac.aber.dcs.gp16.UI.SceneController">
    <children>
       <Slider blockIncrement="1.0" layoutX="255.0" layoutY="258.0" majorTickUnit="1.0" max="4.0" minorTickCount="0" prefHeight="33.0" prefWidth="564.0" showTickLabels="true" style="" />
       <Slider blockIncrement="1.0" layoutX="255.0" layoutY="368.0" majorTickUnit="1.0" max="4.0" minorTickCount="0" prefHeight="33.0" prefWidth="564.0" showTickLabels="true" />
@@ -15,7 +15,7 @@
             <Image url="@../dev/UI assets/slider and indicator/toggle x4.png" />
          </image>
       </ImageView>
-      <Button contentDisplay="GRAPHIC_ONLY" graphicTextGap="0.0" layoutX="52.0" layoutY="680.0" mnemonicParsing="false" prefHeight="42.0" prefWidth="106.0" style="-fx-background-color: transparent;" text="Back to Main Menu" AnchorPane.bottomAnchor="46.0" AnchorPane.leftAnchor="52.0" AnchorPane.rightAnchor="866.0" AnchorPane.topAnchor="680.0">
+      <Button contentDisplay="GRAPHIC_ONLY" graphicTextGap="0.0" layoutX="52.0" layoutY="680.0" mnemonicParsing="false" prefHeight="42.0" prefWidth="106.0" style="-fx-background-color: transparent;" text="Back to uk.ac.aber.dcs.gp16.System.Main Menu" AnchorPane.bottomAnchor="46.0" AnchorPane.leftAnchor="52.0" AnchorPane.rightAnchor="866.0" AnchorPane.topAnchor="680.0">
          <graphic>
             <ImageView pickOnBounds="true" preserveRatio="true">
                <image>
