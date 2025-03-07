@@ -1,5 +1,5 @@
 Author: kes36
-Week: 5 (03/03/25)
+Sprint: 5 (03/03/25)
 
 Assigned actions
 ==============
