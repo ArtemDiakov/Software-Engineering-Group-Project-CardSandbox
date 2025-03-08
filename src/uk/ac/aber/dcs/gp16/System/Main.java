@@ -9,12 +9,16 @@ import javafx.scene.control.Button;
 import javafx.scene.image.Image;
 import javafx.scene.image.ImageView;
 import javafx.scene.layout.*;
+import javafx.stage.FileChooser;
 import javafx.stage.Stage;
+
+import java.io.File;
 
 public class Main extends Application {
 
     @Override
     public void start(Stage stage) {
+        GameSetup gameSetup = new GameSetup();
 
         //Default button style added as a string varible
         String buttonStyle = "-fx-background-color: transparent; -fx-border-color: transparent; -fx-padding: 0;";
@@ -34,6 +38,9 @@ public class Main extends Application {
         Image menuImage = new Image("uk/ac/aber/dcs/gp16/UI/menu titles/menu x4.png");
         //Card Settings Menu
         Image cardsettingsTitle = new Image("uk/ac/aber/dcs/gp16/UI/settings buttons/CardFace Menus/Card Designs x4.png");
+        Image cardsbackdisplay = gameSetup.getCardsBack();
+        Image cardbackTitle = new Image("uk/ac/aber/dcs/gp16/UI/settings buttons/CardFace Menus/Back x4.png");
+        Image settingsButtonImage = new Image("uk/ac/aber/dcs/gp16/UI/menu titles/Settings x4.png");
 
         //Imageview initialized to make buttons and images viewable and addable to scene
         //Main Menu
@@ -51,6 +58,12 @@ public class Main extends Application {
         ImageView menuButtonView = new ImageView(menuImage);
         //Card Settings Menu
         ImageView cardsettingstitleView = new ImageView(cardsettingsTitle);
+        final ImageView[] cardbackdisplayView = {new ImageView(cardsbackdisplay)};
+            //Resizing of image
+        cardbackdisplayView[0].setFitWidth(cardsbackdisplay.getWidth() * 4);
+        cardbackdisplayView[0].setFitHeight(cardsbackdisplay.getHeight() * 4);
+        ImageView cardbacktitleView = new ImageView(cardbackTitle);
+        ImageView settingsbuttonView = new ImageView(settingsButtonImage);
 
 
         // Create a StackPane (which is essentially an empty container)
@@ -70,7 +83,6 @@ public class Main extends Application {
         stage.setScene(menuScene);
 
         // Initialize background
-        GameSetup gameSetup = new GameSetup();
         CurrentGame currentGame = new CurrentGame(gameSetup, menuRoot); // Pass the root background
         Image backgroundImage = currentGame.getBackground();// Get the background image
         // Create the BackgroundImage object, and set parameters correctly
@@ -103,6 +115,7 @@ public class Main extends Application {
         Button continueButton = new Button("", continueButtonView);
         Button menuButton = new Button("", menuButtonView);
         //Card Settings Menu
+        Button settingsButton = new Button("", settingsbuttonView);
 
         //Setting style to remove default padding etc
         //Main Menu
@@ -116,6 +129,7 @@ public class Main extends Application {
         continueButton.setStyle(buttonStyle);
         menuButton.setStyle(buttonStyle);
         //Card Settings Menu
+        settingsButton.setStyle(buttonStyle);
 
         //Functionality for the buttons(Ones in progress just print "Button Clicked!" into the terminal)
         //Main Menu
@@ -140,6 +154,23 @@ public class Main extends Application {
         });
         menuButton.setOnAction(e -> {
             stage.setScene(menuScene);});
+        settingsButton.setOnAction(e -> {
+            FileChooser fileChooser = new FileChooser();
+            fileChooser.setTitle("Select a new card back");
+            File file = fileChooser.showOpenDialog(null);  // <- 'file' is mutable
+
+            if (file != null) {
+                Image newCardImage = new Image(file.toURI().toString());
+                gameSetup.setCardsBack(newCardImage);
+                cardbackdisplayView[0] = new ImageView(newCardImage);
+                cardbackdisplayView[0].setFitWidth(168);
+                cardbackdisplayView[0].setFitHeight(240);
+                cardbackdisplayView[0].setPreserveRatio(false);
+                cardsettingsRoot.getChildren().remove(cardbackdisplayView[0]);
+                StackPane.setMargin(cardbackdisplayView[0], new Insets(0, 300, 0, 0));
+                cardsettingsRoot.getChildren().add(cardbackdisplayView[0]);
+            }
+        });
 
         //Setting positions in the scene
         //Main Menu
@@ -157,6 +188,9 @@ public class Main extends Application {
         StackPane.setMargin(menuButton, new Insets(500, 600, 0, 0));
         //Card Settings Menu
         StackPane.setMargin(cardsettingstitleView, new Insets(-500, 500, 0, 0));
+        StackPane.setMargin(cardbackdisplayView[0], new Insets(0, 300, 0, 0));
+        StackPane.setMargin(cardbacktitleView, new Insets(-300, 300, 0, 0));
+        StackPane.setMargin(settingsButton, new Insets(300, 300, 0, 0));
 
         // Add the button to the existing scene
         //Main Menu
@@ -174,6 +208,9 @@ public class Main extends Application {
         jokerRoot.getChildren().add(menuButton);
         //Card Settings Menu
         cardsettingsRoot.getChildren().add(cardsettingstitleView);
+        cardsettingsRoot.getChildren().add(cardbackdisplayView[0]);
+        cardsettingsRoot.getChildren().add(cardbacktitleView);
+        cardsettingsRoot.getChildren().add(settingsButton);
 
 
 
