@@ -125,6 +125,8 @@ public class GameSetup {
         }
     }
 
+    public void resetcardBack(){cardsBack = new Image("uk/ac/aber/dcs/gp16/UI/NewCards/DefaultStyle/Back of Card.png");}
+
     public int getCurrentDecks() {
         return currentDecks;
     }
