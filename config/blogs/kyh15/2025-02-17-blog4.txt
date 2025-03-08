@@ -1,10 +1,12 @@
 Author: kyh15
-Week: 4 (27/02/25)
+Sprint: 4 (17/02/25)
 
 Assigned actions
 ==============
 
 Action 1: DS2.1 Deployment diagram
+
+Started development of a systems diagram and documentation
 
 Hours: 3
 
