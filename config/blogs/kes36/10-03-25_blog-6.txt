@@ -13,4 +13,4 @@ Action 2: Researching JavaFX, Coding UI, Coding start menu and navigation
 Hours: 6
 
 
-Total hours: 9
+Total hours: 8
