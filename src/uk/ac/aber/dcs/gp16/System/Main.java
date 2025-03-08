@@ -41,6 +41,8 @@ public class Main extends Application {
         Image cardsbackdisplay = gameSetup.getCardsBack();
         Image cardbackTitle = new Image("uk/ac/aber/dcs/gp16/UI/settings buttons/CardFace Menus/Back x4.png");
         Image settingsButtonImage = new Image("uk/ac/aber/dcs/gp16/UI/menu titles/Settings x4.png");
+        //Back Upload Menu
+        Image uploadBack = new Image("uk/ac/aber/dcs/gp16/UI/settings buttons/CardFace Menus/Upload design x4.png");
 
         //Imageview initialized to make buttons and images viewable and addable to scene
         //Main Menu
@@ -64,6 +66,8 @@ public class Main extends Application {
         cardbackdisplayView[0].setFitHeight(cardsbackdisplay.getHeight() * 4);
         ImageView cardbacktitleView = new ImageView(cardbackTitle);
         ImageView settingsbuttonView = new ImageView(settingsButtonImage);
+        //Back upload Menu
+        ImageView uploadbackView = new ImageView(uploadBack);
 
 
         // Create a StackPane (which is essentially an empty container)
@@ -71,12 +75,14 @@ public class Main extends Application {
         StackPane settingsRoot = new StackPane();
         StackPane jokerRoot = new StackPane();
         StackPane cardsettingsRoot = new StackPane();
+        StackPane backuploadRoot = new StackPane();
 
         // Create a scene with the root pane and set the size
         Scene menuScene = new Scene(menuRoot, 800, 600);
         Scene settingsScene = new Scene(settingsRoot, 800, 600);
         Scene jokerScene = new Scene(jokerRoot, 800, 600);
         Scene cardsettingsScene = new Scene(cardsettingsRoot, 800, 600);
+        Scene blackuploadScene = new Scene(backuploadRoot, 800, 600);
 
         // Set the title and scene for the stage
         stage.setTitle("Group 16 card game");
@@ -100,6 +106,7 @@ public class Main extends Application {
         menuRoot.setBackground(background1);
         settingsRoot.setBackground(background1);
         cardsettingsRoot.setBackground(background1);
+        backuploadRoot.setBackground(background1);
 
 
 
@@ -116,6 +123,10 @@ public class Main extends Application {
         Button menuButton = new Button("", menuButtonView);
         //Card Settings Menu
         Button settingsButton = new Button("", settingsbuttonView);
+        //Back Upload Menu
+        Button uploadbackButton = new Button("", uploadbackView);
+        Button uploadexitButton = new Button("", settingsexitButtonView);
+
 
         //Setting style to remove default padding etc
         //Main Menu
@@ -130,6 +141,9 @@ public class Main extends Application {
         menuButton.setStyle(buttonStyle);
         //Card Settings Menu
         settingsButton.setStyle(buttonStyle);
+        //Back Upload Menu
+        uploadbackButton.setStyle(buttonStyle);
+        uploadexitButton.setStyle(buttonStyle);
 
         //Functionality for the buttons(Ones in progress just print "Button Clicked!" into the terminal)
         //Main Menu
@@ -151,10 +165,16 @@ public class Main extends Application {
         //Joker Menu
         continueButton.setOnAction(e -> {
             stage.setScene(cardsettingsScene);
+            cardsettingsRoot.getChildren().add(cardbackdisplayView[0]);
         });
         menuButton.setOnAction(e -> {
             stage.setScene(menuScene);});
         settingsButton.setOnAction(e -> {
+            stage.setScene(blackuploadScene);
+            backuploadRoot.getChildren().add(cardbackdisplayView[0]);
+        });
+        //Upload Back Menu
+        uploadbackButton.setOnAction(e -> {
             FileChooser fileChooser = new FileChooser();
             fileChooser.setTitle("Select a new card back");
             File file = fileChooser.showOpenDialog(null);  // <- 'file' is mutable
@@ -167,9 +187,15 @@ public class Main extends Application {
                 cardbackdisplayView[0].setFitHeight(240);
                 cardbackdisplayView[0].setPreserveRatio(false);
                 cardsettingsRoot.getChildren().remove(cardbackdisplayView[0]);
+                backuploadRoot.getChildren().remove(cardbackdisplayView[0]);
                 StackPane.setMargin(cardbackdisplayView[0], new Insets(0, 300, 0, 0));
                 cardsettingsRoot.getChildren().add(cardbackdisplayView[0]);
+                backuploadRoot.getChildren().add(cardbackdisplayView[0]);
             }
+        });
+        uploadexitButton.setOnAction(e -> {
+            stage.setScene(cardsettingsScene);
+            cardsettingsRoot.getChildren().add(cardbackdisplayView[0]);
         });
 
         //Setting positions in the scene
@@ -191,6 +217,9 @@ public class Main extends Application {
         StackPane.setMargin(cardbackdisplayView[0], new Insets(0, 300, 0, 0));
         StackPane.setMargin(cardbacktitleView, new Insets(-300, 300, 0, 0));
         StackPane.setMargin(settingsButton, new Insets(300, 300, 0, 0));
+        //Back Upload Menu
+        StackPane.setMargin(uploadbackButton, new Insets(0, -50, 0, 0));
+        StackPane.setMargin(uploadexitButton, new Insets(500, 600, 0 ,0));
 
         // Add the button to the existing scene
         //Main Menu
@@ -211,6 +240,11 @@ public class Main extends Application {
         cardsettingsRoot.getChildren().add(cardbackdisplayView[0]);
         cardsettingsRoot.getChildren().add(cardbacktitleView);
         cardsettingsRoot.getChildren().add(settingsButton);
+        //Back Upload Menu
+        backuploadRoot.getChildren().add(uploadbackButton);
+        backuploadRoot.getChildren().add(cardbackdisplayView[0]);
+        backuploadRoot.getChildren().add(uploadexitButton);
+
 
 
 
