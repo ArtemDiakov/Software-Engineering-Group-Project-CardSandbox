@@ -10,7 +10,7 @@ Heavily modified slides
 
 Hours: 6
 
-DS1.13 Display the ability to deal out a previously saved layout
+Action 2: DS1.13 Display the ability to deal out a previously saved layout
 
 Completed slides
 
@@ -19,7 +19,7 @@ Hours: 3
 Other project work
 ================
 
-Action 2: Attend Sprint Review Meeting
+Action 3: Attend Sprint Review Meeting
 
 Hours: 3
 
