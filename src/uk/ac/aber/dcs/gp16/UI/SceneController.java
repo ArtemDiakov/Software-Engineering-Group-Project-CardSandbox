@@ -17,7 +17,7 @@ public class SceneController {
     public void RestoreCardfaceClicked(ActionEvent e) {
         // Reinitialize the card faces
         gameSetup.resetCardFront();
-        System.out.println("uk.ac.aber.dcs.gp16.System.Card faces restored to original images.");
+        System.out.println("Card faces restored to original images.");
     }
 
     public void SpecificClicked(ActionEvent e) {
