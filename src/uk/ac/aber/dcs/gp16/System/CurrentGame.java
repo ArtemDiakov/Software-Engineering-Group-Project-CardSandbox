@@ -9,6 +9,8 @@ import java.util.List;
 
 public class CurrentGame {
     private List<Deck> Decks; // List to store the decks in the current game
+    String backgroundimagePath = "uk/ac/aber/dcs/gp16/UI/DefaultBackground.jpg";
+    Image backgroundImage = new Image(backgroundimagePath);
 
     public CurrentGame(GameSetup gameSetup, StackPane root) {
         Decks = new ArrayList<>();
@@ -42,5 +44,11 @@ public class CurrentGame {
 
         //System.out.println("Cards in the first deck:");
         //Decks.get(0).printDeck();  // Print all cards in the first deck
+    }
+    public Image getBackground(){
+        return backgroundImage;
+    }
+    public void setBackground(Image backgroundImage){
+        this.backgroundImage = backgroundImage;
     }
 }

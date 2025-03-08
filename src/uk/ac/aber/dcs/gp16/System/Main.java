@@ -1,70 +1,182 @@
 package uk.ac.aber.dcs.gp16.System;
 
 import javafx.application.Application;
+import javafx.application.Platform;
 import javafx.css.Style;
 import javafx.geometry.Insets;
 import javafx.scene.Scene;
 import javafx.scene.control.Button;
 import javafx.scene.image.Image;
 import javafx.scene.image.ImageView;
-import javafx.scene.layout.StackPane;
+import javafx.scene.layout.*;
 import javafx.stage.Stage;
 
 public class Main extends Application {
 
     @Override
     public void start(Stage stage) {
+
+        //Default button style added as a string varible
         String buttonStyle = "-fx-background-color: transparent; -fx-border-color: transparent; -fx-padding: 0;";
+
+        //Images initialized with source root paths
+        //Main Menu
         Image playImage = new Image("uk/ac/aber/dcs/gp16/UI/menu titles/PLAY x4.png");
         Image settingImage = new Image("uk/ac/aber/dcs/gp16/UI/menu titles/Settings x4.png");
         Image replayImage = new Image("uk/ac/aber/dcs/gp16/UI/menu titles/Replay x4.png");
         Image exitImage = new Image("uk/ac/aber/dcs/gp16/UI/menu titles/exit x4.png");
         Image sandboxTitle = new Image("uk/ac/aber/dcs/gp16/UI/menu titles/SANDBOX title x4.png");
         Image cardTitle = new Image("uk/ac/aber/dcs/gp16/UI/menu titles/CARD title x4.png");
+        //Settings Menu
+        Image settingTitle = new Image("uk/ac/aber/dcs/gp16/UI/settings buttons/titles/Settings x4.png");
+        //Joker Menu
+        Image continueImage = new Image("uk/ac/aber/dcs/gp16/UI/menu titles/continue x4.png");
+        Image menuImage = new Image("uk/ac/aber/dcs/gp16/UI/menu titles/menu x4.png");
+        //Card Settings Menu
+        Image cardsettingsTitle = new Image("uk/ac/aber/dcs/gp16/UI/settings buttons/CardFace Menus/Card Designs x4.png");
+
+        //Imageview initialized to make buttons and images viewable and addable to scene
+        //Main Menu
         ImageView playimageView = new ImageView(playImage);
         ImageView settingimageView = new ImageView(settingImage);
         ImageView replayimageView = new ImageView(replayImage);
         ImageView exitimageView = new ImageView(exitImage);
         ImageView sandboxtitleView = new ImageView(sandboxTitle);
         ImageView cardtitleView = new ImageView(cardTitle);
+        //Settings Menu
+        ImageView settingtitleView = new ImageView(settingTitle);
+        ImageView settingsexitButtonView = new ImageView(exitImage);
+        //Joker Menu
+        ImageView continueButtonView = new ImageView(continueImage);
+        ImageView menuButtonView = new ImageView(menuImage);
+        //Card Settings Menu
+        ImageView cardsettingstitleView = new ImageView(cardsettingsTitle);
+
+
         // Create a StackPane (which is essentially an empty container)
-        StackPane root = new StackPane();
+        StackPane menuRoot = new StackPane();
+        StackPane settingsRoot = new StackPane();
+        StackPane jokerRoot = new StackPane();
+        StackPane cardsettingsRoot = new StackPane();
 
         // Create a scene with the root pane and set the size
-        Scene scene = new Scene(root, 800, 600);
+        Scene menuScene = new Scene(menuRoot, 800, 600);
+        Scene settingsScene = new Scene(settingsRoot, 800, 600);
+        Scene jokerScene = new Scene(jokerRoot, 800, 600);
+        Scene cardsettingsScene = new Scene(cardsettingsRoot, 800, 600);
 
         // Set the title and scene for the stage
         stage.setTitle("Group 16 card game");
-        stage.setScene(scene);
+        stage.setScene(menuScene);
 
+        // Initialize background
         GameSetup gameSetup = new GameSetup();
-        CurrentGame currentGame = new CurrentGame(gameSetup, root);// Pass the root background
+        CurrentGame currentGame = new CurrentGame(gameSetup, menuRoot); // Pass the root background
+        Image backgroundImage = currentGame.getBackground();// Get the background image
+        // Create the BackgroundImage object, and set parameters correctly
+        BackgroundImage backgroundImage1 = new BackgroundImage(
+                backgroundImage,
+                BackgroundRepeat.NO_REPEAT,  // Do not repeat the image horizontally
+                BackgroundRepeat.NO_REPEAT,  // Do not repeat the image vertically
+                null, // Position can be left as null for default behavior
+                new BackgroundSize(1, 1, true, true, false, false) // Auto resize the image
+        );
+        // Create the Background object using the BackgroundImage
+        Background background1 = new Background(backgroundImage1);
+        // Set the background to the different roots
+        jokerRoot.setBackground(background1);
+        menuRoot.setBackground(background1);
+        settingsRoot.setBackground(background1);
+        cardsettingsRoot.setBackground(background1);
+
+
+
+        //Buttons created with images
+        //Main Menu
         Button playButton = new Button("", playimageView);
         Button settingButton = new Button("", settingimageView);
         Button replayButton = new Button("", replayimageView);
         Button exitButton = new Button("", exitimageView);
+        //Settings Menu
+        Button settingsexitButton = new Button("", settingsexitButtonView);
+        //Joker Menu
+        Button continueButton = new Button("", continueButtonView);
+        Button menuButton = new Button("", menuButtonView);
+        //Card Settings Menu
+
+        //Setting style to remove default padding etc
+        //Main Menu
         playButton.setStyle(buttonStyle);
         settingButton.setStyle(buttonStyle);
         replayButton.setStyle(buttonStyle);
         exitButton.setStyle(buttonStyle);
-        playButton.setOnAction(e -> System.out.println("Button clicked!"));
-        settingButton.setOnAction(e -> System.out.println("Button clicked!"));
+        //Settings Menu
+        settingsexitButton.setStyle(buttonStyle);
+        //Joker Menu
+        continueButton.setStyle(buttonStyle);
+        menuButton.setStyle(buttonStyle);
+        //Card Settings Menu
+
+        //Functionality for the buttons(Ones in progress just print "Button Clicked!" into the terminal)
+        //Main Menu
+        playButton.setOnAction(e -> {
+            stage.setScene(jokerScene);
+        });
+        settingButton.setOnAction(e -> {
+            stage.setScene(settingsScene);
+        });
         replayButton.setOnAction(e -> System.out.println("Button clicked!"));
-        exitButton.setOnAction(e -> System.out.println("Button clicked!"));
+        exitButton.setOnAction(e -> {
+            //Exits application both on platform and system
+            Platform.exit();
+            System.exit(0);});
+        //Settings Menu
+        settingsexitButton.setOnAction(e -> {
+            stage.setScene(menuScene);
+        });
+        //Joker Menu
+        continueButton.setOnAction(e -> {
+            stage.setScene(cardsettingsScene);
+        });
+        menuButton.setOnAction(e -> {
+            stage.setScene(menuScene);});
+
+        //Setting positions in the scene
+        //Main Menu
         StackPane.setMargin(sandboxtitleView, new Insets(-300, 0, 0, 0));
         StackPane.setMargin(playButton, new Insets(0, 0, 0, -300));
         StackPane.setMargin(settingButton, new Insets(0, 0, 0, 0));
         StackPane.setMargin(replayButton, new Insets(0, 0, 0, 350));
         StackPane.setMargin(exitButton, new Insets(0, 0, -100, 0));
-        StackPane.setMargin(cardtitleView, new Insets(-400, 0, 0, -100));
+        StackPane.setMargin(cardtitleView, new Insets(-382, 0, 0, -100));
+        //Settings Menu
+        StackPane.setMargin(settingtitleView, new Insets(-500, 0, 0, 0));
+        StackPane.setMargin(settingsexitButton, new Insets(500, -600, 0, 0));
+        //Joker Menu
+        StackPane.setMargin(continueButton, new Insets(500, -600, 0, 0));
+        StackPane.setMargin(menuButton, new Insets(500, 600, 0, 0));
+        //Card Settings Menu
+        StackPane.setMargin(cardsettingstitleView, new Insets(-500, 500, 0, 0));
 
-        // Add the button to the existing layout
-        root.getChildren().add(sandboxtitleView);
-        root.getChildren().add(playButton);
-        root.getChildren().add(settingButton);
-        root.getChildren().add(replayButton);
-        root.getChildren().add(exitButton);
-        root.getChildren().add(cardtitleView);
+        // Add the button to the existing scene
+        //Main Menu
+        menuRoot.getChildren().add(sandboxtitleView);
+        menuRoot.getChildren().add(playButton);
+        menuRoot.getChildren().add(settingButton);
+        menuRoot.getChildren().add(replayButton);
+        menuRoot.getChildren().add(exitButton);
+        menuRoot.getChildren().add(cardtitleView);
+        //Settings
+        settingsRoot.getChildren().add(settingtitleView);
+        settingsRoot.getChildren().add(settingsexitButton);
+        //Joker Menu
+        jokerRoot.getChildren().add(continueButton);
+        jokerRoot.getChildren().add(menuButton);
+        //Card Settings Menu
+        cardsettingsRoot.getChildren().add(cardsettingstitleView);
+
+
+
 
 
 
