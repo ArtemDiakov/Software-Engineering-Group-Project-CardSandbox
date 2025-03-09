@@ -63,42 +63,9 @@ public class GameSetup {
             debugPrint("Image loaded successfully!");
         }
 
-        initializeCards();
     }
 
     // Artem - Do you need to initialise exactly 52 cards + 6 jokers? Or what player has chosen? same goes for resetCardFront()
-    private void initializeCards() {
-        String[] cardNames = new String[] {
-                "Ace of Hearts", "2 of Hearts", "3 of Hearts", "4 of Hearts", "5 of Hearts", "6 of Hearts", "7 of Hearts", "8 of Hearts", "9 of Hearts", "10 of Hearts", "Jack of Hearts", "Queen of Hearts", "King of Hearts",
-                "Ace of Diamonds", "2 of Diamonds", "3 of Diamonds", "4 of Diamonds", "5 of Diamonds", "6 of Diamonds", "7 of Diamonds", "8 of Diamonds", "9 of Diamonds", "10 of Diamonds", "Jack of Diamonds", "Queen of Diamonds", "King of Diamonds",
-                "Ace of Clubs", "2 of Clubs", "3 of Clubs", "4 of Clubs", "5 of Clubs", "6 of Clubs", "7 of Clubs", "8 of Clubs", "9 of Clubs", "10 of Clubs", "Jack of Clubs", "Queen of Clubs", "King of Clubs",
-                "Ace of Spades", "2 of Spades", "3 of Spades", "4 of Spades", "5 of Spades", "6 of Spades", "7 of Spades", "8 of Spades", "9 of Spades", "10 of Spades", "Jack of Spades", "Queen of Spades", "King of Spades",
-                "Red joker", "Black joker", "Red joker", "Black joker", "Red joker", "Black joker"
-        };
-
-        for (int i = 0; i < cardNames.length; i++) {
-            cardNameByID_MAP.put(i, cardNames[i]);
-
-            // NOTE I USE ABS PATH FOR STUFF ATM SOMEONE FIX THIS LATER
-            String imagePath = "file:C:\\Users\\Ewan\\IdeaProjects\\group16\\dev\\NewCards\\DefaultStyle\\" + cardNames[i] + ".png";
-            //debugPrint("\nTrying to load card front from: " + imagePath);
-
-            try {
-                Image image = new Image(imagePath);    // Try to load the image
-
-
-                if (image.isError()) {
-                    debugPrint("Failed to load image: " + imagePath);
-                } else {
-                    if (debugPrints){debugPrint("Successfully loaded image for: " + cardNames[i]);}
-                    cardFrontByID_MAP.put(i, image);
-                }
-            } catch (Exception e) {
-                debugPrint("Error loading image for: " + cardNames[i]);
-                e.printStackTrace();
-            }
-        }
-    }
 
 
 
@@ -111,24 +78,6 @@ public class GameSetup {
     // NOTE FROM EWAN
     // Why redefine cardNames? It can be defined once to stop errors over time like changing one and not the other.
     //Artem - I agree
-    public void resetCardFront(){
-        String[] cardNames = new String[] {
-                "Ace of Hearts", "2 of Hearts", "3 of Hearts", "4 of Hearts", "5 of Hearts", "6 of Hearts", "7 of Hearts", "8 of Hearts", "9 of Hearts", "10 of Hearts", "Jack of Hearts", "Queen of Hearts", "King of Hearts",
-                "Ace of Diamonds", "2 of Diamonds", "3 of Diamonds", "4 of Diamonds", "5 of Diamonds", "6 of Diamonds", "7 of Diamonds", "8 of Diamonds", "9 of Diamonds", "10 of Diamonds", "Jack of Diamonds", "Queen of Diamonds", "King of Diamonds",
-                "Ace of Clubs", "2 of Clubs", "3 of Clubs", "4 of Clubs", "5 of Clubs", "6 of Clubs", "7 of Clubs", "8 of Clubs", "9 of Clubs", "10 of Clubs", "Jack of Clubs", "Queen of Clubs", "King of Clubs",
-                "Ace of Spades", "2 of Spades", "3 of Spades", "4 of Spades", "5 of Spades", "6 of Spades", "7 of Spades", "8 of Spades", "9 of Spades", "10 of Spades", "Jack of Spades", "Queen of Spades", "King of Spades",
-                "Red joker", "Black joker", "Red joker", "Black joker", "Red joker", "Black joker"
-        };
-        for (int i = 0; i < cardNames.length; i++) {
-            try {
-                Image img = new Image(new File("dev/Cards/" + cardNames[i] + ".png").toURI().toString());
-                cardFrontByID_MAP.replace(i, img);
-            } catch (Exception e) {
-                debugPrint("Failed to find card: " + cardNames[i]);
-                e.printStackTrace();
-            }
-        }
-    }
 
     //Sets number of decks and checks for proper input
     public void setNumberOfDecks(int numDecks) {
@@ -160,7 +109,7 @@ public class GameSetup {
 
     //ISSUE: current code for jokers is predictable and not equally distributed
     // Setups number of decks (including jokers) in a single hashmap cardNameByID_MAP
-    private void SetupFilledDecksOnCurrentGame() {
+    public void SetupFilledDecksOnCurrentGame() {
         // clear hashmaps to avoid duplications
         cardNameByID_MAP.clear();
         cardFrontByID_MAP.clear();

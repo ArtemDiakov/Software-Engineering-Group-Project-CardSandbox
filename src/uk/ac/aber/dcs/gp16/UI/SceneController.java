@@ -16,7 +16,7 @@ public class SceneController {
 
     public void RestoreCardfaceClicked(ActionEvent e) {
         // Reinitialize the card faces
-        gameSetup.resetCardFront();
+        gameSetup.SetupFilledDecksOnCurrentGame();
         System.out.println("Card faces restored to original images.");
     }
 
