@@ -12,11 +12,11 @@ public class GameSetup {
 
     private int minJokers = 0;
     private int maxJokers = 6;
-    private int currentJokers = 0;
+    private int currentJokers = 3;
 
     private int minDecks = 1;
     private int maxDecks = 4;
-    private int currentDecks = 1;
+    private int currentDecks = 3;
 
     // Base deck without jokers
 //    private static final List<String> BASE_DECK = Arrays.asList(
@@ -109,6 +109,7 @@ public class GameSetup {
 
     //ISSUE: current code for jokers is predictable and not equally distributed
     // Setups number of decks (including jokers) in a single hashmap cardNameByID_MAP
+
     public void SetupFilledDecksOnCurrentGame() {
         // clear hashmaps to avoid duplications
         cardNameByID_MAP.clear();
@@ -116,20 +117,18 @@ public class GameSetup {
 
         int idCounter = 0; // counter for assigning unique IDs
 
-        // Setup decks
-        for (int d = 0; d < currentDecks; d++) {
-            for (String card : getStandardDeck()) { // Setup cards per deck
-                cardNameByID_MAP.put(idCounter, card);
-                cardFrontByID_MAP.put(idCounter, loadCardImage(card));
-                idCounter++;
-            }
-            for (int j = 0; j < currentJokers; j++) { // Setup jokers per deck
-                String jokerType = (j % 2 == 0) ? "Red Joker" : "Black Joker"; // Switch between black and red joker
-                cardNameByID_MAP.put(idCounter, jokerType);
-                cardFrontByID_MAP.put(idCounter, loadCardImage(jokerType));
-                idCounter++;
-            }
+        for (String card : getStandardDeck()) { // Setup cards per deck
+            cardNameByID_MAP.put(idCounter, card);
+            cardFrontByID_MAP.put(idCounter, loadCardImage(card));
+            idCounter++;
         }
+        cardNameByID_MAP.put(idCounter, "Red joker");
+        cardFrontByID_MAP.put(idCounter, loadCardImage("Red joker"));
+        idCounter++;
+
+        cardNameByID_MAP.put(idCounter, "Red joker");
+        cardFrontByID_MAP.put(idCounter, loadCardImage("Red joker"));
+
         debugPrint("Deck initialized with " + currentDecks + " decks and " + currentJokers + " jokers per deck.");
     }
 
