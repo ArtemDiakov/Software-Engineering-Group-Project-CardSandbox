@@ -132,7 +132,7 @@ public class Main extends Application {
         Scene menuScene = new Scene(menuRoot, 800, 600);
         Scene settingsScene = new Scene(settingsRoot, 800, 600);
         Scene jokerScene = new Scene(jokerRoot, 800, 600);
-        jokerScene.getStylesheets().add(getClass().getResource("joker.css").toExternalForm());
+        jokerScene.getStylesheets().add(getClass().getResource("../UI/joker.css").toExternalForm());
         Scene cardsettingsScene = new Scene(cardsettingsRoot, 800, 600);
         Scene blackuploadScene = new Scene(backuploadRoot, 800, 600);
         Scene frontchoiceScene = new Scene(frontchoiceRoot,800,600);
