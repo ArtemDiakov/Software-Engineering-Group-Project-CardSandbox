@@ -2,14 +2,19 @@ package uk.ac.aber.dcs.gp16.System;
 
 import javafx.application.Application;
 import javafx.application.Platform;
+import javafx.beans.value.ChangeListener;
+import javafx.beans.value.ObservableValue;
 import javafx.geometry.Insets;
+import javafx.geometry.Orientation;
 import javafx.scene.Scene;
 import javafx.scene.control.Button;
+import javafx.scene.control.Slider;
 import javafx.scene.image.Image;
 import javafx.scene.image.ImageView;
 import javafx.scene.layout.*;
 import javafx.stage.FileChooser;
 import javafx.stage.Stage;
+import javafx.scene.text.Text;
 
 import java.io.File;
 import java.util.concurrent.atomic.AtomicReference;
@@ -20,7 +25,7 @@ public class Main extends Application {
     public void start(Stage stage) {
         GameSetup gameSetup = new GameSetup();
 
-        //Default button style added as a string varible
+        //Default button style added as a string variable
         String buttonStyle = "-fx-background-color: transparent; -fx-border-color: transparent; -fx-padding: 0;";
 
         //Images initialized with source root paths
@@ -34,6 +39,17 @@ public class Main extends Application {
         //Settings Menu
         Image settingTitle = new Image("uk/ac/aber/dcs/gp16/UI/settings buttons/titles/Settings x4.png");
         //Joker Menu
+        Image zeroImage = new Image("uk/ac/aber/dcs/gp16/UI/numbers and frame/0 x4.png");
+        Image oneImage = new Image("uk/ac/aber/dcs/gp16/UI/numbers and frame/1 x4.png");
+        Image twoImage = new Image("uk/ac/aber/dcs/gp16/UI/numbers and frame/2 x4.png");
+        Image threeImage = new Image("uk/ac/aber/dcs/gp16/UI/numbers and frame/3 x4.png");
+        Image fourImage = new Image("uk/ac/aber/dcs/gp16/UI/numbers and frame/4 x4.png");
+        Image fiveImage = new Image("uk/ac/aber/dcs/gp16/UI/numbers and frame/5 x4.png");
+        Image sixImage = new Image("uk/ac/aber/dcs/gp16/UI/numbers and frame/6 x4.png");
+        Image frameImage = new Image("uk/ac/aber/dcs/gp16/UI/numbers and frame/frame x4.png");
+
+        Image decksImage = new Image("uk/ac/aber/dcs/gp16/UI/menu titles/Decks x4.png");
+        Image jokersImage = new Image("uk/ac/aber/dcs/gp16/UI/menu titles/Jokers x4.png");
         Image continueImage = new Image("uk/ac/aber/dcs/gp16/UI/menu titles/continue x4.png");
         Image menuImage = new Image("uk/ac/aber/dcs/gp16/UI/menu titles/menu x4.png");
         //Card Settings Menu
@@ -68,6 +84,12 @@ public class Main extends Application {
         ImageView settingtitleView = new ImageView(settingTitle);
         ImageView settingsexitButtonView = new ImageView(exitImage);
         //Joker Menu
+        ImageView numOfDecksFrameView = new ImageView(frameImage);
+        ImageView numOfJokersFrameView = new ImageView(frameImage);
+        ImageView numOfDecksView = new ImageView(oneImage);
+        ImageView numOfJokersView = new ImageView(zeroImage);
+        ImageView decksImageView = new ImageView(decksImage);
+        ImageView jokersImageView = new ImageView(jokersImage);
         ImageView continueButtonView = new ImageView(continueImage);
         ImageView menuButtonView = new ImageView(menuImage);
         //Card Settings Menu
@@ -110,6 +132,7 @@ public class Main extends Application {
         Scene menuScene = new Scene(menuRoot, 800, 600);
         Scene settingsScene = new Scene(settingsRoot, 800, 600);
         Scene jokerScene = new Scene(jokerRoot, 800, 600);
+        jokerScene.getStylesheets().add(getClass().getResource("joker.css").toExternalForm());
         Scene cardsettingsScene = new Scene(cardsettingsRoot, 800, 600);
         Scene blackuploadScene = new Scene(backuploadRoot, 800, 600);
         Scene frontchoiceScene = new Scene(frontchoiceRoot,800,600);
@@ -156,6 +179,12 @@ public class Main extends Application {
         //Joker Menu
         Button continueButton = new Button("", continueButtonView);
         Button menuButton = new Button("", menuButtonView);
+        Slider slDecks = new Slider(1,4,1);
+        Slider slJokers = new Slider(0,6,0);
+        VBox DecksLayout = new VBox();
+        DecksLayout.getChildren().setAll(slDecks);
+        VBox JokersLayout = new VBox();
+        JokersLayout.getChildren().setAll(slJokers);
         //Card Settings Menu
         Button backsettingsButton = new Button("", settingsbuttonView);
         Button continuedefButton = new Button("", continuedefbuttonView);
@@ -224,9 +253,64 @@ public class Main extends Application {
         continueButton.setOnAction(e -> {
             stage.setScene(cardsettingsScene);
             cardsettingsRoot.getChildren().add(cardbackdisplayView[0]);
+            gameSetup.setNumberOfDecks((int) slDecks.getValue());
+            gameSetup.setNumberOfJokers((int) slJokers.getValue());
+            System.out.println("Current decks:"+ gameSetup.getCurrentDecks());
+            System.out.println("Current Jokers:"+ gameSetup.getCurrentJokers());
         });
         menuButton.setOnAction(e -> {
             stage.setScene(menuScene);});
+        slDecks.valueProperty().addListener(new ChangeListener<Number>() {
+            public void changed(ObservableValue<? extends Number> observable, Number oldValue, Number newValue) {
+                slDecks.setValue(newValue.intValue());
+                switch(newValue.intValue()) {
+                    case 1:
+                        numOfDecksView.setImage(oneImage);
+                        break;
+                    case 2:
+                        numOfDecksView.setImage(twoImage);
+                        break;
+                    case 3:
+                        numOfDecksView.setImage(threeImage);
+                        break;
+                    case 4:
+                        numOfDecksView.setImage(fourImage);
+                        break;
+                    default:
+                        System.out.println("Invalid deck number!");
+                }
+            }
+        });
+        slJokers.valueProperty().addListener(new ChangeListener<Number>() {
+            public void changed(ObservableValue<? extends Number> observable, Number oldValue, Number newValue) {
+                slJokers.setValue(newValue.intValue());
+                switch(newValue.intValue()) {
+                    case 0:
+                        numOfJokersView.setImage(zeroImage);
+                        break;
+                    case 1:
+                        numOfJokersView.setImage(oneImage);
+                        break;
+                    case 2:
+                        numOfJokersView.setImage(twoImage);
+                        break;
+                    case 3:
+                        numOfJokersView.setImage(threeImage);
+                        break;
+                    case 4:
+                        numOfJokersView.setImage(fourImage);
+                        break;
+                    case 5:
+                        numOfJokersView.setImage(fiveImage);
+                        break;
+                    case 6:
+                        numOfJokersView.setImage(sixImage);
+                        break;
+                    default:
+                        System.out.println("Invalid joker number!");
+                }
+            }
+        });
         //Card Settings
         backsettingsButton.setOnAction(e -> {
             stage.setScene(blackuploadScene);
@@ -297,8 +381,16 @@ public class Main extends Application {
         StackPane.setMargin(settingtitleView, new Insets(-500, 0, 0, 0));
         StackPane.setMargin(settingsexitButton, new Insets(500, -600, 0, 0));
         //Joker Menu
+        StackPane.setMargin(numOfDecksFrameView, new Insets(0, 475, 150, 0));
+        StackPane.setMargin(numOfJokersFrameView, new Insets(100, 475, 0, 0));
+        StackPane.setMargin(numOfDecksView, new Insets(0, 475, 150, 0));
+        StackPane.setMargin(numOfJokersView, new Insets(100, 475, 0, 0));
+        StackPane.setMargin(decksImageView, new Insets(0, 600, 260, 335));
+        StackPane.setMargin(jokersImageView, new Insets(0, 600, 10, 400));
         StackPane.setMargin(continueButton, new Insets(500, -600, 0, 0));
         StackPane.setMargin(menuButton, new Insets(500, 600, 0, 0));
+        StackPane.setMargin(slDecks, new Insets(0, 200, 150, 200));
+        StackPane.setMargin(slJokers, new Insets(100, 200, 0, 200));
         //Card Settings Menu
         StackPane.setMargin(cardsettingstitleView, new Insets(-500, 500, 0, 0));
         StackPane.setMargin(cardbackdisplayView[0], new Insets(0, 300, 0, 0));
@@ -334,8 +426,16 @@ public class Main extends Application {
         settingsRoot.getChildren().add(settingtitleView);
         settingsRoot.getChildren().add(settingsexitButton);
         //Joker Menu
+        jokerRoot.getChildren().add(numOfDecksFrameView);
+        jokerRoot.getChildren().add(numOfJokersFrameView);
+        jokerRoot.getChildren().add(numOfDecksView);
+        jokerRoot.getChildren().add(numOfJokersView);
+        jokerRoot.getChildren().add(decksImageView);
+        jokerRoot.getChildren().add(jokersImageView);
         jokerRoot.getChildren().add(continueButton);
         jokerRoot.getChildren().add(menuButton);
+        jokerRoot.getChildren().add(slDecks);
+        jokerRoot.getChildren().add(slJokers);
         //Card Settings Menu
         cardsettingsRoot.getChildren().add(cardsettingstitleView);
         cardsettingsRoot.getChildren().add(cardbackdisplayView[0]);

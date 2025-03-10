@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.image.*?>
+<?import javafx.scene.control.*?>
+<?import java.lang.*?>
+<?import javafx.scene.layout.*?>
+
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="768.0" prefWidth="1024.0" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="uk.ac.aber.dcs.gp16.UI.SceneController">
+   <children>
+      <Button fx:id="CardbackBack" contentDisplay="GRAPHIC_ONLY" graphicTextGap="0.0" layoutX="57.0" layoutY="677.0" mnemonicParsing="false" onAction="#CardbackBackClicked" prefHeight="44.0" prefWidth="90.0" style="-fx-background-color: transparent;" text="CardbackBack" AnchorPane.bottomAnchor="47.0" AnchorPane.leftAnchor="57.0" AnchorPane.rightAnchor="877.0" AnchorPane.topAnchor="677.0">
+         <graphic>
+            <ImageView pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../dev/UI assets/settings buttons/CardFace Menus/Back x4.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Button fx:id="UploadDesignBack" contentDisplay="GRAPHIC_ONLY" graphicTextGap="0.0" layoutX="490.0" layoutY="349.0" mnemonicParsing="false" onAction="#UploadDesignClicked" prefHeight="71.0" prefWidth="129.0" style="-fx-background-color: transparent;" text="Upload Design" AnchorPane.bottomAnchor="348.0" AnchorPane.leftAnchor="490.0" AnchorPane.rightAnchor="405.0" AnchorPane.topAnchor="349.0">
+         <graphic>
+            <ImageView pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../dev/UI assets/settings buttons/CardFace Menus/Upload design x4.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <ImageView fx:id="CardbackPreview" fitHeight="150.0" layoutX="326.0" layoutY="309.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../dev/Cards/Back of Card.png" />
+         </image>
+      </ImageView>
+   </children>
+</AnchorPane>
