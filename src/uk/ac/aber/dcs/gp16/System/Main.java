@@ -43,10 +43,14 @@ public class Main extends Application {
         Image settingsButtonImage = new Image("uk/ac/aber/dcs/gp16/UI/menu titles/Settings x4.png");
         Image continuedefButtonImage = new Image("uk/ac/aber/dcs/gp16/UI/settings buttons/CardFace Menus/Continue with Default x4.png");
         Image cardsfrontdisplay = new Image("uk/ac/aber/dcs/gp16/UI/NewCards/DefaultStyle/2 of Clubs.png");
+        Image cardsfrontTitle = new Image("uk/ac/aber/dcs/gp16/UI/settings buttons/CardFace Menus/Front x4.png");
         //Back Upload Menu
         Image uploadBack = new Image("uk/ac/aber/dcs/gp16/UI/settings buttons/CardFace Menus/Upload design x4.png");
         Image restoreBack = new Image("uk/ac/aber/dcs/gp16/UI/settings buttons/CardFace Menus/Restore_Cardfaces_x4.png");
         //Front Choice Menu
+        Image setspec = new Image("uk/ac/aber/dcs/gp16/UI/settings buttons/CardFace Menus/Set_Specific_Cardface_x4.png");
+        Image setall = new Image("uk/ac/aber/dcs/gp16/UI/settings buttons/CardFace Menus/Set_All_Cardfaces_x4.png");
+        Image restore = new Image("uk/ac/aber/dcs/gp16/UI/settings buttons/CardFace Menus/Restore_Cardfaces_x4.png");
         //Front Upload Menu
         //Background Upload Menu
 
@@ -74,14 +78,20 @@ public class Main extends Application {
         cardbackdisplayView[0].setFitHeight(cardsbackdisplay.get().getHeight() * 4);
         ImageView cardbacktitleView = new ImageView(cardbackTitle);
         ImageView settingsbuttonView = new ImageView(settingsButtonImage);
+        ImageView frontsettingsbuttonView = new ImageView(settingsButtonImage);
         ImageView continuedefbuttonView = new ImageView(continuedefButtonImage);
         ImageView cardfrontdisplayView = new ImageView(cardsfrontdisplay);
         cardfrontdisplayView.setFitWidth(cardsbackdisplay.get().getWidth() * 4);
         cardfrontdisplayView.setFitHeight(cardsbackdisplay.get().getHeight() * 4);
+        ImageView cardfrontTitleView = new ImageView(cardsfrontTitle);
         //Back upload Menu
         ImageView uploadbackView = new ImageView(uploadBack);
         ImageView restoreBackView = new ImageView(restoreBack);
         //Front Choice Menu
+        ImageView setspecView = new ImageView(setspec);
+        ImageView setallView = new ImageView(setall);
+        ImageView restoreView = new ImageView(restore);
+        ImageView frontchoiceexitView = new ImageView(exitImage);
         //Front Upload Menu
         //Background Upload Menu
         //Main Game
@@ -92,6 +102,7 @@ public class Main extends Application {
         StackPane jokerRoot = new StackPane();
         StackPane cardsettingsRoot = new StackPane();
         StackPane backuploadRoot = new StackPane();
+        StackPane frontchoiceRoot = new StackPane();
         StackPane backgrounduploadRoot = new StackPane();
         StackPane mainGameRoot = new StackPane();
 
@@ -101,6 +112,7 @@ public class Main extends Application {
         Scene jokerScene = new Scene(jokerRoot, 800, 600);
         Scene cardsettingsScene = new Scene(cardsettingsRoot, 800, 600);
         Scene blackuploadScene = new Scene(backuploadRoot, 800, 600);
+        Scene frontchoiceScene = new Scene(frontchoiceRoot,800,600);
         Scene backgrounduploadScene = new Scene(backgrounduploadRoot, 800, 600);
         Scene mainGameScene = new Scene(mainGameRoot);
 
@@ -127,6 +139,7 @@ public class Main extends Application {
         settingsRoot.setBackground(background1);
         cardsettingsRoot.setBackground(background1);
         backuploadRoot.setBackground(background1);
+        frontchoiceRoot.setBackground(background1);
         backgrounduploadRoot.setBackground(background1);
         mainGameRoot.setBackground(background1);
 
@@ -144,13 +157,18 @@ public class Main extends Application {
         Button continueButton = new Button("", continueButtonView);
         Button menuButton = new Button("", menuButtonView);
         //Card Settings Menu
-        Button settingsButton = new Button("", settingsbuttonView);
+        Button backsettingsButton = new Button("", settingsbuttonView);
         Button continuedefButton = new Button("", continuedefbuttonView);
+        Button frontsettingsButton = new Button("", frontsettingsbuttonView);
         //Back Upload Menu
         Button uploadbackButton = new Button("", uploadbackView);
         Button uploadexitButton = new Button("", settingsexitButtonView);
         Button restoreBackButton = new Button("", restoreBackView);
         //Front Choice Menu
+        Button setallButton = new Button("", setallView);
+        Button setspecButton = new Button("", setspecView);
+        Button restorefrontButton = new Button("", restoreView);
+        Button frontchoiceExit = new Button("", frontchoiceexitView);
         //Front Upload Menu
         //Background Upload Menu
         Button continuebackgroundButton = new Button("", continueButtonView);
@@ -168,13 +186,18 @@ public class Main extends Application {
         continueButton.setStyle(buttonStyle);
         menuButton.setStyle(buttonStyle);
         //Card Settings Menu
-        settingsButton.setStyle(buttonStyle);
+        backsettingsButton.setStyle(buttonStyle);
         continuedefButton.setStyle(buttonStyle);
+        frontsettingsButton.setStyle(buttonStyle);
         //Back Upload Menu
         uploadbackButton.setStyle(buttonStyle);
         uploadexitButton.setStyle(buttonStyle);
         restoreBackButton.setStyle(buttonStyle);
         //Front Choice Menu
+        setallButton.setStyle(buttonStyle);
+        setspecButton.setStyle(buttonStyle);
+        restorefrontButton.setStyle(buttonStyle);
+        frontchoiceExit.setStyle(buttonStyle);
         //Front Upload Menu
         //Background Upload Menu
         continuebackgroundButton.setStyle(buttonStyle);
@@ -205,9 +228,12 @@ public class Main extends Application {
         menuButton.setOnAction(e -> {
             stage.setScene(menuScene);});
         //Card Settings
-        settingsButton.setOnAction(e -> {
+        backsettingsButton.setOnAction(e -> {
             stage.setScene(blackuploadScene);
             backuploadRoot.getChildren().add(cardbackdisplayView[0]);
+        });
+        frontsettingsButton.setOnAction(e -> {
+            stage.setScene(frontchoiceScene);
         });
         continuedefButton.setOnAction(e -> {
             stage.setScene(backgrounduploadScene);
@@ -246,6 +272,12 @@ public class Main extends Application {
             backuploadRoot.getChildren().add(cardbackdisplayView[0]);
         });
         //Front Choice Menu
+        setallButton.setOnAction(e -> System.out.println("Button clicked!"));
+        setspecButton.setOnAction(e -> System.out.println("Button clicked!"));
+        restorefrontButton.setOnAction(e -> System.out.println("Button clicked!"));
+        frontchoiceExit.setOnAction(e -> {
+            stage.setScene(cardsettingsScene);
+        });
         //Front Upload Menu
         //Background Upload Menu
         continuebackgroundButton.setOnAction(e -> {
@@ -271,7 +303,9 @@ public class Main extends Application {
         StackPane.setMargin(cardsettingstitleView, new Insets(-500, 500, 0, 0));
         StackPane.setMargin(cardbackdisplayView[0], new Insets(0, 300, 0, 0));
         StackPane.setMargin(cardbacktitleView, new Insets(-300, 300, 0, 0));
-        StackPane.setMargin(settingsButton, new Insets(300, 300, 0, 0));
+        StackPane.setMargin(cardfrontTitleView, new Insets(-300, -300, 0, 0));
+        StackPane.setMargin(backsettingsButton, new Insets(300, 300, 0, 0));
+        StackPane.setMargin(frontsettingsButton, new Insets(300, -300, 0, 0));
         StackPane.setMargin(continuedefButton, new Insets(500, -500, 0 ,0));
         StackPane.setMargin(cardfrontdisplayView, new Insets(0, -300, 0, 0));
         //Back Upload Menu
@@ -279,6 +313,10 @@ public class Main extends Application {
         StackPane.setMargin(uploadexitButton, new Insets(500, 600, 0 ,0));
         StackPane.setMargin(restoreBackButton, new Insets(200, -80,0,0));
         //Front Choice Menu
+        StackPane.setMargin(setallButton, new Insets(0, 0, 0, 0));
+        StackPane.setMargin(setspecButton, new Insets(-200, 0, 0, 0));
+        StackPane.setMargin(restorefrontButton, new Insets(200, 0, 0, 0));
+        StackPane.setMargin(frontchoiceExit, new Insets(500, 600, 0, 0));
         //Front Upload Menu
         //Background Upload Menu
         StackPane.setMargin(continuebackgroundButton, new Insets(500, -600, 0, 0));
@@ -302,7 +340,9 @@ public class Main extends Application {
         cardsettingsRoot.getChildren().add(cardsettingstitleView);
         cardsettingsRoot.getChildren().add(cardbackdisplayView[0]);
         cardsettingsRoot.getChildren().add(cardbacktitleView);
-        cardsettingsRoot.getChildren().add(settingsButton);
+        cardsettingsRoot.getChildren().add(cardfrontTitleView);
+        cardsettingsRoot.getChildren().add(backsettingsButton);
+        cardsettingsRoot.getChildren().add(frontsettingsButton);
         cardsettingsRoot.getChildren().add(continuedefButton);
         cardsettingsRoot.getChildren().add(cardfrontdisplayView);
         //Back Upload Menu
@@ -311,6 +351,10 @@ public class Main extends Application {
         backuploadRoot.getChildren().add(uploadexitButton);
         backuploadRoot.getChildren().add(restoreBackButton);
         //Front Choice Menu
+        frontchoiceRoot.getChildren().add(setallButton);
+        frontchoiceRoot.getChildren().add(setspecButton);
+        frontchoiceRoot.getChildren().add(restorefrontButton);
+        frontchoiceRoot.getChildren().add(frontchoiceExit);
         //Front Upload Menu
         //Background Upload Menu
         backgrounduploadRoot.getChildren().add(continuebackgroundButton);
