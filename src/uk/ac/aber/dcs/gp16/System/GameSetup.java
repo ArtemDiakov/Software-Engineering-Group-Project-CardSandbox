@@ -19,16 +19,20 @@ public class GameSetup {
     private int currentDecks = 3;
 
     // Base deck without jokers
-    private static final List<String> BASE_DECK = Arrays.asList(
-            "Ace of Hearts", "2 of Hearts", "3 of Hearts", "4 of Hearts", "5 of Hearts", "6 of Hearts", "7 of Hearts",
-            "8 of Hearts", "9 of Hearts", "10 of Hearts", "Jack of Hearts", "Queen of Hearts", "King of Hearts",
-            "Ace of Diamonds", "2 of Diamonds", "3 of Diamonds", "4 of Diamonds", "5 of Diamonds", "6 of Diamonds",
-            "7 of Diamonds", "8 of Diamonds", "9 of Diamonds", "10 of Diamonds", "Jack of Diamonds", "Queen of Diamonds",
-            "King of Diamonds", "Ace of Clubs", "2 of Clubs", "3 of Clubs", "4 of Clubs", "5 of Clubs", "6 of Clubs",
-            "7 of Clubs", "8 of Clubs", "9 of Clubs", "10 of Clubs", "Jack of Clubs", "Queen of Clubs", "King of Clubs",
-            "Ace of Spades", "2 of Spades", "3 of Spades", "4 of Spades", "5 of Spades", "6 of Spades", "7 of Spades",
-            "8 of Spades", "9 of Spades", "10 of Spades", "Jack of Spades", "Queen of Spades", "King of Spades"
-    );
+//    private static final List<String> BASE_DECK = Arrays.asList(
+//            "Ace of Hearts", "2 of Hearts", "3 of Hearts", "4 of Hearts", "5 of Hearts", "6 of Hearts", "7 of Hearts",
+//            "8 of Hearts", "9 of Hearts", "10 of Hearts", "Jack of Hearts", "Queen of Hearts", "King of Hearts",
+//            "Ace of Diamonds", "2 of Diamonds", "3 of Diamonds", "4 of Diamonds", "5 of Diamonds", "6 of Diamonds",
+//            "7 of Diamonds", "8 of Diamonds", "9 of Diamonds", "10 of Diamonds", "Jack of Diamonds", "Queen of Diamonds",
+//            "King of Diamonds", "Ace of Clubs", "2 of Clubs", "3 of Clubs", "4 of Clubs", "5 of Clubs", "6 of Clubs",
+//            "7 of Clubs", "8 of Clubs", "9 of Clubs", "10 of Clubs", "Jack of Clubs", "Queen of Clubs", "King of Clubs",
+//            "Ace of Spades", "2 of Spades", "3 of Spades", "4 of Spades", "5 of Spades", "6 of Spades", "7 of Spades",
+//            "8 of Spades", "9 of Spades", "10 of Spades", "Jack of Spades", "Queen of Spades", "King of Spades"
+//    );
+
+    // Joker types
+//    private static final List<String> JOKER_TYPES = Arrays.asList("Red joker", "Black joker");
+
     private Image cardsBack;
 
     private Map<Integer, Image> cardFrontByID_MAP = new HashMap<>();
@@ -128,10 +132,23 @@ public class GameSetup {
         debugPrint("Deck initialized with " + currentDecks + " decks and " + currentJokers + " jokers per deck.");
     }
 
-    // Artem - use this once BASE_DECK is uncommented
+    //Gets standard deck of 52 with no jokers
     private List<String> getStandardDeck() {
-        return BASE_DECK;
+        return Arrays.asList(
+                "Ace of Hearts", "2 of Hearts", "3 of Hearts", "4 of Hearts", "5 of Hearts", "6 of Hearts", "7 of Hearts",
+                "8 of Hearts", "9 of Hearts", "10 of Hearts", "Jack of Hearts", "Queen of Hearts", "King of Hearts",
+                "Ace of Diamonds", "2 of Diamonds", "3 of Diamonds", "4 of Diamonds", "5 of Diamonds", "6 of Diamonds",
+                "7 of Diamonds", "8 of Diamonds", "9 of Diamonds", "10 of Diamonds", "Jack of Diamonds", "Queen of Diamonds",
+                "King of Diamonds", "Ace of Clubs", "2 of Clubs", "3 of Clubs", "4 of Clubs", "5 of Clubs", "6 of Clubs",
+                "7 of Clubs", "8 of Clubs", "9 of Clubs", "10 of Clubs", "Jack of Clubs", "Queen of Clubs", "King of Clubs",
+                "Ace of Spades", "2 of Spades", "3 of Spades", "4 of Spades", "5 of Spades", "6 of Spades", "7 of Spades",
+                "8 of Spades", "9 of Spades", "10 of Spades", "Jack of Spades", "Queen of Spades", "King of Spades"
+        );
     }
+    // Artem - use this once BASE_DECK is uncommented
+//    private List<String> getStandardDeck() {
+//        return BASE_DECK;
+//    }
 
     // Load card images
     private Image loadCardImage(String cardName) {
@@ -142,6 +159,7 @@ public class GameSetup {
             return new Image("file:dev/NewCards/DefaultStyle/Placeholder.png"); // Use a default fallback image;
         }
     }
+
 
     public void resetcardBack(){cardsBack = new Image("uk/ac/aber/dcs/gp16/UI/NewCards/DefaultStyle/Back of Card.png");}
 
