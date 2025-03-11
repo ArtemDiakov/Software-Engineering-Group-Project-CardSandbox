@@ -1,0 +1,31 @@
+Author: THN29
+Sprint: 3 (19/02/25)
+
+Assigned actions
+==============
+
+Action 1: DS1.1 
+finished final slide and main menu layout for ds1.1
+
+Hours: 1
+
+Action 2: 
+UI asset design to be used for various other design stories
+
+Hours: 7
+
+
+
+Other project work
+================
+Action 3: attending the review meeting 
+
+hours: 3
+
+Action 4: attended extra meeting via call for a final review of UI prototype 
+
+Hours: 2
+
+ 
+
+Total hours: 13

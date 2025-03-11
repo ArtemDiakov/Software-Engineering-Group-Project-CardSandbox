@@ -1,0 +1,28 @@
+Author: kyh15
+Sprint: 5 (05/03/25)
+
+Assigned actions
+==============
+
+Action 1: DS2.6 Deployment diagram
+
+Finished development of the diagram.
+
+Hours: 1
+
+Action 2: PS9 Combining DS2 documents
+
+Combined current DS2 documents together into a design specification.
+
+Hours: 2
+
+Other project work
+================
+Action 3: Attend group review meeting
+
+Attended group meeting to review current sprint work and allocate new sprint work.
+
+Hours: 2
+
+
+Total hours: 5

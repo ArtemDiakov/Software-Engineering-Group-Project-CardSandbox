@@ -1,0 +1,32 @@
+Author: ard38
+Sprint: 4 (26/02/25)
+
+Assigned actions
+==============
+
+Action 1: DS2.6 Sequence diagram and pseudo code
+
+Me and Kenu have been assigned that tsk. I have created sequence diagram according
+to the current uml diagram. I have initially created different sequence diagram,
+therefore our team has multiple sequence diagrams that can be evaluated on review
+meeting and tutorial.
+
+Hours:4
+
+Action 3: Updating README.md file
+
+I have taken charge of updating our team's README document.
+
+Hours:1
+
+Other project work
+================
+Action: Attend group review meeting
+
+I have attended face-to-face meeting and we have sorted out things like: diagrams review,
+DS1.14 slides review and submission.
+
+Hours: 3
+
+
+Total hours:8

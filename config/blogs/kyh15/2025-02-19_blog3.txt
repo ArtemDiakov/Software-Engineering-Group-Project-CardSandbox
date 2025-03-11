@@ -1,0 +1,26 @@
+Author: kyh15
+Sprint: 3 (19/02/25)
+
+Assigned actions
+==============
+
+Action 1: DS1.8 Display the ability to move a players card around the table
+
+Heavily modified slides
+
+Hours: 6
+
+Action 2: DS1.13 Display the ability to deal out a previously saved layout
+
+Completed slides
+
+Hours: 3
+
+Other project work
+================
+
+Action 3: Attend Sprint Review Meeting
+
+Hours: 3
+
+Total hours: 12

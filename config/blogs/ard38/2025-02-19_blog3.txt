@@ -1,0 +1,58 @@
+Author: ard38
+Sprint: 3 (19/02/25)
+
+Assigned actions
+==============
+
+Action 1: DS1.5, DS1.17
+
+Fully completed and updated to the latest version slides.
+
+Hours: 2
+
+Action 2: DS1.11 Display the user being able to temporarily show the face of their cards
+
+Fully completed and updated slides to the latest version
+
+Hours: 3
+
+Action 3: DS1.12 Display the user being able to save their layout config
+
+I have taken over Casper's part of work since he was a little behind on the DS1.3, DS1,4
+and those stories required a lot of work done by one person.
+
+Hours: 4
+
+Action 4: Attend group review meeting
+
+I have attended face-to-face meeting and we have sorted out things like: presentation format
+work distribution, git lab managment and other.
+
+Hours: 3
+
+
+Other project work
+================
+Held an extra online meeting to review the final project before submission.
+
+Hours: 1
+
+Held an extra online meeting during the weekend to check up on people's progress of finishing
+DS1.1 -- DS1.9 & DS1.17.
+
+Hours: 2
+
+Held a personal meeting with project leader as a Project Deputy Leader, helping make decision
+on menus, work-load separation amongst members of the group, checked on the quality of documents
+and assigned new people to take over parts of the UI stories that members were not able to finish
+due to the amount of work they were given
+
+Hours: 3
+
+Held personal meetings with other members of the group directing and requesting missing
+parts of the project as well as checking on them and the amount of effort and quality of
+work they produce.
+
+Hours: 1
+
+Total hours: 19
