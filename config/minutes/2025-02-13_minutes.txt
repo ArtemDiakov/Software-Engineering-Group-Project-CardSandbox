@@ -179,4 +179,3 @@ kes36 - Update review minutes from last week
 All - Create folder for blog and create a blog for previous week
 All - Create and Assign Design Stories
 NONE	
-Anything anybody else wants to raise?
