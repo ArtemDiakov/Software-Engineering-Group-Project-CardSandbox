@@ -3,7 +3,7 @@ Meeting: Weekly Review Meeting
 Persons present: All project members except kas149 (Driving lessons)
 Place and date of meeting: Hugh Owen Library Group Room 6, Wednesday 26th Februrary
 Author: Kye Howard
-Version: 1.0
+Version: 1.1
 Circulation list: 
 - ewb5: Ewan Begley
 - ard38: Artem Diakov	
@@ -25,7 +25,6 @@ Decide what this is: Start working on DS2
 Action: All
 Status: Done
 
-2.	User backlog epics broken down into new stories: 
 DS2.1 Deployment diagram
 Action: kyh15
 Status: Rolled Over
@@ -58,11 +57,20 @@ DS1.14 Display the ability for a user to rotate the cards to any 2D Orientation
 Action: ryd15
 Status: Done
 
-Decide on the new Deputy QA Manager
-Who it is: kyh15
+PS7 Creating UI Assets
+Action: thn29
+Status: Rolled Over
+
+PS8 Write a ReadMe file
+Action: ard38
+Status: Rolled Over
 
 PS9 Combining DS2 documents
 Action: kyh15
+
+Decide on the new Deputy QA Manager
+Who it is: kyh15
+
 
 AOB 
 ===
