@@ -79,7 +79,7 @@ Status: Done
 Other matters
 -------------
 Decide on new QA Manager and deputy QA Manager:
-They are kas149,???
+They are kas149
 Action: Rolled over
 
 New business 
