@@ -3,7 +3,7 @@ Meeting: Weekly Project Meeting
 Persons present: All project members except ewb5 (ill), thn29 (ill).
 Place and date of meeting: LL-G3, Thursday, 6th March 2025.
 Author: Kye Howard
-Version: 1.1
+Version: 1.2
 Circulation list:
 - ewb5: Ewan Begley
 - ard38: Artem Diakov	
@@ -110,6 +110,7 @@ Status: Rolled Over
 
 Other matters
 -------------
+NONE
 
 New business 
 ============
@@ -132,59 +133,6 @@ NONE
 US1 is assigned story point 5.
 
 6.	Sprint Backlog stories defined.
-
-DS2.3 Class diagram
-Action: ewb5
-
-DS2.4 Discussion of key data structures
-Action: kas149
-
-DS2.5 Table mapping user stories to classes
-Action: ryd15
-
-DS2.7 State diagram
-Action: thn29
-
-PS7 Creating UI Assets
-Action: thn29
-
-US3 Define the images to be used for the cards.
-- Task 3.1: Coding
-Action: kes36
-- Task 3.2: User interface
-Action: thn29
-- Task 3.3: Detailed design
-Sequence diagram
-Action: ard38
-Status: Done
-UML diagram
-Action: ewb5
-Status: Done
-- Task 3.4: Unit testing
-Action: kes36
-- Task 3.5: System testing
-Action: ard38
-- Task 3.6: Check whether it conforms to coding standards
-Action: kas149
-
-US8 Use the mouse or trackpad or keyboard shortcut input to move a player’s cards around the table.
-- Task 8.1: Coding
-Action: ewb5
-- Task 8.2: User interface
-Action: ryd15
-- Task 8.3: Detailed design
-Sequence diagram
-Action: ard38
-Status: Done
-UML diagram
-Action: ewb5
-Status: Done
-- Task 8.4: Unit testing
-Action: ewb5
-- Task 8.5: System testing
-Action: ray13
-- Task 8.6: Check whether it conforms to coding standards
-Action: kyh15
 
 PS9.1 Maintain DS2 Documents
 Action: kyh15
@@ -241,8 +189,7 @@ Action: ryd15
 Action: kas149
 
 7.	Product Backlog refined.
-Do we need to fix any problems in Product backlog?
-No
+NONE
 
 Blogs and planning spreadsheet
 ------------------------------
