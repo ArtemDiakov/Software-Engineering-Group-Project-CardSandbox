@@ -7,42 +7,32 @@ Assigned actions
 Action 1: DS2.4 Discussion of Key Data Structures.
 
 
-Hours: 1
+Hours: 0
 
 Action 2: DS2.8 Quality Assurance Check.
 
 
-Hours: 1
+Hours: 0
 
 Action 3: SWS2 Research on JUnit.
 
 
-Hours: 1
+Hours: 0
 
 Action 4: SWS3 Research on Maven and Gradle.
 
 
-Hours: 1
+Hours: 0
 
 Action 5: US3.6 Check Whether It Conforms to Coding Standards.
 
 
-Hours: 1
+Hours: 0
 
 Other project work
 ================
-Updated minutes & assigned all tasks on gitlab accordingly.
+
+Hours: 0
 
 
-Hours: 1
-
-Attended extra meeting with group to look analyse code.
-
-Hours: 1
-
-
-Attended sprint review meeting.
-
-Hours: 2
-
-Total hours: 9
+Total hours: 0
