@@ -1,0 +1,159 @@
+Project: Group Project 16
+Meeting: Weekly Project Meeting 
+Persons present: All project members except ewb5 (ill), thn29 (ill).
+Place and date of meeting: LL-G3, Thursday, 6th March 2025.
+Author: Kacper Szymanczyk
+Version: 1.0
+Circulation list:
+- ewb5: Ewan Begley
+- ard38: Artem Diakov	
+- kyh15: Kye Howard
+- kas149: Kacper Szymanczyk	
+- thn29: Thomas Newcombe
+- ray13: Ranithu Yamasinghege
+- kes36: Kenu Sumanasiri	
+- ryd15: Ryan Dunn
+- yss1 : Yasir Saleem (Team Coach)
+
+Matters arising from previous meetings 
+======================================
+
+Report from review meeting
+--------------------------
+1. Add summary of review minute outcomes here
+
+DS2.1 Deployment diagram
+Action: kyh15
+Status: 
+
+DS2.2 Package diagram
+Action: ray13
+Status: 
+
+DS2.3 Class diagram
+Action: ewb5
+
+DS2.4 Discussion of key data structures
+Action: kas149,???
+
+DS2.5 Table mapping user stories to classes
+Action: ryd15
+
+DS2.6 Sequence diagrams and pseudo code
+Action: ard38, kes36
+
+DS2.7 State diagram
+Action: thn29
+
+DS2.8 Quality Assurance check
+Action: kas149
+
+SWS2 Research on JUnit
+Action: All
+
+SWS3 Research on Maven or Gradle
+Action: kas149
+
+US3 Define the images to be used for the cards.
+- Task 3.1: Coding
+Action: kes36
+- Task 3.2: User interface
+Action: thn29
+- Task 3.3: Detailed design
+Sequence diagram
+Action: ard38
+UML diagram
+Action: ewb5
+- Task 3.4: Unit testing
+Action: kes36
+- Task 3.5: System testing
+Action: ard38
+- Task 3.6: Check whether it conforms to coding standards
+Action: kas149
+
+US8 Use the mouse or trackpad or keyboard shortcut input to move a player’s cards around the table.
+- Task 8.1: Coding
+Action: ewb5
+- Task 8.2: Conforming to User interface
+Action: ryd15
+- Task 8.3: Detailed design
+Sequence diagram
+Action: ard38
+UML diagram
+Action: ewb5
+- Task 8.4: Unit testing
+Action: ewb5
+- Task 8.5: System testing
+Action: ray13
+- Task 8.6: Check whether it conforms to coding standards
+Action: kyh15
+
+
+
+
+
+
+2. Note changes made to GitLab lists, e.g. moves to Completed
+
+Other matters
+-------------
+
+US9 Flip Individual Cards Over
+- Task 9.1: Coding
+Action: ewb5
+- Task 9.2: User interface
+Action: ewb5
+- Task 9.3: Detailed design
+Sequence diagram
+Action: ard38
+UML diagram
+Action: ewb5
+- Task 9.4: Unit testing
+Action: thn29
+- Task 9.5: System testing
+Action: ray13
+- Task 9.6: Check whether it conforms to coding standards
+Action: kas149
+
+
+
+New business 
+============
+
+
+Retrospective
+-------------
+- Better communication between people doing UI and coding.
+- More frequent use of daily scrums.
+
+Sprint planning
+---------------
+7.	Sprint goal defined.
+Decide what this is: Complete US3,US8,US9,US1,US2.
+Action: All
+
+8.	User backlog epics broken down into new stories: 
+NONE
+
+9.	Agile planning game undertaken to size new stories.
+US1 is assigned story point 5.
+
+10.	Sprint Backlog stories defined.
+US3,US8,US9,US1,US2 COPY OVER.
+
+12.	Product Backlog refined.
+Do we need to fix any problems in Product backlog?
+
+Blogs and planning spreadsheet
+------------------------------
+We need to look at the blogs
+Missing blogs from:
+N/A
+Correct formatting of blogs:
+N/A
+
+
+AOB 
+===
+NONE	
+Anything anybody else wants to raise?
