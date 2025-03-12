@@ -2,8 +2,8 @@ Project: Group Project 16
 Meeting: Weekly Project Meeting 
 Persons present: All project members except kyh15, ray13, kes36
 Place and date of meeting: LL-G3, Thursday, 13th February 2025
-Author: Kacper Szymanczyk
-Version: 1.0
+Author: Kye Howard
+Version: 1.1
 Circulation list:
 - ewb5: Ewan Begley
 - ard38: Artem Diakov	
@@ -93,18 +93,18 @@ Need to look at this
 
 Sprint planning
 ---------------
-7.	Sprint goal defined.
+3.	Sprint goal defined.
 Decide what this is: Finish working on UI Prototype. 
 Action: All
 
-8.	User backlog epics broken down into new stories: 
+4.	User backlog epics broken down into new stories: 
 NONE
 
 
-9.	Agile planning game undertaken to size new stories.
+5.	Agile planning game undertaken to size new stories.
 Will start this next week.
 
-10.	Sprint Backlog stories defined. 
+6.	Sprint Backlog stories defined. 
 
 DS1.1 Create a UI that displays the option to define the number of decks on the table and display
 Action: thn29
@@ -158,7 +158,7 @@ DS1.18 Display the ability to turn on sound effects setting
 Action: kes36
 
 
-12.	Product Backlog refined.
+7.	Product Backlog refined.
 Do we need to fix any problems in Product backlog?
 
 Blogs and planning spreadsheet
