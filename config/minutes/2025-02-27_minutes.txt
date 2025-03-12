@@ -112,6 +112,9 @@ Action: thn29
 DS2.8 Quality Assurance check
 Action: kas149
 
+PS7 Creating UI Assets
+Action: thn29
+
 SWS2 Research on JUnit
 Action: All
 
