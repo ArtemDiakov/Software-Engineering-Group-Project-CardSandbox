@@ -3,7 +3,7 @@ Meeting: Weekly Project Meeting
 Persons present: All project members.
 Place and date of meeting: LL-G3, Thursday, 27th February 2025
 Author: Kye Howard
-Version: 1.1
+Version: 1.2
 Circulation list:
 - ewb5: Ewan Begley
 - ard38: Artem Diakov	
@@ -89,32 +89,8 @@ Will start this next week.
 
 6.	Sprint Backlog stories defined.
 
-DS2.1 Deployment diagram
-Action: kyh15
-
-DS2.2 Package diagram
-Action: ray13
-
-DS2.3 Class diagram
-Action: ewb5
-
-DS2.4 Discussion of key data structures
-Action: kas149
-
-DS2.5 Table mapping user stories to classes
-Action: ryd15
-
-DS2.6 Sequence diagrams and pseudo code
-Action: ard38, kes36
-
-DS2.7 State diagram
-Action: thn29
-
 DS2.8 Quality Assurance check
 Action: kas149
-
-PS7 Creating UI Assets
-Action: thn29
 
 PS9 Combining DS2 documents
 Action: kyh15
@@ -159,10 +135,8 @@ Action: ray13
 - Task 8.6: Check whether it conforms to coding standards
 Action: kyh15
 
-
 7.	Product Backlog refined.
-Do we need to fix any problems in Product backlog?
-No
+NONE
 
 Blogs and planning spreadsheet
 ------------------------------
