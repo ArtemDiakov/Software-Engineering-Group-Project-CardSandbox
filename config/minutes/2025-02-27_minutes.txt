@@ -71,6 +71,7 @@ New business
 
 Retrospective
 -------------
+NONE
 
 Sprint planning
 ---------------
@@ -159,9 +160,9 @@ Action: ray13
 Action: kyh15
 
 
-
 7.	Product Backlog refined.
 Do we need to fix any problems in Product backlog?
+No
 
 Blogs and planning spreadsheet
 ------------------------------
