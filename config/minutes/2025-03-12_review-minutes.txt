@@ -26,23 +26,23 @@ Status: Rolled Over
 
 DS2.3 Class diagram
 Action: ewb5
-Status: Rolled Over
+Status: Done
 
 DS2.4 Discussion of key data structures
 Action: kas149
-Status: Rolled Over
+Status: Done
 
 DS2.5 Table mapping user stories to classes
 Action: ryd15
-Status: Rolled Over
+Status: Done
 
 DS2.6 Sequence diagrams and pseudo code
 Action: ard38, kes36
-Status: Rolled Over
+Status: Done
 
 DS2.7 State diagram
 Action: thn29
-Status: Rolled Over
+Status: Done
 
 PS7 Creating UI Assets
 Action: thn29
@@ -62,6 +62,9 @@ Status: Done
 UML diagram
 Action: ewb5
 Status: Done
+State diagram
+Action: thn29
+Status: Rolled Over
 - Task 3.4: Unit testing
 Action: kes36
 Status: Rolled Over
@@ -86,6 +89,9 @@ Status: Done
 UML diagram
 Action: ewb5
 Status: Done
+State diagram
+Action: thn29
+Status: Rolled Over
 - Task 8.4: Unit testing
 Action: ewb5
 Status: Rolled Over
@@ -114,6 +120,9 @@ Status: Done
 UML diagram
 Action: ewb5
 Status: Done
+State diagram
+Action: thn29
+Status: Rolled Over
 - Task 9.4: Unit testing
 Action: thn29
 Status: Rolled Over
@@ -138,6 +147,9 @@ Status: Done
 UML diagram
 Action: ewb5
 Status: Done
+State diagram
+Action: thn29
+Status: Rolled Over
 - Task 1.4: Unit testing
 Action: ard38
 Status: Rolled Over
@@ -162,6 +174,9 @@ Status: Done
 UML diagram
 Action: ewb5
 Status: Done
+State diagram
+Action: thn29
+Status: Rolled Over
 - Task 2.4: Unit testing
 Action: ard38
 Status: Rolled Over
@@ -175,10 +190,10 @@ Status: Rolled Over
 If ewan deems necessary, remove javafx library from project structure and remove javafx vm options in edit configuration.
 Action: All
 
-Swap to maven.
+PS10 Swap to maven.
 Action: ewb5
 
-Setup fxml for javafx.
+PS11 Setup the fxml for javafx.
 Action: kyh15
 
 Adding preset cards to US3.
@@ -214,7 +229,7 @@ Acion: thn29
 Change spreadsheet to weeks from sprints.
 Action: ewb5
 
-US4
+US4 Define image used for the table background.
 - Task 4.1: Coding
 Action: kes36
 - Task 4.2: User interface
@@ -224,6 +239,8 @@ Sequence diagram
 Action: ard38
 UML diagram
 Action:ewb5
+State diagram
+Action: thn29
 - Task 4.4: Unit testing
 Action: 
 - Task 4.5: System testing
@@ -231,7 +248,7 @@ Action:
 - Task 4.6: Check whether it conforms to coding standards
 Action: 
 
-US5
+US5 Randomly shuffle a card deck.
 - Task 5.1: Coding
 Action: kes36
 - Task 5.2: User interface
@@ -241,6 +258,8 @@ Sequence diagram
 Action: ard38
 UML diagram
 Action:ewb5
+State diagram
+Action: thn29
 - Task 5.4: Unit testing
 Action: 
 - Task 5.5: System testing
@@ -248,7 +267,7 @@ Action:
 - Task 5.6: Check whether it conforms to coding standards
 Action: 
 
-US6
+US6 Use the mouse or trackpad or keyboard shortcut input to move a single card around the table.
 - Task 6.1: Coding
 Action: kas149
 - Task 6.2: User interface
@@ -258,6 +277,8 @@ Sequence diagram
 Action: ard38
 UML diagram
 Action:ewb5
+State diagram
+Action: thn29
 - Task 6.4: Unit testing
 Action: 
 - Task 6.5: System testing
@@ -265,7 +286,7 @@ Action:
 - Task 6.6: Check whether it conforms to coding standards
 Action: 
 
-US7
+US7 Reposition a card within a pack.
 - Task 7.1: Coding
 Action: kyh15
 - Task 7.2: User interface
@@ -275,6 +296,8 @@ Sequence diagram
 Action: ard38
 UML diagram
 Action:ewb5
+State diagram
+Action: thn29
 - Task 7.4: Unit testing
 Action: 
 - Task 7.5: System testing
@@ -282,7 +305,7 @@ Action:
 - Task 7.6: Check whether it conforms to coding standards
 Action: 
 
-US8
+US8 Use the mouse or trackpad or keyboard shortcut input to move a player’s cards around the table.
 - Task 8.1: Coding
 Action: ewb5
 - Task 8.2: User interface
@@ -292,6 +315,8 @@ Sequence diagram
 Action: ard38
 UML diagram
 Action:ewb5
+State diagram
+Action: thn29
 - Task 8.4: Unit testing
 Action: 
 - Task 8.5: System testing
@@ -299,7 +324,7 @@ Action:
 - Task 8.6: Check whether it conforms to coding standards
 Action: 
 
-US9
+US9 Flip individual cards over.
 - Task 9.1: Coding
 Action: thn29
 - Task 9.2: User interface
@@ -309,6 +334,8 @@ Sequence diagram
 Action: ard38
 UML diagram
 Action:ewb5
+State diagram
+Action: thn29
 - Task 9.4: Unit testing
 Action: 
 - Task 9.5: System testing
@@ -316,7 +343,7 @@ Action:
 - Task 9.6: Check whether it conforms to coding standards
 Action: 
 
-US10
+US10 Flip a group of cards over.
 - Task 10.1: Coding
 Action: thn29
 - Task 10.2: User interface
@@ -326,6 +353,8 @@ Sequence diagram
 Action: ard38
 UML diagram
 Action:ewb5
+State diagram
+Action: thn29
 - Task 10.4: Unit testing
 Action: 
 - Task 10.5: System testing
@@ -333,7 +362,7 @@ Action:
 - Task 10.6: Check whether it conforms to coding standards
 Action: 
 
-US11
+US11 Reveal a group of cards.
 - Task 11.1: Coding
 Action: thn29
 - Task 11.2: User interface
@@ -343,6 +372,8 @@ Sequence diagram
 Action: ard38
 UML diagram
 Action:ewb5
+State diagram
+Action: thn29
 - Task 11.4: Unit testing
 Action: 
 - Task 11.5: System testing
@@ -350,7 +381,7 @@ Action:
 - Task 11.6: Check whether it conforms to coding standards
 Action: 
 
-US12
+US12 Save dealing layout configuration.
 - Task 12.1: Coding
 Action: ray13
 - Task 12.2: User interface
@@ -360,6 +391,8 @@ Sequence diagram
 Action: ard38
 UML diagram
 Action: ewb5
+State diagram
+Action: thn29
 - Task 12.4: Unit testing
 Action: 
 - Task 12.5: System testing
@@ -367,7 +400,7 @@ Action:
 - Task 12.6: Check whether it conforms to coding standards
 Action: 
 
-US13
+US13 Deal out cards to match a saved layout.
 - Task 13.1: Coding
 Action: ray13
 - Task 13.2: User interface
@@ -377,6 +410,8 @@ Sequence diagram
 Action: ard38
 UML diagram
 Action:ewb5
+State diagram
+Action: thn29
 - Task 13.4: Unit testing
 Action: 
 - Task 13.5: System testing
