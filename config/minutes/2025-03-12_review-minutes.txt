@@ -306,42 +306,12 @@ Action:
 Action: 
 
 US8 Use the mouse or trackpad or keyboard shortcut input to move a player’s cards around the table.
-- Task 8.1: Coding
-Action: ewb5
 - Task 8.2: User interface
 Action: ard38
-- Task 8.3: Detailed design
-Sequence diagram
-Action: ard38
-UML diagram
-Action:ewb5
-State diagram
-Action: thn29
-- Task 8.4: Unit testing
-Action: 
-- Task 8.5: System testing
-Action: 
-- Task 8.6: Check whether it conforms to coding standards
-Action: 
 
 US9 Flip individual cards over.
-- Task 9.1: Coding
-Action: thn29
 - Task 9.2: User interface
 Action: thn29
-- Task 9.3: Detailed design
-Sequence diagram
-Action: ard38
-UML diagram
-Action:ewb5
-State diagram
-Action: thn29
-- Task 9.4: Unit testing
-Action: 
-- Task 9.5: System testing
-Action: 
-- Task 9.6: Check whether it conforms to coding standards
-Action: 
 
 US10 Flip a group of cards over.
 - Task 10.1: Coding
