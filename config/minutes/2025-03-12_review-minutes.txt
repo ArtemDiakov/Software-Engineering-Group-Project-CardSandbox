@@ -3,7 +3,7 @@ Meeting: Weekly Review Meeting
 Persons present: All project members.
 Place and date of meeting: Hugh Owen Library Group Room 6, Wednesday 12th March
 Author: Kye Howard
-Version: 1.0
+Version: 1.1
 Circulation list: 
 - ewb5: Ewan Begley
 - ard38: Artem Diakov	
@@ -19,12 +19,17 @@ Circulation list:
 Stories covered by review and their review status
 ================================================
 
+1.	Sprint goal defined.
+Decide what this is: Complete US3,US8,US9,US1,US2.
+Action: All
+Status: Rolled Over
+
 DS2.3 Class diagram
 Action: ewb5
-Status: Updated
+Status: Rolled Over
 
 DS2.4 Discussion of key data structures
-Action: kas149,???
+Action: kas149
 Status: Rolled Over
 
 DS2.5 Table mapping user stories to classes
@@ -33,11 +38,15 @@ Status: Rolled Over
 
 DS2.6 Sequence diagrams and pseudo code
 Action: ard38, kes36
-Status: Updated
+Status: Rolled Over
 
 DS2.7 State diagram
 Action: thn29
-Status: Updated
+Status: Rolled Over
+
+PS7 Creating UI Assets
+Action: thn29
+Status: Rolled Over
 
 US3 Define the images to be used for the cards.
 - Task 3.1: Coding
@@ -89,7 +98,7 @@ Status: Rolled Over
 
 PS9.1 Maintain DS2 Documents
 Action: kyh15
-Status: Updated
+Status: Rolled Over
 
 US9 Flip Individual Cards Over
 - Task 9.1: Coding
@@ -139,7 +148,7 @@ Status: Rolled Over
 Action: kas149
 Status: Rolled Over
 
-US2  Define the number of Jokers allowed in each card deck.
+US2 Define the number of Jokers allowed in each card deck.
 - Task 2.1: Coding
 Action: ard38
 Status: Done
@@ -209,37 +218,176 @@ Change spreadsheet to weeks from sprints.
 Action: ewb5
 
 US4
+- Task 4.1: Coding
 Action: kes36
+- Task 4.2: User interface
+Action: kes36
+- Task 4.3: Detailed design
+Sequence diagram
+Action: ard38
+UML diagram
+Action:ewb5
+- Task 4.4: Unit testing
+Action: 
+- Task 4.5: System testing
+Action: 
+- Task 4.6: Check whether it conforms to coding standards
+Action: 
 
 US5
+- Task 5.1: Coding
 Action: kes36
+- Task 5.2: User interface
+Action: kes36
+- Task 5.3: Detailed design
+Sequence diagram
+Action: ard38
+UML diagram
+Action:ewb5
+- Task 5.4: Unit testing
+Action: 
+- Task 5.5: System testing
+Action: 
+- Task 5.6: Check whether it conforms to coding standards
+Action: 
 
 US6
+- Task 6.1: Coding
 Action: kas149
+- Task 6.2: User interface
+Action: kas149
+- Task 6.3: Detailed design
+Sequence diagram
+Action: ard38
+UML diagram
+Action:ewb5
+- Task 6.4: Unit testing
+Action: 
+- Task 6.5: System testing
+Action: 
+- Task 6.6: Check whether it conforms to coding standards
+Action: 
 
 US7
+- Task 7.1: Coding
 Action: kyh15
-
-US8 ui swap
+- Task 7.2: User interface
+Action: kyh15
+- Task 7.3: Detailed design
+Sequence diagram
 Action: ard38
+UML diagram
+Action:ewb5
+- Task 7.4: Unit testing
+Action: 
+- Task 7.5: System testing
+Action: 
+- Task 7.6: Check whether it conforms to coding standards
+Action: 
 
-US9 to Thomas
-Action:
+US8
+- Task 8.1: Coding
+Action: ewb5
+- Task 8.2: User interface
+Action: ard38
+- Task 8.3: Detailed design
+Sequence diagram
+Action: ard38
+UML diagram
+Action:ewb5
+- Task 8.4: Unit testing
+Action: 
+- Task 8.5: System testing
+Action: 
+- Task 8.6: Check whether it conforms to coding standards
+Action: 
+
+US9
+- Task 9.1: Coding
+Action: thn29
+- Task 9.2: User interface
+Action: thn29
+- Task 9.3: Detailed design
+Sequence diagram
+Action: ard38
+UML diagram
+Action:ewb5
+- Task 9.4: Unit testing
+Action: 
+- Task 9.5: System testing
+Action: 
+- Task 9.6: Check whether it conforms to coding standards
+Action: 
 
 US10
+- Task 10.1: Coding
 Action: thn29
+- Task 10.2: User interface
+Action: thn29
+- Task 10.3: Detailed design
+Sequence diagram
+Action: ard38
+UML diagram
+Action:ewb5
+- Task 10.4: Unit testing
+Action: 
+- Task 10.5: System testing
+Action: 
+- Task 10.6: Check whether it conforms to coding standards
+Action: 
 
 US11
+- Task 11.1: Coding
 Action: thn29
+- Task 11.2: User interface
+Action: thn29
+- Task 11.3: Detailed design
+Sequence diagram
+Action: ard38
+UML diagram
+Action:ewb5
+- Task 11.4: Unit testing
+Action: 
+- Task 11.5: System testing
+Action: 
+- Task 11.6: Check whether it conforms to coding standards
+Action: 
 
-US12:
-ray13
+US12
+- Task 12.1: Coding
+Action: ray13
+- Task 12.2: User interface
+Action: ray13
+- Task 12.3: Detailed design
+Sequence diagram
+Action: ard38
+UML diagram
+Action: ewb5
+- Task 12.4: Unit testing
+Action: 
+- Task 12.5: System testing
+Action: 
+- Task 12.6: Check whether it conforms to coding standards
+Action: 
 
-US13:
-ray13
+US13
+- Task 13.1: Coding
+Action: ray13
+- Task 13.2: User interface
+Action: ray13
+- Task 13.3: Detailed design
+Sequence diagram
+Action: ard38
+UML diagram
+Action:ewb5
+- Task 13.4: Unit testing
+Action: 
+- Task 13.5: System testing
+Action: 
+- Task 13.6: Check whether it conforms to coding standards
+Action: 
 
 
-NEXT SPRINT GOAL DEFINED: Complete US3,US8,US9,US1,US2.
 AOB 
 ===
 NONE
