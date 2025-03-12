@@ -172,9 +172,6 @@ Status: Rolled Over
 Action: kas149
 Status: Rolled Over
 
-
-NEW BUSINESS:
-
 If ewan deems necessary, remove javafx library from project structure and remove javafx vm options in edit configuration.
 Action: All
 
