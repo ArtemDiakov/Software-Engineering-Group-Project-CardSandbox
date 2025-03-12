@@ -168,4 +168,3 @@ Correct formatting of blogs:
 AOB 
 ===
 NONE	
-Anything anybody else wants to raise?
