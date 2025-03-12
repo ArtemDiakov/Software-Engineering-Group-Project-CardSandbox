@@ -93,11 +93,11 @@ Need to look at this
 
 Sprint planning
 ---------------
-7.	Sprint goal defined.
+3.	Sprint goal defined.
 Decide what this is: Start working on DS2
 Action: All
 
-8.	User backlog epics broken down into new stories:
+4.	User backlog epics broken down into new stories:
 DS2.1 Deployment diagram
 Action: kyh15
 
@@ -120,10 +120,10 @@ DS2.7 State diagram
 Action: thn29
 
 
-9.	Agile planning game undertaken to size new stories.
+5.	Agile planning game undertaken to size new stories.
 Will start this next week.
 
-10.	Sprint Backlog stories defined.
+6.	Sprint Backlog stories defined.
 
 DS2.1 Deployment diagram
 Action: kyh15
@@ -153,7 +153,7 @@ PS8 Write a ReadMe file
 Action: ard38
 
 
-12.	Product Backlog refined.
+7.	Product Backlog refined.
 Do we need to fix any problems in Product backlog?
 
 Blogs and planning spreadsheet
