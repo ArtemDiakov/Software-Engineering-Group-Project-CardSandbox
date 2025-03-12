@@ -1,0 +1,21 @@
+Author: kyh15
+Sprint: 4 (26/02/25)
+
+Assigned actions
+==============
+
+Action 1: DS2.1 Deployment diagram
+
+Started development of a systems diagram and documentation
+
+Hours: 3
+
+Other Project Work
+================
+
+Action 2: Attend Sprint Review Meeting
+
+Hours: 2
+
+Total hours: 5
+

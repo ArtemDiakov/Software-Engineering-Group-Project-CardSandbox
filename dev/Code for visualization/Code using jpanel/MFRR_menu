@@ -7,7 +7,7 @@ public class MFRR_menu {
     private static JLabel burnedCardLabel; // Label to display the burned card
 
     // Show the MFRR menu at the specified position
-    public static void showMenu(int x, int y, Component parentComponent, Deck deck, JPanel backgroundPanel) {
+    public static void showMenu(int x, int y, Component parentComponent, uk.ac.aber.dcs.gp16.System.Deck deck, JPanel backgroundPanel) {
         // Create the menu and add options
         menu = new JPopupMenu();
 
@@ -20,7 +20,7 @@ public class MFRR_menu {
         moveOption.addActionListener(e -> {
             System.out.println("Move clicked");
             // Burn the top card (remove it from the deck)
-            Card burnedCard = deck.drawTopCard();
+            uk.ac.aber.dcs.gp16.System.Card burnedCard = deck.drawTopCard();
             if (burnedCard != null) {
                 System.out.println("Burned card: " + burnedCard.getCardNumber() + " of " + burnedCard.getCardSuit());
 
@@ -74,7 +74,7 @@ public class MFRR_menu {
                                     int mouseY = e.getYOnScreen();
                                     copyOfMovedCard.setLocation(mouseX - copyOfMovedCard.getWidth() / 2, mouseY - copyOfMovedCard.getHeight() / 2);
 
-                                    Deck deck = new Deck(mouseX - copyOfMovedCard.getWidth()/2, mouseY - copyOfMovedCard.getHeight()/2 , copyOfMovedCard.getWidth(), copyOfMovedCard.getHeight(), backgroundPanel);  // Set position at (100, 100) with size 120x120
+                                    uk.ac.aber.dcs.gp16.System.Deck deck = new uk.ac.aber.dcs.gp16.System.Deck(mouseX - copyOfMovedCard.getWidth()/2, mouseY - copyOfMovedCard.getHeight()/2 , copyOfMovedCard.getWidth(), copyOfMovedCard.getHeight(), backgroundPanel);  // Set position at (100, 100) with size 120x120
                                     backgroundPanel.remove(copyOfMovedCard);  // Remove the card from the background panel
 
 
@@ -105,7 +105,7 @@ public class MFRR_menu {
         flipOption.addActionListener(e -> System.out.println("Flip clicked"));
         revealOption.addActionListener(e -> {
             System.out.println("Reveal clicked");
-            Card topCard = deck.getTopCard();  // Assuming you have a getTopCard method to access the top card
+            uk.ac.aber.dcs.gp16.System.Card topCard = deck.getTopCard();  // Assuming you have a getTopCard method to access the top card
             topCard.setbackSideShowing(!topCard.getbackSideShowing());
             deck.fillVisualTopCard();
         });
@@ -113,7 +113,7 @@ public class MFRR_menu {
         rotateOption.addActionListener(e -> {
             System.out.println("Rotate clicked");
 
-            Card topCard = deck.getTopCard();  // Assuming you have a getTopCard method to access the top card
+            uk.ac.aber.dcs.gp16.System.Card topCard = deck.getTopCard();  // Assuming you have a getTopCard method to access the top card
             topCard.increaseRotation();
             deck.fillVisualTopCard();
 
@@ -134,8 +134,8 @@ public class MFRR_menu {
     private static boolean checkCollision(JPanel movedCard, JPanel backgroundPanel) {
         Component[] components = backgroundPanel.getComponents();
         for (Component component : components) {
-            if (component instanceof Deck) {
-                Deck deck = (Deck) component;
+            if (component instanceof uk.ac.aber.dcs.gp16.System.Deck) {
+                uk.ac.aber.dcs.gp16.System.Deck deck = (uk.ac.aber.dcs.gp16.System.Deck) component;
                 Rectangle deckBounds = deck.getBounds();
                 Rectangle cardBounds = movedCard.getBounds();
 

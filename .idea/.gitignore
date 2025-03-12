@@ -9,5 +9,19 @@
 /dataSources/
 /dataSources.local.xml
 
-# macOS system files
-.DS_Store
+# Ignore any temporary or system-specific files
+*.log  # Log files
+*.tmp  # Temporary files
+.DS_Store  # macOS metadata file
+Thumbs.db  # Windows metadata file
+
+# Ignore the "out" folder
+out/
+
+# Ignore the "libraries" folder
+.idea/libraries/
+
+# Ignore the system specific folders
+workspace.xml
+vcs.xml
+.idea/group16.iml

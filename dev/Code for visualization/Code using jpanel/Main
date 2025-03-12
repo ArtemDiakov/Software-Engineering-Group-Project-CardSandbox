@@ -1,7 +1,7 @@
 import javax.swing.*;
 import java.awt.*;
 
-public class Main {
+public class uk.ac.aber.dcs.gp16.System.Main {
     public static void main(String[] args) {
         // Create the background frame
         JFrame frame = new JFrame("Group project");
@@ -21,14 +21,14 @@ public class Main {
         backgroundPanel.setLayout(null); // Set layout to null for manual positioning
         frame.add(backgroundPanel);
 
-        // Create the Deck and add cards (pass position and size)
-        Deck deck = new Deck(400, 100, cardSizeX, cardSizeY, backgroundPanel);  // Set position at (100, 100) with size 120x120
-        Card card1 = new Card("Hearts", 10, cardSizeX, cardSizeY);
-        Card card2 = new Card("Spades", 7, cardSizeX, cardSizeY);
+        // Create the uk.ac.aber.dcs.gp16.System.Deck and add cards (pass position and size)
+        uk.ac.aber.dcs.gp16.System.Deck deck = new uk.ac.aber.dcs.gp16.System.Deck(400, 100, cardSizeX, cardSizeY, backgroundPanel);  // Set position at (100, 100) with size 120x120
+        uk.ac.aber.dcs.gp16.System.Card card1 = new uk.ac.aber.dcs.gp16.System.Card("Hearts", 10, cardSizeX, cardSizeY);
+        uk.ac.aber.dcs.gp16.System.Card card2 = new uk.ac.aber.dcs.gp16.System.Card("Spades", 7, cardSizeX, cardSizeY);
 
 
-        // Create the Deck and add cards (pass position and size)
-        Deck deck2 = new Deck(700, 100, cardSizeX, cardSizeY, backgroundPanel);  // Set position at (100, 100) with size 120x120
+        // Create the uk.ac.aber.dcs.gp16.System.Deck and add cards (pass position and size)
+        uk.ac.aber.dcs.gp16.System.Deck deck2 = new uk.ac.aber.dcs.gp16.System.Deck(700, 100, cardSizeX, cardSizeY, backgroundPanel);  // Set position at (100, 100) with size 120x120
 
         deck.addCard(card1);
         deck.addCard(card2);

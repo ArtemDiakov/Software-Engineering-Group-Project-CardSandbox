@@ -15,7 +15,7 @@ This project is a card manipulation game where players can shuffle, move, flip, 
 
 ## Project Description
 
-The Card Manipulation Game allows players to interact with a deck of cards in dynamic and strategic ways. Players can:
+The uk.ac.aber.dcs.gp16.System.Card Manipulation Game allows players to interact with a deck of cards in dynamic and strategic ways. Players can:
 - **Shuffle** the deck randomly.
 - **Move cards** to the top, bottom, or a random position.
 - **Flip, reveal, or rotate** single or multiple cards.
@@ -28,28 +28,36 @@ The Card Manipulation Game allows players to interact with a deck of cards in dy
 
 ## Team
 
-- **Project Leader (PL)**: Ewan Begley
-- **Deputy Project Leader (DPL)**: Artem Diakov
-- **Quality Assurance Manager (QAM)**: Kacper Szymanczyk
-- **Deputy Quality Assurance Manager (DQAM)**: 
-- **Team Coach**: Yasir Saleem Shaikh
+- **Project Leader (PL)**: Ewan Begley(ewb5)
+- **Deputy Project Leader (DPL)**: Artem Diakov(ard38)
+- **Quality Assurance Manager (QAM)**: Kacper Szymanczyk(kas149)
+- **Deputy Quality Assurance Manager (DQAM)**: Kye Howard(kyh15)
+- **Team Coach**: Yasir Saleem Shaikh(yss1)
 - **Team Members**:
-    - Kenu Sumanasiri
-    - Kye Howard
-    - Ranithu Yamasinghege
-    - Ryan Dunn
-    - Thomas Newcombe
+    - Kenu Sumanasiri(kes36)
+    - Ranithu Yamasinghege(ray13)
+    - Ryan Dunn(ryd15)
+    - Thomas Newcombe(thn29)
 
 ## Current Status
 
 - **Completed:**
-    - UI preview
+    - DS1: UI preview (in slides) for US1-18
+    - DS2: deployment diagram, package diagram, sequence diagram and pseudo code
+    - US3: complete coding logic, unit testing
+    - US8: complete coding logic
+    - US9: partial coding logic, partial UI
 - **In Progress:**
-    - Project Diagrams
-    - Pseudo code
+    - DS2: UML diagram, Discussion of key data structures, Table mapping user stories, State diagram
+    - US1: coding logic, UI-JavaFX, unit testing, system testing
+    - US2: coding logic, UI-JavaFX, unit testing, system testing
+    - US3: UI-JavaFX, system testing
+    - US8: UI-JavaFX, unit testing, system testing
+    - US9: coding logic, UI-JavaFX, unit testing, system testing
 - **Upcoming:**
-    - Project preview
-    - Testing units
+    - US4-7 and US10-18
+    - Change in UI slides according to feedback
+    - New package diagram
 
 ## How to Build and Run
 
@@ -68,7 +76,7 @@ The Card Manipulation Game allows players to interact with a deck of cards in dy
 - **Images and Icons**:
     - Playing Cards: Sourced from [OpenGameArt](https://opengameart.org/content/playing-cards-vector-png).
     - Poker Table Background: Designed by [Freepik](https://www.freepik.com/free-vector/flat-design-poker-table-background_88532181.htm), used under a [Freepik License](https://www.freepik.com).
-    - Card Icons: PNG images sourced from [PNGEgg](https://www.pngegg.com/en/png-crrve) and [PNGEgg](https://www.pngegg.com/en/png-czrqi).
+    - uk.ac.aber.dcs.gp16.System.Card Icons: PNG images sourced from [PNGEgg](https://www.pngegg.com/en/png-crrve) and [PNGEgg](https://www.pngegg.com/en/png-czrqi).
 - **Fonts**:
     - Font used: [Press Start 2P](https://fonts.google.com/specimen/Press+Start+2P) from Google Fonts.
 - **Sound Effects and Music**: Licensed from [Freesound](https://freesound.org) and [OpenGameArt](https://opengameart.org).

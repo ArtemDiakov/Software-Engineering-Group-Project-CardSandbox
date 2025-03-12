@@ -1,0 +1,19 @@
+Author: ray13
+Week: 4 (26/02/25)
+
+Assigned actions
+==============
+
+Action 1: DS2.2 Package diagram
+
+Hours: 5
+
+Other Project Work
+================
+
+Action 2: Attend Sprint Review Meeting
+
+Hours: 2
+
+Total hours: 7
+

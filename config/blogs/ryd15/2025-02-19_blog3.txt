@@ -1,0 +1,30 @@
+Author: ryd15
+Week: 3 (19/02/25)
+
+Assigned actions
+==============
+
+Action 1: DS1.14 - Discussion of task with group & messaging.
+Discussion of what UI prototype is, card game principles, structure to be followed, UI buttons to be used. 
+ 
+
+Hours: 3
+
+
+Action 2: DS1.14 - Dealing with creating UI prototype for rotation of cards.
+
+Provided UI buttons as well as following structure to create 
+rotation cards for UI prototype. Done via creation of DS1.14 slides.
+
+
+Hours: 2
+
+
+Other project work
+================
+Action 3: Brief drop-in to review meeting, (est. 10 minutes)
+
+Hours: 0
+
+
+Total hours: 5

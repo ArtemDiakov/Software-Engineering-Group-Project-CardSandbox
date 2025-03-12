@@ -1,7 +1,7 @@
 import javax.swing.*;
 import java.awt.*;
 
-public class Card extends JPanel {
+public class uk.ac.aber.dcs.gp16.System.Card extends JPanel {
     private int cardNumber;
     private String cardSuit;
     private int rotation = 0; // Rotation in degrees
@@ -9,7 +9,7 @@ public class Card extends JPanel {
     private int sizeX = 0;
     private int sizeY = 0;
 
-    public Card(String cardSuit, int cardNumber, int cardSizeX, int cardSizeY) {
+    public uk.ac.aber.dcs.gp16.System.Card(String cardSuit, int cardNumber, int cardSizeX, int cardSizeY) {
         this.cardSuit = cardSuit;
         this.cardNumber = cardNumber;
         this.sizeX = cardSizeX;
