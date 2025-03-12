@@ -132,10 +132,22 @@ Action: ryd15
 - Task 1.6: Check whether it conforms to coding standards
 Action: kas149
 
-ADD US2 stays the same
-
-LOOK THROUGH READMEFILE QAS?? GITCOMMIT
-
+US2  Define the number of Jokers allowed in each card deck.
+- Task 2.1: Coding
+Action: ard38
+- Task 2.2: User interface
+Action: kyh15
+- Task 2.3: Detailed design
+Sequence diagram
+Action: ard38
+UML diagram
+Action: ewb5
+- Task 2.4: Unit testing
+Action: ard38
+- Task 2.5: System testing
+Action: ryd15
+- Task 2.6: Check whether it conforms to coding standards
+Action: kas149
 
 
 
