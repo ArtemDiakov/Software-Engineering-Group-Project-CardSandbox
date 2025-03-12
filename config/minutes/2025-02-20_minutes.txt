@@ -119,7 +119,6 @@ Action: ard38, kes36
 DS2.7 State diagram
 Action: thn29
 
-
 5.	Agile planning game undertaken to size new stories.
 Will start this next week.
 
@@ -154,8 +153,7 @@ Action: ard38
 
 
 7.	Product Backlog refined.
-Do we need to fix any problems in Product backlog?
-No
+NONE
 
 Blogs and planning spreadsheet
 ------------------------------
