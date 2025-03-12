@@ -2,8 +2,8 @@ Project: Group Project 16
 Meeting: Weekly Project Meeting 
 Persons present: All project members.
 Place and date of meeting: LL-G3, Thursday, 27th February 2025
-Author: Kacper Szymanczyk
-Version: 1.0
+Author: Kye Howard
+Version: 1.1
 Circulation list:
 - ewb5: Ewan Begley
 - ard38: Artem Diakov	
@@ -22,56 +22,40 @@ Report from review meeting
 --------------------------
 1. Add summary of review minute outcomes here
 
-Fill out team questionnaire
-Action: All
-Status: Done
- 
-Update the sprint backlog
-Action: kas149
-Status: Done
-
-DS1.1 & DS1.3-1.9 & DS1.17
-Action: thn29, kas149, ard38, ewb5, ray13, kyh15, kes36
-Status: Done
-
-DS1.2 Display the option to define number of Jokers allowed in each card deck
-Action: thn29
-Status: Done
-
-PS5: Read SE.QA.8 (QA standards)
-Action: ryd15
-Status: Done
-
-DS1.10 Display the user being able to select a group of cards to flip over
-Action: ewb5
-Status: Done
-
-DS1.11 Display the user being able to temporarily show the face of their cards
-Action: ard38
-Status: Done
-
-DS1.12 Display the user being able to save their layout config
-Action: ard38
-Status: Done
-
-DS1.13 Display the ability to deal out a previously saved layout
+DS2.1 Deployment diagram
 Action: kyh15
-Status: Done
+Status: Rolled Over
 
-DS1.14 Display the ability for a user to rotate the cards to any 2D Orientation
-Action: ryd15
-Status: Rolled over
-
-DS1.15 Display the ability to record a game
+DS2.2 Package diagram
 Action: ray13
-Status: Done
+Status: Rolled Over
 
-DS1.16 Display the ability to auto play a previously recorded game
+DS2.3 Class diagram
 Action: ewb5
+Status: Rolled Over
+
+DS2.4 Discussion of key data structures
+Action: kas149
+Status: Rolled Over
+
+DS2.5 Table mapping user stories to classes
+Action: ryd15
 Status: Done
 
-DS1.18 Display the ability to turn on sound effects setting
-Action: kes36
+DS2.6 Sequence diagrams and pseudo code
+Action: ard38, kes36
+Status: Rolled Over
+
+DS2.7 State diagram
+Action: thn29
+Status: Rolled Over
+
+PS7 Creating UI Assets
+Action: thn29
+Status: Rolled Over
+
+PS8 Write a ReadMe file
+Action: ard38
 Status: Done
 
 2. Note changes made to GitLab lists, e.g. moves to Completed
@@ -185,4 +169,3 @@ N/A
 AOB 
 ===
 NONE	
-Anything anybody else wants to raise?
