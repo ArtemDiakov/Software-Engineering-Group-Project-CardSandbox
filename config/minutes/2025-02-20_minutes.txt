@@ -79,7 +79,7 @@ Status: Done
 Other matters
 -------------
 Decide on new QA Manager and deputy QA Manager:
-They are kas149
+They are kas149, ???
 Action: Rolled over
 
 New business 
@@ -108,7 +108,7 @@ DS2.3 Class diagram
 Action: ewb5
 
 DS2.4 Discussion of key data structures
-Action: kas149,???
+Action: kas149
 
 DS2.5 Table mapping user stories to classes
 Action: ryd15
@@ -135,7 +135,7 @@ DS2.3 Class diagram
 Action: ewb5
 
 DS2.4 Discussion of key data structures
-Action: kas149,???
+Action: kas149
 
 DS2.5 Table mapping user stories to classes
 Action: ryd15
