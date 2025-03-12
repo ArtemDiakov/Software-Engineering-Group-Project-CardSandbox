@@ -105,62 +105,10 @@ NONE
 Will start this next week.
 
 6.	Sprint Backlog stories defined. 
-
-DS1.1 Create a UI that displays the option to define the number of decks on the table and display
-Action: thn29
-
-DS1.3 Display the option to define the image used for the cards
-Action: kas149 
-
-DS1.4 Display the option to define the image used for the table background
-Action: kas149
-
-DS1.5 Display the option to chose what deck to shuffle
-Action: ard38
-
-DS1.6 Display the movement of cards on the table
-Action: ewb5
-
-DS1.7 Display the repositioning of cards within a pack
-Action: ray13
-
-DS1.8 Display the ability to move a players card around the table
-Action: kyh15
-
-DS1.9 Display the user being able to flip cards over on the table
-Action: kes36
-
-DS1.10 Display the user being able to select a group of cards to flip over
-Action: ewb5
-
-DS1.11 Display the user being able to temporarily show the face of their cards
-Action: ard38
-
-DS1.12 Display the user being able to save their layout config
-Action: kas149
-
-DS1.13 Display the ability to deal out a previously saved layout
-Action: kyh15
-
-DS1.14 Display the ability for a user to rotate the cards to any 2D Orientation
-Action: ryd15
-
-DS1.15 Display the ability to record a game
-Action: ray13
-
-DS1.16 Display the ability to auto play a previously recorded game
-Action: thn29
-
-DS1.17 Display the ability to enable a snap to grid setting that allows the cards to be snapped to a grid
-Action: ard38
-
-DS1.18 Display the ability to turn on sound effects setting
-Action: kes36
-
+NONE
 
 7.	Product Backlog refined.
-Do we need to fix any problems in Product backlog?
-No
+NONE
 
 Blogs and planning spreadsheet
 ------------------------------
