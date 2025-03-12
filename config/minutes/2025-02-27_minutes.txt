@@ -74,19 +74,19 @@ Retrospective
 
 Sprint planning
 ---------------
-7.	Sprint goal defined.
+3.	Sprint goal defined.
 Decide what this is: Finish all DS2 stories (Focus on STATIC ARCHITECTURE DESCRIPTION. Class diagrams US3&8).
 Action: All
 
-8.	User backlog epics broken down into new stories: 
+4.	User backlog epics broken down into new stories: 
 
 DS2 Broken down into 1 new story
 DS2.8 Quality Assurance check
 
-9.	Agile planning game undertaken to size new stories.
+5.	Agile planning game undertaken to size new stories.
 Will start this next week.
 
-10.	Sprint Backlog stories defined.
+6.	Sprint Backlog stories defined.
 
 DS2.1 Deployment diagram
 Action: kyh15
@@ -160,7 +160,7 @@ Action: kyh15
 
 
 
-12.	Product Backlog refined.
+7.	Product Backlog refined.
 Do we need to fix any problems in Product backlog?
 
 Blogs and planning spreadsheet
