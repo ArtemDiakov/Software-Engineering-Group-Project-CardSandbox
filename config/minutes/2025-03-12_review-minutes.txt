@@ -1,8 +1,8 @@
 Project: Group Project 16
 Meeting: Weekly Review Meeting 
 Persons present: All project members.
-Place and date of meeting: Hugh Owen Library Group Room 6, Wednesday 5th March
-Author: Kacper Szymanczyk
+Place and date of meeting: Hugh Owen Library Group Room 6, Wednesday 12th March
+Author: Kye Howard
 Version: 1.0
 Circulation list: 
 - ewb5: Ewan Begley
@@ -208,6 +208,35 @@ Acion: thn29
 Change spreadsheet to weeks from sprints.
 Action: ewb5
 
+US4
+Action: kes36
+
+US5
+Action: kes36
+
+US6
+Action: kas149
+
+US7
+Action: kyh15
+
+US8 ui swap
+Action: ard38
+
+US9 to Thomas
+Action:
+
+US10
+Action: thn29
+
+US11
+Action: thn29
+
+US12:
+ray13
+
+US13:
+ray13
 
 
 NEXT SPRINT GOAL DEFINED: Complete US3,US8,US9,US1,US2.
