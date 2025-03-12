@@ -98,7 +98,7 @@ DS2.3 Class diagram
 Action: ewb5
 
 DS2.4 Discussion of key data structures
-Action: kas149,???
+Action: kas149
 
 DS2.5 Table mapping user stories to classes
 Action: ryd15
