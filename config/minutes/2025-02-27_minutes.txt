@@ -165,7 +165,6 @@ Do we need to fix any problems in Product backlog?
 
 Blogs and planning spreadsheet
 ------------------------------
-We need to look at the blogs
 NONE
 
 
