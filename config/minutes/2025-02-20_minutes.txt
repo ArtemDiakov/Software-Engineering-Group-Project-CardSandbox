@@ -60,7 +60,7 @@ Status: Done
 
 DS1.14 Display the ability for a user to rotate the cards to any 2D Orientation
 Action: ryd15
-Status: Rolled over
+Status: Done
 
 DS1.15 Display the ability to record a game
 Action: ray13
