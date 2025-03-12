@@ -2,8 +2,8 @@ Project: Group Project 16
 Meeting: Weekly Review Meeting 
 Persons present: All project members.
 Place and date of meeting: Hugh Owen Library Group Room 6, Wednesday 5th March
-Author: Kacper Szymanczyk
-Version: 1.0
+Author: Kye Howard
+Version: 1.1
 Circulation list: 
 - ewb5: Ewan Begley
 - ard38: Artem Diakov	
@@ -21,9 +21,9 @@ Stories covered by review and their review status
 
 
 1.	Sprint goal defined.
-Decide what this is: Finish working on DS2.1 & DS2.2
-Action: kyh15, ray13
-Status: ???
+Decide what this is: Finish all DS2 stories (Focus on STATIC ARCHITECTURE DESCRIPTION. Class diagrams US3&8).
+Action: All
+Status: Done
 
 2.	User backlog epics broken down into new stories: 
 DS2.1 Deployment diagram
@@ -39,7 +39,7 @@ Action: ewb5
 Status: Rolled Over
 
 DS2.4 Discussion of key data structures
-Action: kas149,???
+Action: kas149
 Status: Rolled Over
 
 DS2.5 Table mapping user stories to classes
@@ -54,6 +54,10 @@ DS2.7 State diagram
 Action: thn29
 Status: Rolled Over
 
+PS7 Creating UI Assets
+Action: thn29
+Status: Rolled Over
+
 PS9 Combining DS2 documents
 Action: kyh15
 Status: Done
@@ -61,41 +65,52 @@ Status: Done
 US3 Define the images to be used for the cards.
 - Task 3.1: Coding
 Action: kes36
-Status: 
+Status: Rolled Over
 - Task 3.2: User interface
 Action: thn29
+Status: Rolled Over
 - Task 3.3: Detailed design
 Sequence diagram
 Action: ard38
+Status: Done
 UML diagram
 Action: ewb5
+Status: Done
 - Task 3.4: Unit testing
 Action: kes36
+Status: Rolled Over
 - Task 3.5: System testing
 Action: ard38
+Status: Rolled Over
 - Task 3.6: Check whether it conforms to coding standards
 Action: kas149
+Status: Rolled Over
 
 US8 Use the mouse or trackpad or keyboard shortcut input to move a player’s cards around the table.
 - Task 8.1: Coding
 Action: ewb5
+Status: Rolled Over
 - Task 8.2: User interface
 Action: ryd15
+Status: Rolled Over
 - Task 8.3: Detailed design
 Sequence diagram
 Action: ard38
+Status: Done
 UML diagram
 Action: ewb5
+Status: Done
 - Task 8.4: Unit testing
 Action: ewb5
+Status: Rolled Over
 - Task 8.5: System testing
 Action: ray13
+Status: Rolled Over
 - Task 8.6: Check whether it conforms to coding standards
 Action: kyh15
+Status: Rolled Over
 
-
-NEW BUSINESS:
-PS9.1 Maintaing DS2 Documents
+PS9.1 Maintain DS2 Documents
 Action: kyh15
 
 US9 Flip Individual Cards Over
@@ -150,8 +165,6 @@ Action: ryd15
 Action: kas149
 
 
-
-NEXT SPRINT GOAL DEFINED: Complete US3,US8,US9,US1,US2.
 AOB 
 ===
 NONE
