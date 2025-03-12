@@ -24,4 +24,3 @@ out/
 # Ignore the system specific folders
 workspace.xml
 vcs.xml
-.idea/group16.iml
