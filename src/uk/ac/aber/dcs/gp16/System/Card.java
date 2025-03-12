@@ -62,9 +62,6 @@ public class Card {
             cardImageView.setX(posX);
             cardImageView.setY(posY);
 
-
-
-
             // Mouse click event to toggle isFaceShowingUp and redraw the card (NOTE I JUST DID THIS FOR NOW BECAUSE I WONT FINISH DS1.08 this just flips)
             cardImageView.setOnMouseClicked(event -> {
                 isFaceShowingUp = !isFaceShowingUp;

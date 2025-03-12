@@ -144,7 +144,7 @@ public class Main extends Application {
         stage.setScene(menuScene);
 
         // Initialize background
-        CurrentGame currentGame = new CurrentGame(gameSetup, menuRoot); // Pass the root background
+        CurrentGame currentGame = new CurrentGame(menuRoot); // Pass the root background
         Image backgroundImage = currentGame.getBackground();// Get the background image
         // Create the BackgroundImage object, and set parameters correctly
         BackgroundImage backgroundImage1 = new BackgroundImage(
@@ -366,6 +366,10 @@ public class Main extends Application {
         //Background Upload Menu
         continuebackgroundButton.setOnAction(e -> {
             stage.setScene(mainGameScene);
+
+            gameSetup.startGame();
+            currentGame.CurrentGameRender(gameSetup, menuRoot);
+            System.out.println("Pressed button to create game");
         });
         //Main Game
 

@@ -40,8 +40,9 @@ public class GameSetup {
 
     //starts the game if in correct state
     public void startGame() {
-        if (gameStarted) {
+        if (gameStarted) {  // This is wrong it will only allow 1 game
             debugPrint("Game has already started.");
+            debugPrint("The game needs to clear the old game or something.");
             return;
         }
         gameStarted = true;
