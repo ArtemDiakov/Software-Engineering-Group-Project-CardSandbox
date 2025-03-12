@@ -166,10 +166,7 @@ Do we need to fix any problems in Product backlog?
 Blogs and planning spreadsheet
 ------------------------------
 We need to look at the blogs
-Missing blogs from:
-N/A
-Correct formatting of blogs:
-N/A
+NONE
 
 
 AOB 
