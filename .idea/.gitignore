@@ -19,7 +19,7 @@ Thumbs.db  # Windows metadata file
 out/
 
 # Ignore the "libraries" folder
-libraries/
+.idea/libraries/
 
 # Ignore the system specific folders
 workspace.xml
