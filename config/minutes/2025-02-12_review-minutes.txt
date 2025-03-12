@@ -49,9 +49,6 @@ Action: Done
 PS5: Read SE.QA.8 (QA standards)
 Action: Rolled Over
 
-PS5: Read SE.QA.8 (QA standards)
-Action: ryd15
-
 DS1.10 Display the user being able to select a group of cards to flip over
 Action: ewb5
 
