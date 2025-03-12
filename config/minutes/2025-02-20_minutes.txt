@@ -155,6 +155,7 @@ Action: ard38
 
 7.	Product Backlog refined.
 Do we need to fix any problems in Product backlog?
+No
 
 Blogs and planning spreadsheet
 ------------------------------
