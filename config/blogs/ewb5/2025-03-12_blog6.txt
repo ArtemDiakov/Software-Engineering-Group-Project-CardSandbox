@@ -1,0 +1,18 @@
+Author: ewb5
+Sprint: 6 (12/03/25)
+
+Assigned actions
+==============
+
+Action 1: DS2.3 Class diagram
+I edited the UML slightly.
+Hours : 1
+
+Other project work
+================
+Action: Attend group review meeting
+I have attended face-to-face meeting and we have sorted out things like: Gitlab errors and talked about tasks.
+Hours: 2
+
+
+Total hours: 3
