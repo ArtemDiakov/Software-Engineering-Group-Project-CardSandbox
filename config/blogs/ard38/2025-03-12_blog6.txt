@@ -1,0 +1,53 @@
+Author: ard38
+Sprint: 6 (12/03/25)
+
+Assigned actions
+==============
+
+Action 1: US3 Define the images to be used for the cards. Task 3.5: System testing
+
+I have made progress on the system testing, however was not able to finish it completely due to
+unfinished coding and UI.
+
+Hours: 1
+
+Action 2: US1 Define the number of decks on the table and display those decks. Task 1.1: Coding. Task 1.4: Unit testing
+
+I have finished coding. I have created multiple unit tests but was unable to run it due to interference of JavaFX,
+we have decided to move to Maven as soon as it's done I would be able to run tests to double-check that everything works.
+
+Hours: 3
+
+Action 3: US2 Define the number of Jokers allowed in each card deck. Task 2.1: Coding. Task 2.4: Unit testing
+
+I have finished coding. I have created multiple unit tests but was unable to run it due to interference of JavaFX,
+we have decided to move to Maven as soon as it's done I would be able to run tests to double-check that everything works.
+
+Hours: 3
+
+Action 3: Updating README.md file
+
+I have applied changes to README.md file according to a feedback from ATP3.
+
+Hours: 1
+
+Other project work
+================
+Action: Attend group review meeting
+
+I have attended face-to-face meeting, and we have sorted out things like: checked that we have reflected on feedback for
+ATP2, ATP3, have looked through everyone's works over the sprint, have discussed Maven and fxml, planned for the next sprint.
+
+Hours: 3
+
+Action: Coordinating work among group members, monitoring quality of work and other
+live communication with group members.
+
+Hours: 1
+
+Action: Fixed git lab .gitignore trying to solve git push/pull issues some team-members were facing.
+
+Hours: 2
+
+
+Total hours:7
