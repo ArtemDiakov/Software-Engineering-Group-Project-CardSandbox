@@ -30,7 +30,8 @@ Status: Done
 
 DS2.4 Discussion of key data structures
 Action: kas149
-Status: Done
+Status: Rolled Over
+(Will be moved to open stories)
 
 DS2.5 Table mapping user stories to classes
 Action: ryd15
