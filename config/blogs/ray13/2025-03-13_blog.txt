@@ -1,0 +1,15 @@
+Author: ray13
+Sprint: 6 (13/03/25)
+
+Assigned actions
+==============
+Action 1: US8 system testing
+Hours: 1 
+
+
+Other Project Work
+================
+Action: Attend group review meeting
+Hours: 2
+
+Total hours: 3
