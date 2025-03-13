@@ -1,0 +1,17 @@
+Author: thn29
+Sprint: 6 (12/03/25)
+
+Assigned actions
+==============
+
+Action 1: DS3.2 - work in fxml and javafx
+Hours: 3
+
+
+Other project work
+================
+
+Action 3: Attended Review meeting 
+Hours: 3
+
+Total hours: 6
