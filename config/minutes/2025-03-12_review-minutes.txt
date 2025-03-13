@@ -1,6 +1,6 @@
 Project: Group Project 16
 Meeting: Weekly Review Meeting 
-Persons present: All project members.
+Persons present: All project members except kas149 (Travelling outside of Aberystwyth),ryd15 (ill).
 Place and date of meeting: Hugh Owen Library Group Room 6, Wednesday 12th March
 Author: Kye Howard
 Version: 1.1
