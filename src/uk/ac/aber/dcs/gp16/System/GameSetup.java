@@ -9,29 +9,20 @@ import java.util.Map;
 public class GameSetup {
     private boolean debugPrints = false;
     private boolean gameStarted = false; //bool for controlling game state
-
-    private int minJokers = 0;
-    private int maxJokers = 6;
-    private int currentJokers = 3;
-
-    private int minDecks = 1;
-    private int maxDecks = 4;
-    private int currentDecks = 3;
+    private int currentJokers = 0;
+    private int currentDecks = 1;
 
     // Base deck without jokers
-//    private static final List<String> BASE_DECK = Arrays.asList(
-//            "Ace of Hearts", "2 of Hearts", "3 of Hearts", "4 of Hearts", "5 of Hearts", "6 of Hearts", "7 of Hearts",
-//            "8 of Hearts", "9 of Hearts", "10 of Hearts", "Jack of Hearts", "Queen of Hearts", "King of Hearts",
-//            "Ace of Diamonds", "2 of Diamonds", "3 of Diamonds", "4 of Diamonds", "5 of Diamonds", "6 of Diamonds",
-//            "7 of Diamonds", "8 of Diamonds", "9 of Diamonds", "10 of Diamonds", "Jack of Diamonds", "Queen of Diamonds",
-//            "King of Diamonds", "Ace of Clubs", "2 of Clubs", "3 of Clubs", "4 of Clubs", "5 of Clubs", "6 of Clubs",
-//            "7 of Clubs", "8 of Clubs", "9 of Clubs", "10 of Clubs", "Jack of Clubs", "Queen of Clubs", "King of Clubs",
-//            "Ace of Spades", "2 of Spades", "3 of Spades", "4 of Spades", "5 of Spades", "6 of Spades", "7 of Spades",
-//            "8 of Spades", "9 of Spades", "10 of Spades", "Jack of Spades", "Queen of Spades", "King of Spades"
-//    );
-
-    // Joker types
-//    private static final List<String> JOKER_TYPES = Arrays.asList("Red joker", "Black joker");
+    private static final List<String> BASE_DECK = Arrays.asList(
+            "Ace of Hearts", "2 of Hearts", "3 of Hearts", "4 of Hearts", "5 of Hearts", "6 of Hearts", "7 of Hearts",
+            "8 of Hearts", "9 of Hearts", "10 of Hearts", "Jack of Hearts", "Queen of Hearts", "King of Hearts",
+            "Ace of Diamonds", "2 of Diamonds", "3 of Diamonds", "4 of Diamonds", "5 of Diamonds", "6 of Diamonds",
+            "7 of Diamonds", "8 of Diamonds", "9 of Diamonds", "10 of Diamonds", "Jack of Diamonds", "Queen of Diamonds",
+            "King of Diamonds", "Ace of Clubs", "2 of Clubs", "3 of Clubs", "4 of Clubs", "5 of Clubs", "6 of Clubs",
+            "7 of Clubs", "8 of Clubs", "9 of Clubs", "10 of Clubs", "Jack of Clubs", "Queen of Clubs", "King of Clubs",
+            "Ace of Spades", "2 of Spades", "3 of Spades", "4 of Spades", "5 of Spades", "6 of Spades", "7 of Spades",
+            "8 of Spades", "9 of Spades", "10 of Spades", "Jack of Spades", "Queen of Spades", "King of Spades"
+    );
 
     private Image cardsBack;
 
@@ -52,7 +43,6 @@ public class GameSetup {
 
     public GameSetup() {
         cardsBack = new Image("uk/ac/aber/dcs/gp16/UI/NewCards/DefaultStyle/Back of Card.png");
-        //cardsBack = new Image("file:C:\\Users\\Ewan\\IdeaProjects\\group16\\dev\\NewCards\\DefaultStyle\\Back of uk.ac.aber.dcs.gp16.System.Card.png");
 
         File imageFile = new File("dev/NewCards/DefaultStyle/Back of Card.png");
         debugPrint("Image absolute path: " + imageFile.getAbsolutePath());
@@ -66,19 +56,11 @@ public class GameSetup {
 
     }
 
-    // Artem - Do you need to initialise exactly 52 cards + 6 jokers? Or what player has chosen? same goes for resetCardFront()
-
-
-
     public void setMultipleCardFront(Image[] cardFronts) {
         for (int i = 0; i < cardFronts.length; i++) {
             cardFrontByID_MAP.replace(i, cardFronts[i]);
         }
     }
-
-    // NOTE FROM EWAN
-    // Why redefine cardNames? It can be defined once to stop errors over time like changing one and not the other.
-    //Artem - I agree
 
     //Sets number of decks and checks for proper input
     public void setNumberOfDecks(int numDecks) {
@@ -86,6 +68,9 @@ public class GameSetup {
             debugPrint("Cannot change the number of decks after the game has started.");
             return;
         }
+
+        int minDecks = 1;
+        int maxDecks = 4;
         if (numDecks < minDecks || numDecks > maxDecks) {
             debugPrint("Invalid number of decks. Must be between " + minDecks + " and " + maxDecks + ".");
             return;
@@ -100,6 +85,9 @@ public class GameSetup {
             debugPrint("Cannot change the number of jokers after the game has started.");
             return;
         }
+
+        int minJokers = 0;
+        int maxJokers = 6;
         if (numJokers < minJokers || numJokers > maxJokers) {
             debugPrint("Invalid number of jokers. Must be between " + minJokers + " and " + maxJokers + ".");
             return;
@@ -108,9 +96,7 @@ public class GameSetup {
         debugPrint("Number of jokers set to: " + currentJokers);
     }
 
-    //ISSUE: current code for jokers is predictable and not equally distributed
     // Setups number of decks (including jokers) in a single hashmap cardNameByID_MAP
-
     public void SetupFilledDecksOnCurrentGame() {
         // clear hashmaps to avoid duplications
         cardNameByID_MAP.clear();
@@ -118,7 +104,7 @@ public class GameSetup {
 
         int idCounter = 0; // counter for assigning unique IDs
 
-        for (String card : getStandardDeck()) { // Setup cards per deck
+        for (String card : BASE_DECK) { // Setup cards per deck
             cardNameByID_MAP.put(idCounter, card);
             cardFrontByID_MAP.put(idCounter, loadCardImage(card));
             idCounter++;
@@ -133,24 +119,6 @@ public class GameSetup {
         debugPrint("Deck initialized with " + currentDecks + " decks and " + currentJokers + " jokers per deck.");
     }
 
-    //Gets standard deck of 52 with no jokers
-    private List<String> getStandardDeck() {
-        return Arrays.asList(
-                "Ace of Hearts", "2 of Hearts", "3 of Hearts", "4 of Hearts", "5 of Hearts", "6 of Hearts", "7 of Hearts",
-                "8 of Hearts", "9 of Hearts", "10 of Hearts", "Jack of Hearts", "Queen of Hearts", "King of Hearts",
-                "Ace of Diamonds", "2 of Diamonds", "3 of Diamonds", "4 of Diamonds", "5 of Diamonds", "6 of Diamonds",
-                "7 of Diamonds", "8 of Diamonds", "9 of Diamonds", "10 of Diamonds", "Jack of Diamonds", "Queen of Diamonds",
-                "King of Diamonds", "Ace of Clubs", "2 of Clubs", "3 of Clubs", "4 of Clubs", "5 of Clubs", "6 of Clubs",
-                "7 of Clubs", "8 of Clubs", "9 of Clubs", "10 of Clubs", "Jack of Clubs", "Queen of Clubs", "King of Clubs",
-                "Ace of Spades", "2 of Spades", "3 of Spades", "4 of Spades", "5 of Spades", "6 of Spades", "7 of Spades",
-                "8 of Spades", "9 of Spades", "10 of Spades", "Jack of Spades", "Queen of Spades", "King of Spades"
-        );
-    }
-    // Artem - use this once BASE_DECK is uncommented
-//    private List<String> getStandardDeck() {
-//        return BASE_DECK;
-//    }
-
     // Load card images
     private Image loadCardImage(String cardName) {
         try {
@@ -161,34 +129,30 @@ public class GameSetup {
         }
     }
 
-
     public void resetcardBack(){cardsBack = new Image("uk/ac/aber/dcs/gp16/UI/NewCards/DefaultStyle/Back of Card.png");}
-
     public int getCurrentDecks() {
         return currentDecks;
     }
-
     public int getCurrentJokers() {
         return currentJokers;
     }
     public String getCardNameByID(int ID) {
         return cardNameByID_MAP.getOrDefault(ID, "Invalid ID");
     }
-
     public Image getCardFrontByID(int ID) {
         return cardFrontByID_MAP.get(ID);
     }
-
     public void setCardsBack(Image cardBack) {
         cardsBack = cardBack;
     }
-
     public void setCardFrontByID(int ID, Image cardFront) {
         cardFrontByID_MAP.replace(ID, cardFront);
     }
-
     public Image getCardsBack() {
         return cardsBack;
+    }
+    public boolean isGameStarted() {
+        return gameStarted;
     }
 
     // Debug print method
@@ -197,9 +161,4 @@ public class GameSetup {
             System.out.println(msg);
         }
     }
-
-    public boolean isGameStarted() {
-        return gameStarted;
-    }
-
 }
