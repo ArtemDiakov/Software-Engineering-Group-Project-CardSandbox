@@ -50,4 +50,4 @@ Action: Fixed git lab .gitignore trying to solve git push/pull issues some team-
 Hours: 2
 
 
-Total hours:7
+Total hours:14
