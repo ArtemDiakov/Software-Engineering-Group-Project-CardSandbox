@@ -3,7 +3,7 @@ Meeting: Weekly Review Meeting
 Persons present: All project members except kas149 (Travelling outside of Aberystwyth),ryd15 (ill).
 Place and date of meeting: Hugh Owen Library Group Room 6, Wednesday 12th March
 Author: Kye Howard
-Version: 1.1
+Version: 1.2
 Circulation list: 
 - ewb5: Ewan Begley
 - ard38: Artem Diakov	
@@ -26,7 +26,8 @@ Status: Rolled Over
 
 DS2.3 Class diagram
 Action: ewb5
-Status: Done
+Status: Rolled Over
+(Is now part of each user story as a sub story)
 
 DS2.4 Discussion of key data structures
 Action: kas149
@@ -35,15 +36,18 @@ Status: Rolled Over
 
 DS2.5 Table mapping user stories to classes
 Action: ryd15
-Status: Done
+Status: Rolled Over
+(Will be moved to open stories)
 
 DS2.6 Sequence diagrams and pseudo code
 Action: ard38, kes36
-Status: Done
+Status: Rolled Over
+(Is now part of each user story as a sub story)
 
 DS2.7 State diagram
 Action: thn29
-Status: Done
+Status: Rolled Over
+(Is now part of each user story as a sub story)
 
 PS7 Creating UI Assets
 Action: thn29
@@ -83,6 +87,7 @@ Status: Done
 - Task 8.2: User interface
 Action: ryd15
 Status: Rolled Over
+(Will now be managed by ard38)
 - Task 8.3: Detailed design
 Sequence diagram
 Action: ard38
@@ -114,6 +119,7 @@ Status: Done
 - Task 9.2: User interface
 Action: ewb5
 Status: Rolled Over
+(Will now be managed by thn29)
 - Task 9.3: Detailed design
 Sequence diagram
 Action: ard38
@@ -188,8 +194,8 @@ Status: Rolled Over
 Action: kas149
 Status: Rolled Over
 
-If ewan deems necessary, remove javafx library from project structure and remove javafx vm options in edit configuration.
-Action: All
+New business 
+============
 
 PS10 Swap to maven.
 Action: ewb5
@@ -197,38 +203,20 @@ Action: ewb5
 PS11 Setup the fxml for javafx.
 Action: kyh15
 
-Adding preset cards to US3.
+PS12 Adding preset cards to US3.
 Action: kes36, thn29
 
-Create testing documentation in system testing folder.
-Action: All
-
-Create DS1 and DS2 epic user story.
-Action: kyh15
-
-Create issue numbers in UI slides document history.
-Action: kyh15
-
-Fix invalid file in slides and add updated UI slides.
-Action: kyh15
-
-Fix Minutes.
-Action: kyh15
-
-Fix issue board (DS2.7, DS2.3 and DS2.6)
-Action: kyh15
-
-Change software to system in package diagram.
+PS13 Update package diagram.
 Action: ray13
 
-Add error handling to US3 on UI Slides.
-Action: kas149
+PS14 Add proper error handling to UI slides
+Action: kyh15, kas149, thn29
 
-Create invalid file asset.
-Acion: thn29
-
-Change spreadsheet to weeks from sprints.
+PS15 Fix spreadsheet to weeks from sprints.
 Action: ewb5
+
+PS16 Fix minutes and issues
+Actiong: kyh15
 
 US4 Define image used for the table background.
 - Task 4.1: Coding
