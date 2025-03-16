@@ -235,14 +235,14 @@ Action: kes36, thn29
 PS13 Update package diagram.
 Action: ray13
 
-PS14 Add proper error handling to UI slides
+PS14 Add proper error handling to UI slides.
 Action: kyh15, kas149, thn29
 
 PS15 Fix spreadsheet to weeks from sprints.
 Action: ewb5
 
-PS16 Fix minutes and issues
-Actiong: kyh15
+PS16 Fix minutes and issues.
+Action: kyh15
 
 US4 Define image used for the table background.
 - Task 4.1: Coding
