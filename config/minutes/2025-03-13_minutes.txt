@@ -2,8 +2,8 @@ Project: Group Project 16
 Meeting: Weekly Project Meeting 
 Persons present: All project members except...
 Place and date of meeting: LL-G3, Thursday, 12th March 2025.
-Author: Kacper Szymanczyk
-Version: 1.3
+Author: Kye Howard
+Version: 1.4
 Circulation list:
 - ewb5: Ewan Begley
 - ard38: Artem Diakov	
@@ -22,49 +22,42 @@ Report from review meeting
 --------------------------
 1. Add summary of review minute outcomes here
 
-S2.1 Deployment diagram
-Action: kyh15
-Status: Done
-
-DS2.2 Package diagram
-Action: ray13
-Status: Done
-
 DS2.3 Class diagram
 Action: ewb5
 Status: Rolled Over
+(Is now part of each user story as a sub story)
 
 DS2.4 Discussion of key data structures
 Action: kas149
 Status: Rolled Over
+(Will be moved to open stories)
 
 DS2.5 Table mapping user stories to classes
 Action: ryd15
 Status: Rolled Over
+(Will be moved to open stories)
 
 DS2.6 Sequence diagrams and pseudo code
 Action: ard38, kes36
-Status: Done
+Status: Rolled Over
+(Is now part of each user story as a sub story)
 
 DS2.7 State diagram
 Action: thn29
 Status: Rolled Over
+(Is now part of each user story as a sub story)
 
 PS7 Creating UI Assets
 Action: thn29
 Status: Rolled Over
-
-PS9 Combining DS2 documents
-Action: kyh15
-Status: Done
 
 US3 Define the images to be used for the cards.
 - Task 3.1: Coding
 Action: kes36
 Status: Rolled Over
 - Task 3.2: User interface
-Action: thn29
-Status: Rolled Over
+Action: thn29, kes36
+Status: Done
 - Task 3.3: Detailed design
 Sequence diagram
 Action: ard38
@@ -72,12 +65,15 @@ Status: Done
 UML diagram
 Action: ewb5
 Status: Done
+State diagram
+Action: thn29
+Status: Rolled Over
 - Task 3.4: Unit testing
 Action: kes36
 Status: Rolled Over
 - Task 3.5: System testing
 Action: ard38
-Status: Rolled Over
+Stats: Rolled Over
 - Task 3.6: Check whether it conforms to coding standards
 Action: kas149
 Status: Rolled Over
@@ -85,10 +81,11 @@ Status: Rolled Over
 US8 Use the mouse or trackpad or keyboard shortcut input to move a player’s cards around the table.
 - Task 8.1: Coding
 Action: ewb5
-Status: Rolled Over
+Status: Done
 - Task 8.2: User interface
 Action: ryd15
 Status: Rolled Over
+(Will now be managed by ard38)
 - Task 8.3: Detailed design
 Sequence diagram
 Action: ard38
@@ -96,6 +93,9 @@ Status: Done
 UML diagram
 Action: ewb5
 Status: Done
+State diagram
+Action: thn29
+Status: Rolled Over
 - Task 8.4: Unit testing
 Action: ewb5
 Status: Rolled Over
@@ -104,6 +104,92 @@ Action: ray13
 Status: Rolled Over
 - Task 8.6: Check whether it conforms to coding standards
 Action: kyh15
+Status: Rolled Over
+
+PS9.1 Maintain DS2 Documents
+Action: kyh15
+Status: Rolled Over
+
+US9 Flip Individual Cards Over
+- Task 9.1: Coding
+Action: ewb5
+Status: Done
+- Task 9.2: User interface
+Action: ewb5
+Status: Rolled Over
+(Will now be managed by thn29)
+- Task 9.3: Detailed design
+Sequence diagram
+Action: ard38
+Status: Done
+UML diagram
+Action: ewb5
+Status: Done
+State diagram
+Action: thn29
+Status: Rolled Over
+- Task 9.4: Unit testing
+Action: thn29
+Status: Rolled Over
+- Task 9.5: System testing
+Action: ray13
+Status: Rolled Over
+- Task 9.6: Check whether it conforms to coding standards
+Action: kas149
+Status: Rolled Over
+
+US1 Define the number of decks on the table and display those decks.
+- Task 1.1: Coding
+Action: ard38
+Status: Done
+- Task 1.2: User interface
+Action: kyh15
+Status: Done
+- Task 1.3: Detailed design
+Sequence diagram
+Action: ard38
+Status: Done
+UML diagram
+Action: ewb5
+Status: Done
+State diagram
+Action: thn29
+Status: Rolled Over
+- Task 1.4: Unit testing
+Action: ard38
+Status: Rolled Over
+- Task 1.5: System testing
+Action: ryd15
+Status: Rolled Over
+- Task 1.6: Check whether it conforms to coding standards
+Action: kas149
+Status: Rolled Over
+
+US2 Define the number of Jokers allowed in each card deck.
+- Task 2.1: Coding
+Action: ard38
+Status: Done
+- Task 2.2: User interface
+Action: kyh15
+Status: Done
+- Task 2.3: Detailed design
+Sequence diagram
+Action: ard38
+Status: Done
+UML diagram
+Action: ewb5
+Status: Done
+State diagram
+Action: thn29
+Status: Rolled Over
+- Task 2.4: Unit testing
+Action: ard38
+Status: Rolled Over
+- Task 2.5: System testing
+Action: ryd15
+Status: Rolled Over
+- Task 2.6: Check whether it conforms to coding standards
+Action: kas149
 Status: Rolled Over
 
 2. Note changes made to GitLab lists, e.g. moves to Completed
@@ -137,59 +223,186 @@ US1 is assigned story point 5.
 
 6.	Sprint Backlog stories defined.
 
-PS9.1 Maintain DS2 Documents
+PS10 Swap to maven.
+Action: ewb5
+
+PS11 Setup the fxml for javafx.
 Action: kyh15
 
-US9 Flip Individual Cards Over
-- Task 9.1: Coding
-Action: ewb5
-- Task 9.2: User interface
-Action: ewb5
-- Task 9.3: Detailed design
-Sequence diagram
-Action: ard38
-UML diagram
-Action: ewb5
-- Task 9.4: Unit testing
-Action: thn29
-- Task 9.5: System testing
+PS12 Adding preset cards to US3.
+Action: kes36, thn29
+
+PS13 Update package diagram.
 Action: ray13
-- Task 9.6: Check whether it conforms to coding standards
-Action: kas149
 
-US1 Define the number of decks on the table and display those decks.
-- Task 1.1: Coding
+PS14 Add proper error handling to UI slides
+Action: kyh15, kas149, thn29
+
+PS15 Fix spreadsheet to weeks from sprints.
+Action: ewb5
+
+PS16 Fix minutes and issues
+Actiong: kyh15
+
+US4 Define image used for the table background.
+- Task 4.1: Coding
+Action: kes36
+- Task 4.2: User interface
+Action: kes36
+- Task 4.3: Detailed design
+Sequence diagram
 Action: ard38
-- Task 1.2: User interface
+UML diagram
+Action:ewb5
+State diagram
+Action: thn29
+- Task 4.4: Unit testing
+Action: 
+- Task 4.5: System testing
+Action: 
+- Task 4.6: Check whether it conforms to coding standards
+Action: 
+
+US5 Randomly shuffle a card deck.
+- Task 5.1: Coding
+Action: kes36
+- Task 5.2: User interface
+Action: kes36
+- Task 5.3: Detailed design
+Sequence diagram
+Action: ard38
+UML diagram
+Action:ewb5
+State diagram
+Action: thn29
+- Task 5.4: Unit testing
+Action: 
+- Task 5.5: System testing
+Action: 
+- Task 5.6: Check whether it conforms to coding standards
+Action: 
+
+US6 Use the mouse or trackpad or keyboard shortcut input to move a single card around the table.
+- Task 6.1: Coding
+Action: kas149
+- Task 6.2: User interface
+Action: kas149
+- Task 6.3: Detailed design
+Sequence diagram
+Action: ard38
+UML diagram
+Action:ewb5
+State diagram
+Action: thn29
+- Task 6.4: Unit testing
+Action: 
+- Task 6.5: System testing
+Action: 
+- Task 6.6: Check whether it conforms to coding standards
+Action: 
+
+US7 Reposition a card within a pack.
+- Task 7.1: Coding
 Action: kyh15
-- Task 1.3: Detailed design
+- Task 7.2: User interface
+Action: kyh15
+- Task 7.3: Detailed design
+Sequence diagram
+Action: ard38
+UML diagram
+Action:ewb5
+State diagram
+Action: thn29
+- Task 7.4: Unit testing
+Action: 
+- Task 7.5: System testing
+Action: 
+- Task 7.6: Check whether it conforms to coding standards
+Action: 
+
+US8 Use the mouse or trackpad or keyboard shortcut input to move a player’s cards around the table.
+- Task 8.2: User interface
+Action: ard38
+
+US9 Flip individual cards over.
+- Task 9.2: User interface
+Action: thn29
+
+US10 Flip a group of cards over.
+- Task 10.1: Coding
+Action: thn29
+- Task 10.2: User interface
+Action: thn29
+- Task 10.3: Detailed design
+Sequence diagram
+Action: ard38
+UML diagram
+Action:ewb5
+State diagram
+Action: thn29
+- Task 10.4: Unit testing
+Action: 
+- Task 10.5: System testing
+Action: 
+- Task 10.6: Check whether it conforms to coding standards
+Action: 
+
+US11 Reveal a group of cards.
+- Task 11.1: Coding
+Action: thn29
+- Task 11.2: User interface
+Action: thn29
+- Task 11.3: Detailed design
+Sequence diagram
+Action: ard38
+UML diagram
+Action:ewb5
+State diagram
+Action: thn29
+- Task 11.4: Unit testing
+Action: 
+- Task 11.5: System testing
+Action: 
+- Task 11.6: Check whether it conforms to coding standards
+Action: 
+
+US12 Save dealing layout configuration.
+- Task 12.1: Coding
+Action: ray13
+- Task 12.2: User interface
+Action: ray13
+- Task 12.3: Detailed design
 Sequence diagram
 Action: ard38
 UML diagram
 Action: ewb5
-- Task 1.4: Unit testing
-Action: ard38
-- Task 1.5: System testing
-Action: ryd15
-- Task 1.6: Check whether it conforms to coding standards
-Action: kas149
+State diagram
+Action: thn29
+- Task 12.4: Unit testing
+Action: 
+- Task 12.5: System testing
+Action: 
+- Task 12.6: Check whether it conforms to coding standards
+Action: 
 
-US2  Define the number of Jokers allowed in each card deck.
-- Task 2.1: Coding
-Action: ard38
-- Task 2.2: User interface
-Action: kyh15
-- Task 2.3: Detailed design
+US13 Deal out cards to match a saved layout.
+- Task 13.1: Coding
+Action: ray13
+- Task 13.2: User interface
+Action: ray13
+- Task 13.3: Detailed design
 Sequence diagram
 Action: ard38
 UML diagram
-Action: ewb5
-- Task 2.4: Unit testing
-Action: ard38
-- Task 2.5: System testing
-Action: ryd15
-- Task 2.6: Check whether it conforms to coding standards
-Action: kas149
+Action:ewb5
+State diagram
+Action: thn29
+- Task 13.4: Unit testing
+Action: 
+- Task 13.5: System testing
+Action: 
+- Task 13.6: Check whether it conforms to coding standards
+Action: 
 
 7.	Product Backlog refined.
 NONE
