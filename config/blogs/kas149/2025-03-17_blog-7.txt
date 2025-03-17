@@ -32,7 +32,12 @@ Hours: 0
 Other project work
 ================
 
-Hours: 0
+Updated and maintained minutes.
 
+Hours: 1
 
-Total hours: 0
+Completed QA manager teamwork survey chart.
+
+Hours: 1
+
+Total hours: 2
