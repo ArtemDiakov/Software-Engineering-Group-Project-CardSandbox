@@ -1,6 +1,6 @@
 Project: Group Project 16
 Meeting: Weekly Project Meeting 
-Persons present: All project members except...
+Persons present: All project members except ryd15(ill).
 Place and date of meeting: LL-G3, Thursday, 12th March 2025.
 Author: Kye Howard
 Version: 1.4
