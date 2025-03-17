@@ -29,6 +29,10 @@ Action 5: US3.6 Check Whether It Conforms to Coding Standards.
 
 Hours: 0
 
+Action 6: PS14 Add proper error handling to UI slides.
+
+Hours: 0
+
 Other project work
 ================
 
