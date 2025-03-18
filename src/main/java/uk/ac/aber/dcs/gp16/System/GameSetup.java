@@ -1,5 +1,7 @@
 package uk.ac.aber.dcs.gp16.System;
+
 import javafx.scene.image.Image;
+
 import java.io.File;
 import java.util.Arrays;
 import java.util.HashMap;
@@ -42,7 +44,7 @@ public class GameSetup {
     }
 
     public GameSetup() {
-        cardsBack = new Image("uk/ac/aber/dcs/gp16/UI/NewCards/DefaultStyle/Back of Card.png");
+        cardsBack = new Image("ASSETS/NewCards/DefaultStyle/Back of Card.png");
 
         File imageFile = new File("dev/NewCards/DefaultStyle/Back of Card.png");
         debugPrint("Image absolute path: " + imageFile.getAbsolutePath());
@@ -129,7 +131,7 @@ public class GameSetup {
         }
     }
 
-    public void resetcardBack(){cardsBack = new Image("uk/ac/aber/dcs/gp16/UI/NewCards/DefaultStyle/Back of Card.png");}
+    public void resetcardBack(){cardsBack = new Image("ASSETS/NewCards/DefaultStyle/Back of Card.png");}
     public int getCurrentDecks() {
         return currentDecks;
     }

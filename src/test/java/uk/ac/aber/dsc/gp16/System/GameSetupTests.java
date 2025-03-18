@@ -1,9 +1,9 @@
-package uk.ac.aber.dcs.gp16.Testing;
+package uk.ac.aber.dsc.gp16.System;
 
+import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Test;
 import uk.ac.aber.dcs.gp16.System.GameSetup;
 
-import org.junit.jupiter.api.Test;
-import org.junit.jupiter.api.BeforeEach;
 import static org.junit.jupiter.api.Assertions.*;
 
 public class GameSetupTests {

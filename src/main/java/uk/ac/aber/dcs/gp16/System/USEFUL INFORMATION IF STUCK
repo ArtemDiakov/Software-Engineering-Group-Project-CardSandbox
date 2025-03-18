@@ -1,0 +1,59 @@
+HOW TO ADD CONTROLLERS
+Copy the example controller class and refactor the title to whatever menu you are coding,
+make your functions named after the ids from the fxmlfile for example
+<ImageView layoutX="231.0" layoutY="264.0" onMouseClicked="#PlayButtonClicked">
+is the id of a button and you would just make the function called
+@FXML
+private void ButtonClicked() {
+//do something here
+}
+
+HOW TO ADD SYSTEM CODE
+just add it to system lol
+
+HOW TO ADD NEW DEPENDENCIES
+add them to pom.xml and module-info.java
+
+HOW TO ADD IMAGES
+add them to the assets folder in main/java/resources
+
+HOW TO MAKE FXML FILES
+download scenebuilder from gluon.
+go to modify in the top left and set scene size to 900x600
+then go click file, include and then media and select all the images to include (yes you have to do it one by one its very tedious)
+if you ever change where the files are located in the directories make sure to reinclude them in scenebuilder
+
+TO MAKE BUTTONS WORK IN FXML
+click an img and then in the bottom right you will see the code tab, click it to open it up and then type an id in any of the functions
+like make an id called PlayButtonClicked in the On Mouse Clicked text box
+
+HOW TO USE CSS
+INTERNAL CSS
+locate the java fx css section of properties of an image in scenebuilder
+select the attributes to be edited under style
+OR
+USE EXTERNAL CSS FILE
+(THE BETTER OPTION IMO)
+locate the java fx css section of properties of an image in scenebuilder
+change styleclass to for example, button (this is the class for use within an external css file)
+make a css file called for example MainMenu.css
+to change this example you would write
+
+.button{
+    -fx-color:blue;
+    -fx-border-color:red;
+}
+
+if you want to change an individual button of same class,
+you keep the button set to the same styleclass as the other buttons but
+you wanna change the ID in scenebuilder below styleclass to say, playButton
+then you can do
+
+#playButton{
+    -fx-color:black;
+}
+
+this means all the buttons with styleclass button will have blue color red border but playbutton specifically
+will have black color red border
+
+my explanation of this seems pretty bad, if you dont get it just use internal css

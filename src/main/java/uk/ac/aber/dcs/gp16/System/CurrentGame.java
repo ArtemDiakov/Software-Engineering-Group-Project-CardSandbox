@@ -9,7 +9,7 @@ import java.util.List;
 
 public class CurrentGame {
     private List<Deck> Decks; // List to store the decks in the current game
-    String backgroundimagePath = "uk/ac/aber/dcs/gp16/UI/DefaultBackground.jpg";
+    String backgroundimagePath = "ASSETS/DefaultBackground.jpg";
     Image backgroundImage = new Image(backgroundimagePath);
 
     public CurrentGame(StackPane root) {
