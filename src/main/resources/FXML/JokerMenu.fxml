@@ -4,20 +4,114 @@
 <?import javafx.scene.image.ImageView?>
 <?import javafx.scene.layout.AnchorPane?>
 
-
-<AnchorPane xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="uk.ac.aber.dcs.gp16.UI.JokerMenuController">
+<AnchorPane prefHeight="600.0" prefWidth="900.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="uk.ac.aber.dcs.gp16.UI.JokerMenuController">
    <children>
       <ImageView fitHeight="600.0" fitWidth="900.0" pickOnBounds="true">
          <image>
             <Image url="@../ASSETS/DefaultBackground.jpg" />
          </image>
       </ImageView>
-      <ImageView fitHeight="66.0" fitWidth="128.0" layoutX="14.0" layoutY="522.0" onMouseClicked="#MenuButtonClicked" pickOnBounds="true" preserveRatio="true">
+      <ImageView fitHeight="66.0" fitWidth="128.0" layoutX="36.0" layoutY="522.0" onMouseClicked="#MenuButtonClicked" pickOnBounds="true" preserveRatio="true">
          <image>
             <Image url="@../ASSETS/menu%20titles/menu%20x4.png" />
          </image>
       </ImageView>
-      <ImageView fitHeight="64.0" fitWidth="180.0" layoutX="706.0" layoutY="524.0" pickOnBounds="true" preserveRatio="true">
+      <ImageView fx:id="trackImageView" fitHeight="116.0" fitWidth="580.0" layoutX="249.0" layoutY="121.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/slider%20and%20indicator/slider%20x4.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="thumbImageView" layoutX="249.0" layoutY="157.0" onMouseDragged="#SliderDragged" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/slider%20and%20indicator/toggle%20correct%20size.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="109.0" fitWidth="92.0" layoutX="138.0" layoutY="133.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/numbers%20and%20frame/frame%20x4.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="deck1" fitHeight="80.0" fitWidth="84.0" layoutX="144.0" layoutY="138.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/numbers%20and%20frame/1%20x4.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="deck2" fitHeight="80.0" fitWidth="84.0" layoutX="144.0" layoutY="136.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/numbers%20and%20frame/2%20x4.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="deck3" fitHeight="80.0" fitWidth="84.0" layoutX="144.0" layoutY="136.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/numbers%20and%20frame/3%20x4.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="deck4" fitHeight="80.0" fitWidth="84.0" layoutX="144.0" layoutY="138.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/numbers%20and%20frame/4%20x4.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="64.0" fitWidth="151.0" layoutX="193.0" layoutY="69.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/menu%20titles/Decks%20x4.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="trackImageView1" fitHeight="116.0" fitWidth="580.0" layoutX="249.0" layoutY="287.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/slider%20and%20indicator/slider%20x4.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="thumbImageView1" layoutX="249.0" layoutY="323.0" onMouseDragged="#JokerSliderDragged" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/slider%20and%20indicator/toggle%20correct%20size.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="109.0" fitWidth="92.0" layoutX="138.0" layoutY="297.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/numbers%20and%20frame/frame%20x4.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="joker0" fitHeight="80.0" fitWidth="84.0" layoutX="144.0" layoutY="305.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/numbers%20and%20frame/0%20x4.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="joker1" fitHeight="80.0" fitWidth="84.0" layoutX="144.0" layoutY="302.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/numbers%20and%20frame/1%20x4.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="joker2" fitHeight="80.0" fitWidth="84.0" layoutX="144.0" layoutY="300.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/numbers%20and%20frame/2%20x4.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="joker3" fitHeight="80.0" fitWidth="84.0" layoutX="144.0" layoutY="300.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/numbers%20and%20frame/3%20x4.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="joker4" fitHeight="80.0" fitWidth="84.0" layoutX="144.0" layoutY="302.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/numbers%20and%20frame/4%20x4.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="joker5" fitHeight="80.0" fitWidth="84.0" layoutX="144.0" layoutY="305.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/numbers%20and%20frame/5%20x4.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="joker6" fitHeight="80.0" fitWidth="84.0" layoutX="144.0" layoutY="305.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/numbers%20and%20frame/6%20x4.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="71.0" fitWidth="179.0" layoutX="193.0" layoutY="241.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/menu%20titles/Jokers%20x4.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="64.0" fitWidth="180.0" layoutX="706.0" layoutY="520.0" onMouseClicked="#ContinueButtonClicked" pickOnBounds="true" preserveRatio="true">
          <image>
             <Image url="@../ASSETS/menu%20titles/continue%20x4.png" />
          </image>

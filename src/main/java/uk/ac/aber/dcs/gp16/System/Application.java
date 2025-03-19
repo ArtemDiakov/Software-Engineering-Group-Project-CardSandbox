@@ -10,6 +10,8 @@ import uk.ac.aber.dcs.gp16.UI.SceneManager;
 import java.io.IOException;
 
 public class Application extends javafx.application.Application {
+    GameSetup gameSetup;
+    CurrentGame currentGame;
 
     @Override
     public void start(Stage stage) throws IOException {
