@@ -18,10 +18,19 @@ public class SceneManager {
         try {
             FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource("/FXML/" + fxmlFile));
             Parent root = fxmlLoader.load();
-            Scene scene = new Scene(root);
-            stage.setScene(scene);
+
+            // Get the controller and set the SceneManager automatically if applicable
+            Object controller = fxmlLoader.getController();
+            if (controller instanceof SceneManaged) {
+                ((SceneManaged) controller).setSceneManager(this);
+            }
+
+            stage.setScene(new Scene(root));
+            stage.show();
         } catch (IOException e) {
             e.printStackTrace();
         }
     }
+
+
 }

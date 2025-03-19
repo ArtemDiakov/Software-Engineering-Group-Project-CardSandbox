@@ -8,7 +8,7 @@ import javafx.stage.Stage;
 
 import java.io.IOException;
 
-public class MainMenuController {
+public class MainMenuController implements SceneManaged{
     private SceneManager sceneManager;
 
     // Set the SceneManager instance from the main app
