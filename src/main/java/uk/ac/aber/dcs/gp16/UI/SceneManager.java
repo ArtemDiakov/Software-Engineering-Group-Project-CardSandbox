@@ -21,8 +21,8 @@ public class SceneManager {
 
             // Get the controller and set the SceneManager automatically if applicable
             Object controller = fxmlLoader.getController();
-            if (controller instanceof SceneManaged) {
-                ((SceneManaged) controller).setSceneManager(this);
+            if (controller instanceof SceneController) {
+                ((SceneController) controller).setSceneManager(this);
             }
 
             stage.setScene(new Scene(root));
