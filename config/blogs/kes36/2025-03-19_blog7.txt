@@ -1,0 +1,22 @@
+Author: kes36
+Sprint: 7 (19/03/25)
+
+Assigned actions
+==============
+Action 1: UI For Menu(Now for Scenebuilder)
+Hours: 3
+
+Other Project Work
+================
+
+Action 2: Internal Meeting
+Hours: 2
+
+Action 3: Research and setting up maven for personal device
+Hours: 2
+
+Action 4: Reserach on JavaFX and Scenebuilder
+Hours: 1
+
+
+Total hours: 8
