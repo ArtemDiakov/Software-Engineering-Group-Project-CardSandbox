@@ -2,6 +2,7 @@ package uk.ac.aber.dcs.gp16.System;
 
 import javafx.scene.image.ImageView;
 import javafx.scene.layout.StackPane;
+import java.util.Date;
 
 public class Card {
     // Passed in
@@ -15,6 +16,10 @@ public class Card {
     private String cardName;
     private javafx.scene.image.Image cardFront;
     private javafx.scene.image.Image cardBack;
+
+    // Date object for Reveal (DS9)
+    Date pressed = new Date();
+
 
     public Card(int uniqueID_Passed, GameSetup gameSetup) {
         this.ID = uniqueID_Passed;
@@ -58,22 +63,31 @@ public class Card {
             cardImageView.setFitWidth(100);  // Set the size
             cardImageView.setFitHeight(120);
 
+
             // Set position of the card on the StackPane
             cardImageView.setX(posX);
             cardImageView.setY(posY);
 
             // Mouse click event to toggle isFaceShowingUp and redraw the card (NOTE I JUST DID THIS FOR NOW BECAUSE I WONT FINISH DS1.08 this just flips)
-            cardImageView.setOnMouseClicked(event -> {
-                isFaceShowingUp = !isFaceShowingUp;
 
-                // Update the image of the existing ImageView based on the new state
-                if (isFaceShowingUp) {
+            cardImageView.setOnMousePressed(event -> { // MousePressed event for reveal
+                if (!isFaceShowingUp) { // Shouldn't interact with an already shown card
                     cardImageView.setImage(this.cardFront);
-                } else {
-                    cardImageView.setImage(this.cardBack);
+                    pressed.setTime(System.currentTimeMillis());
+                    isFaceShowingUp = true;
                 }
-
-                System.out.println("Card clicked!");
+                else  {
+                    cardImageView.setImage(this.cardBack);
+                    isFaceShowingUp = false;
+                }
+                System.out.println("Card pressed!");
+            });
+            cardImageView.setOnMouseReleased(event -> { // Returns to card
+                if (isFaceShowingUp && pressed.getTime()+1000>System.currentTimeMillis()) { //if the mouse was held down longer than a second
+                    cardImageView.setImage(this.cardBack);
+                    isFaceShowingUp = false;
+                }
+                System.out.println("Card Released!");
             });
 
 
