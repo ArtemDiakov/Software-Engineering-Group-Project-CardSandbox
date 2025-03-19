@@ -43,4 +43,8 @@ Added missing User Stories to issue board.
 
 Hours: 1
 
-Total hours: 6
+Attended internal meeting for sprint review.
+
+Hours: 2
+
+Total hours: 8
