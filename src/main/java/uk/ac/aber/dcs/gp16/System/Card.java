@@ -38,11 +38,10 @@ public class Card {
         System.out.println(cardName);
     }
 
-    public void setTime(long time) {
+    public void setTime(long time) { //sets the time for pressed
         pressed.setTime(time);
     }
-    public long getTime()
-    {
+    public long getTime() { //gets the time for pressed
         return pressed.getTime();
     }
 // TODO
