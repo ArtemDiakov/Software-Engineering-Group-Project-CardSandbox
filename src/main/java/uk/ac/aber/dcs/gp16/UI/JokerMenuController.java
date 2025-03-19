@@ -5,7 +5,7 @@ import javafx.scene.image.ImageView;
 import javafx.scene.input.MouseEvent;
 import uk.ac.aber.dcs.gp16.System.Application;
 
-public class JokerMenuController implements SceneManaged {
+public class JokerMenuController implements SceneController {
     private SceneManager sceneManager;
 
     @Override

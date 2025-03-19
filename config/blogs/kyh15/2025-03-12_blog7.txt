@@ -1,0 +1,33 @@
+Author: kyh15
+Sprint: 7 (19/03/25)
+
+Assigned actions
+==============
+Action 1: PS10 Swap to maven
+
+Due to everyones struggles switching our project to maven I decided do the task
+
+Hours: 7
+
+Action 2: PS11 Setup the fxml for javafx
+
+Changed all javafx code to use fxml files and css
+
+Hours: 3
+
+Action 3: PS16 Fix minutes and issues
+
+Went through and adjusted all minutes and issues to make sure they are correct
+
+Hours: 6
+
+Other Project Work
+================
+Action 4: Attend group review meeting
+
+Attended group meeting via video call to review current sprint work and allocate new sprint work.
+
+Hours: 2
+
+
+Total hours: 15
