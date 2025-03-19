@@ -3,7 +3,7 @@ Meeting: Weekly Review Meeting
 Persons present: All project members except kyh15 (attended online), ryd15 (1 hour late - personal issues),ray13 (attended for 1 hour - family issues).
 Place and date of meeting: Hugh Owen Library Group Room 6, Wednesday 19th March
 Author: Kacper Szymanczyk
-Version: 1.0
+Version: 1.1
 Circulation list: 
 - ewb5: Ewan Begley
 - ard38: Artem Diakov	
@@ -35,14 +35,7 @@ Status: Done
 - Task 3.2: User interface
 Action: thn29, kes36
 Status: Rolled Over
-- Task 3.3: Detailed design
-Sequence diagram
-Action: ard38
-Status: Done
-UML diagram
-Action: ewb5
-Status: Done
-State diagram
+- Task 3.3: Detailed design state diagram
 Action: thn29
 Status: Rolled Over
 - Task 3.4: Unit testing
@@ -63,14 +56,7 @@ Status: Done
 Action: ard38
 Status: Rolled Over
 (Will now be managed by ard38)
-- Task 8.3: Detailed design
-Sequence diagram
-Action: ard38
-Status: Done
-UML diagram
-Action: ewb5
-Status: Done
-State diagram
+- Task 8.3: Detailed design state diagram
 Action: thn29
 Status: Rolled Over
 - Task 8.4: Unit testing
@@ -95,14 +81,7 @@ Status: Done
 Action: ard38
 Status: Rolled Over
 (Will now be managed by ard38)
-- Task 9.3: Detailed design
-Sequence diagram
-Action: ard38
-Status: Done
-UML diagram
-Action: ewb5
-Status: Done
-State diagram
+- Task 9.3: Detailed design state diagram
 Action: thn29
 Status: Rolled Over
 - Task 9.4: Unit testing
@@ -122,14 +101,7 @@ Status: Done
 - Task 1.2: User interface
 Action: kyh15
 Status: Rolled Over
-- Task 1.3: Detailed design
-Sequence diagram
-Action: ard38
-Status: Done
-UML diagram
-Action: ewb5
-Status: Done
-State diagram
+- Task 1.3: Detailed design state diagram
 Action: thn29
 Status: Rolled Over
 - Task 1.4: Unit testing
@@ -150,14 +122,7 @@ Status: Done
 - Task 2.2: User interface
 Action: kyh15
 Status: Rolled Over
-- Task 2.3: Detailed design
-Sequence diagram
-Action: ard38
-Status: Done
-UML diagram
-Action: ewb5
-Status: Done
-State diagram
+- Task 2.3: Detailed design state diagram
 Action: thn29
 Status: Rolled Over
 - Task 2.4: Unit testing
@@ -207,14 +172,7 @@ Status: Rolled Over
 - Task 4.2: User interface
 Action: kes36
 Status: Rolled Over
-- Task 4.3: Detailed design
-Sequence diagram
-Action: ard38
-Status: Done
-UML diagram
-Action:ewb5
-Status: Done
-State diagram
+- Task 4.3: Detailed design state diagram
 Action: thn29
 Status: Rolled Over
 - Task 4.4: Unit testing
@@ -232,14 +190,7 @@ Status: Rolled Over
 - Task 5.2: User interface
 Action: kes36
 Status: Rolled Over
-- Task 5.3: Detailed design
-Sequence diagram
-Action: ard38
-Status: Done
-UML diagram
-Action:ewb5
-Status: Done
-State diagram
+- Task 5.3: Detailed design state diagram
 Action: thn29
 Status: Rolled Over
 - Task 5.4: Unit testing
@@ -259,14 +210,7 @@ Status: Rolled Over
 - Task 6.2: User interface
 Action: kyh15
 Status: Rolled Over
-- Task 6.3: Detailed design
-Sequence diagram
-Action: ard38
-Status: Done
-UML diagram
-Action:ewb5
-Status: Done
-State diagram
+- Task 6.3: Detailed design state diagram
 Action: thn29
 Status: Rolled Over
 - Task 6.4: Unit testing
@@ -286,14 +230,7 @@ Status: Rolled Over
 - Task 7.2: User interface
 Action: kyh15
 Status: Rolled Over
-- Task 7.3: Detailed design
-Sequence diagram
-Action: ard38
-Status: Done
-UML diagram
-Action:ewb5
-Status: Done 
-State diagram
+- Task 7.3: Detailed design state diagram
 Action: thn29
 Status: Rolled Over
 - Task 7.4: Unit testing
@@ -313,14 +250,7 @@ Status: Rolled Over
 - Task 10.2: User interface
 Action: thn29
 Status: Rolled Over
-- Task 10.3: Detailed design
-Sequence diagram
-Action: ard38
-Status: Done
-UML diagram
-Action:ewb5
-Status: Done
-State diagram
+- Task 10.3: Detailed design state diagram
 Action: thn29
 Status: Rolled Over
 - Task 10.4: Unit testing
@@ -340,14 +270,7 @@ Status: Rolled Over
 - Task 11.2: User interface
 Action: thn29
 Status: Rolled Over
-- Task 11.3: Detailed design
-Sequence diagram
-Action: ard38
-Status: Done
-UML diagram
-Action:ewb5
-Status: Done
-State diagram
+- Task 11.3: Detailed design state diagram
 Action: thn29
 Status: Rolled Over
 - Task 11.4: Unit testing
@@ -367,14 +290,7 @@ Status: Rolled Over
 - Task 12.2: User interface
 Action: ray13
 Status: Rolled Over
-- Task 12.3: Detailed design
-Sequence diagram
-Action: ard38
-Status: Done
-UML diagram
-Action: ewb5
-Status: Done
-State diagram
+- Task 12.3: Detailed design state diagram
 Action: thn29
 Status: Rolled Over
 - Task 12.4: Unit testing
@@ -394,14 +310,7 @@ Status: Rolled Over
 - Task 13.2: User interface
 Action: ray13
 Status: Rolled Over
-- Task 13.3: Detailed design
-Sequence diagram
-Action: ard38
-Status: Done
-UML diagram
-Action: ewb5
-Status: Done
-State diagram
+- Task 13.3: Detailed design state diagram
 Action: thn29
 Status: Rolled Over
 - Task 13.4: Unit testing
@@ -417,19 +326,14 @@ Status: Rolled Over
 New business 
 ============
 SWS4 Research Scene Builder
-Action: ???
+Action: ard38, kas149, ryd15, ray13, kes36, thn29, ewb5, kyh15
 
 US14 Rotating cards.
 - Task 14.1: Coding
 Action: ryd15
 - Task 14.2: User interface
 Action: ryd15
-- Task 14.3: Detailed design
-Sequence diagram
-Action: ard38
-UML diagram
-Action: ewb5
-State diagram
+- Task 14.3: Detailed design state diagram
 Action: thn29
 - Task 14.4: Unit testing
 Action: ryd15
@@ -438,10 +342,16 @@ Action: ray13
 - Task 14.6: Check whether it conforms to coding standards
 Action: kas149
 
+PS18 Maintaining Sequence & UML DIAGRAMS
+Action: ard38, ewb5
 
 
 AOB 
 ===
-- Create EPIC for UML & SEQUENCE DIAGRAMS & STATE DIAGRAM PS.
+- Create EPIC for UML & SEQUENCE DIAGRAMS & STATE DIAGRAM PS18.
+Action: kas149
+Status: Done
+
 - ADD ALL ISSUES EXCEPT 8&3.
-- 
+Action: kas149
+Status: Done
