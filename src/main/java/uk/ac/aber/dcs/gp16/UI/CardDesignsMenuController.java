@@ -2,7 +2,7 @@ package uk.ac.aber.dcs.gp16.UI;
 
 import javafx.fxml.FXML;
 
-public class CardDesignsMenuController implements SceneManaged{
+public class CardDesignsMenuController implements SceneController{
     private SceneManager sceneManager;
 
     // Set the SceneManager instance from the main app

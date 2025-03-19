@@ -2,7 +2,7 @@ package uk.ac.aber.dcs.gp16.UI;
 
 import javafx.fxml.FXML;
 
-public class ExampleControllerCuzIDontRememberHowToMakeInterfacesProperly implements SceneManaged{
+public class ExampleControllerCuzIDontRememberHowToMakeInterfacesProperly implements SceneController{
     private SceneManager sceneManager;
 
     // Set the SceneManager instance from the main app
