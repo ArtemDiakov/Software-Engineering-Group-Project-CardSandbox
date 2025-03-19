@@ -71,18 +71,18 @@ public class Card {
             // Mouse click event to toggle isFaceShowingUp and redraw the card (NOTE I JUST DID THIS FOR NOW BECAUSE I WONT FINISH DS1.08 this just flips)
 
             cardImageView.setOnMousePressed(event -> { // MousePressed event for reveal
-                if (!isFaceShowingUp) { // Shouldn't interact with an already shown card
+                if (!isFaceShowingUp) { // Shouldn't set the time with an already shown card
                     cardImageView.setImage(this.cardFront);
                     pressed.setTime(System.currentTimeMillis());
                     isFaceShowingUp = true;
                 }
                 else  {
-                    cardImageView.setImage(this.cardBack);
+                    cardImageView.setImage(this.cardBack); //flips an already shown card back
                     isFaceShowingUp = false;
                 }
                 System.out.println("Card pressed!");
             });
-            cardImageView.setOnMouseReleased(event -> { // Returns to card
+            cardImageView.setOnMouseReleased(event -> { // will only flip a card back if the card is being pressed
                 if (isFaceShowingUp && pressed.getTime()+1000>System.currentTimeMillis()) { //if the mouse was held down longer than a second
                     cardImageView.setImage(this.cardBack);
                     isFaceShowingUp = false;
