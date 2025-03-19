@@ -18,7 +18,7 @@ public class Card {
     private javafx.scene.image.Image cardBack;
 
     // Date object for Reveal (DS9)
-    Date pressed = new Date();
+    private Date pressed = new Date();
 
 
     public Card(int uniqueID_Passed, GameSetup gameSetup) {
@@ -38,7 +38,14 @@ public class Card {
         System.out.println(cardName);
     }
 
-    // TODO
+    public void setTime(long time) {
+        pressed.setTime(time);
+    }
+    public long getTime()
+    {
+        return pressed.getTime();
+    }
+// TODO
     // Reveal
     // Add rotate to the cards
     // Flip
@@ -73,7 +80,7 @@ public class Card {
             cardImageView.setOnMousePressed(event -> { // MousePressed event for reveal
                 if (!isFaceShowingUp) { // Shouldn't set the time with an already shown card
                     cardImageView.setImage(this.cardFront);
-                    pressed.setTime(System.currentTimeMillis());
+                    setTime(System.currentTimeMillis());
                     isFaceShowingUp = true;
                 }
                 else  {
@@ -83,7 +90,7 @@ public class Card {
                 System.out.println("Card pressed!");
             });
             cardImageView.setOnMouseReleased(event -> { // will only flip a card back if the card is being pressed
-                if (isFaceShowingUp && pressed.getTime()+1000>System.currentTimeMillis()) { //if the mouse was held down longer than a second
+                if (isFaceShowingUp && getTime()+1000>System.currentTimeMillis()) { //if the mouse was held down longer than a second
                     cardImageView.setImage(this.cardBack);
                     isFaceShowingUp = false;
                 }
@@ -98,6 +105,7 @@ public class Card {
             cardImageView.setImage(image);
         }
     }
+
 
 
 
