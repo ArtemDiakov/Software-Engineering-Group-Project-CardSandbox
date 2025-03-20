@@ -10,13 +10,21 @@ import uk.ac.aber.dcs.gp16.UI.SceneManager;
 import java.io.IOException;
 
 public class Application extends javafx.application.Application {
-    GameSetup gameSetup;
-    CurrentGame currentGame;
+    private static Application instance; // Static reference to application instance
+    private SceneManager sceneManager;
+
+    public GameSetup gameSetup;
+    public CurrentGame currentGame;
 
     @Override
     public void start(Stage stage) throws IOException {
+        instance = this; // Store the instance reference
+
         // Create SceneManager instance
-        SceneManager sceneManager = new SceneManager(stage);
+        sceneManager = new SceneManager(stage);
+
+        gameSetup = new GameSetup();
+        currentGame = new CurrentGame();
 
         // Load the main menu FXML
         FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource("/FXML/MainMenu.fxml"));
@@ -31,6 +39,14 @@ public class Application extends javafx.application.Application {
         stage.setTitle("Card Sandbox");
         stage.setScene(scene);
         stage.show();
+    }
+
+    public static Application getInstance() {
+        return instance;
+    }
+
+    public SceneManager getSceneManager() {
+        return sceneManager;
     }
 
     public static void main(String[] args) {

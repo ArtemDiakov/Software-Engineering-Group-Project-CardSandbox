@@ -9,25 +9,25 @@ import java.util.List;
 
 public class CurrentGame {
     private List<Deck> Decks; // List to store the decks in the current game
-    String backgroundimagePath = "ASSETS/DefaultBackground.jpg";
-    Image backgroundImage = new Image(backgroundimagePath);
+    //String backgroundimagePath = "src/main/resources/ASSETS/DefaultBackground.jpg";
+    //Image backgroundImage = new Image(backgroundimagePath);
 
-    public CurrentGame(StackPane root) {
-        String imagePath = "file:dev/UI%20assets/BackGround/DefaultBackground.jpg";
-        Image image = new Image(imagePath);
+    public CurrentGame() {
+       // String imagePath = "file:dev/UI%20assets/BackGround/DefaultBackground.jpg";
+        //Image image = new Image(imagePath);
 
-        ImageView imageView = new ImageView(image);
-        imageView.setFitWidth(800);        // TODO Pass a param which is set inside main or something instead of using the fixed numbers
-        imageView.setFitHeight(600);        // TODO Pass a param which is set inside main or something instead of using the fixed numbers
-        root.getChildren().addFirst(imageView);
+        //ImageView imageView = new ImageView(image);
+        //imageView.setFitWidth(800);        // TODO Pass a param which is set inside main or something instead of using the fixed numbers
+        //imageView.setFitHeight(600);        // TODO Pass a param which is set inside main or something instead of using the fixed numbers
+        //root.getChildren().addFirst(imageView);
     }
 
-    public Image getBackground(){
-        return backgroundImage;
-    }
-    public void setBackground(Image backgroundImage){
-        this.backgroundImage = backgroundImage;
-    }
+    //public Image getBackground(){
+        //return backgroundImage;
+    //}
+    //public void setBackground(Image backgroundImage){
+        //this.backgroundImage = backgroundImage;
+    //}
 
 
 

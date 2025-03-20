@@ -7,16 +7,13 @@ import uk.ac.aber.dcs.gp16.System.Application;
 
 public class JokerMenuController implements SceneController {
     private SceneManager sceneManager;
+    private Application app;
 
     @Override
     public void setSceneManager(SceneManager sceneManager) {
         this.sceneManager = sceneManager;
     }
 
-    @FXML
-    public void MenuButtonClicked() {
-        sceneManager.changeScene("MainMenu.fxml");
-    }
 
     @FXML
     private ImageView thumbImageView; // This is the image that represents the slider thumb.
@@ -52,9 +49,13 @@ public class JokerMenuController implements SceneController {
     public int CurrentDecks;
     public int CurrentJokers;
 
-    // This method is automatically called after FXML is loaded
     @FXML
     public void initialize() {
+        app = Application.getInstance(); // Get the application instance
+        if (app != null) {
+            sceneManager = app.getSceneManager(); // Get SceneManager from Application
+        }
+
         CurrentDecks = 1;
         deck2.setVisible(false);
         deck3.setVisible(false);
@@ -225,6 +226,13 @@ public class JokerMenuController implements SceneController {
     }
     @FXML
     private void ContinueButtonClicked() {
+        app.gameSetup.setNumberOfJokers(CurrentJokers);
+        app.gameSetup.setNumberOfDecks(CurrentDecks);
         sceneManager.changeScene("CardDesignsMenu.fxml");
+    }
+
+    @FXML
+    public void MenuButtonClicked() {
+        sceneManager.changeScene("MainMenu.fxml");
     }
 }

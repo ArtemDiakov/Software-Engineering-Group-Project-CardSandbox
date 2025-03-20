@@ -44,17 +44,17 @@ public class GameSetup {
     }
 
     public GameSetup() {
-        cardsBack = new Image("ASSETS/NewCards/DefaultStyle/Back of Card.png");
+        //cardsBack = new Image("ASSETS/NewCards/DefaultStyle/Back of Card.png");
 
-        File imageFile = new File("dev/NewCards/DefaultStyle/Back of Card.png");
-        debugPrint("Image absolute path: " + imageFile.getAbsolutePath());
+        //File imageFile = new File("dev/NewCards/DefaultStyle/Back of Card.png");
+        //debugPrint("Image absolute path: " + imageFile.getAbsolutePath());
 
-        if (!imageFile.exists()) {
-            debugPrint("Image file not found at: " + imageFile.getAbsolutePath());
-        } else {
-            Image image = new Image("file:" + imageFile.getAbsolutePath());
-            debugPrint("Image loaded successfully!");
-        }
+        //if (!imageFile.exists()) {
+            //debugPrint("Image file not found at: " + imageFile.getAbsolutePath());
+        //} else {
+            //Image image = new Image("file:" + imageFile.getAbsolutePath());
+            //debugPrint("Image loaded successfully!");
+        //}
 
     }
 
