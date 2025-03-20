@@ -1,0 +1,29 @@
+Author: ryd15
+Week: 7 (20/03/25)
+
+Assigned actions
+==============
+
+Action 1: DS2.5 - Table mapping user stories to classes.
+Hours: 2
+
+Action 2: SWS4 Research Scene Builder 
+
+Note: Unable to find sufficient time due to sickness.
+
+Hours: 2
+
+
+Other project work
+================
+Action 3: - Fix GitLab repository cloning issue in order to complete DS2.5.
+
+Hours: 1
+
+Action 4: Attended Review meeting 
+
+Note: Anxiety issues before meeting caused increased latency to meeting.
+
+Hours: 1
+
+Total hours: 6
