@@ -1,0 +1,48 @@
+Author: ard38
+Sprint: 7 (19/03/25)
+
+Assigned actions
+==============
+
+Action 1: US3: Task 3.5: System testing
+
+I have added a couple tests. I am still waiting on Kenu to finish UI completely. Changes were done locally.
+
+Hours: 1
+
+Action 2: US 1: Task 1.4: Unit testing
+
+I have added a couple tests and after fixing maven I have rearranged some of them. Changes were done locally.
+
+Hours: 1
+
+Action 3: US2 Task 2.4: Unit testing
+
+I have added a couple tests and after fixing maven I have rearranged some of them. Changes were done locally.
+
+Hours: 1
+
+Action 3: Updating README.md file
+
+Due to moving to maven I am constantly updating file locally because things keep changing. As soon as maven is finally ready I will push an update for a new version early in the new sprint.
+
+Hours: 1
+
+Action: PS10 Kye and myself were setting up maven in the process I have damaged my computer and its currently being repaired but we succeeded.
+
+Hours: 4
+
+Other project work
+================
+Action: Attend group review meeting
+
+I have attended face-to-face meeting, and we have sorted out things like: checked in the progress during the sprint (there wasnt much progress), motivated team and made sure everyone knows what needs to be done by the end of the next sprint for ATP4, reviewed what needs to be corrected and fixed in slides from feedback ATP3 (since it was overlooked this sprint), assigned extra tasks.
+
+Hours: 2
+
+Action: Coordinating work among group members, monitoring quality of work and other
+live communication with group members.
+
+Hours: 0
+
+Total hours: 10
