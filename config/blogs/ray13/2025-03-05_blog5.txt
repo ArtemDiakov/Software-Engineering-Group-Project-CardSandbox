@@ -1,13 +1,16 @@
 Author: ray13
-Week: 5 (05/03/25)
+Sprint: 5 (05/03/25)
 
 Assigned actions
 ==============
 
 Action 1: DS2.2 Package diagram.
 
-
 Hours: 2
+
+Action 2: Make System Tables for US8 & US9
+
+Hours: 0.5
 
 
 Other project work
@@ -17,5 +20,5 @@ Attended extra meeting with group to look analyse code.
 
 Hours: 1
 
-Total hours:3 
+Total hours:3.5 
 
