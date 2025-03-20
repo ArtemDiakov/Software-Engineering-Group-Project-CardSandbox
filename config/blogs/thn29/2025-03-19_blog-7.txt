@@ -1,0 +1,21 @@
+Author: thn29
+Sprint: 7 (19/03/25)
+
+Assigned actions
+==============
+
+Action 1: DS9.1+DS11.1 coding single card revealing and flipping functionality 
+
+Hours: 3
+
+Action 2: Creating an asset for the invalid file menu
+
+Hours: 1
+
+Other project work
+================
+
+Action 3: Attended Review meeting 
+Hours: 2
+
+Total hours: 6
