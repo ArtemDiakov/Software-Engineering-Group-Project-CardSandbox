@@ -122,7 +122,7 @@ public class GameSetup {
     }
 
     // Load card images
-    private Image loadCardImage(String cardName) {
+    public Image loadCardImage(String cardName) {
         try {
             return new Image("file:dev/NewCards/DefaultStyle/" + cardName + ".png");
         } catch (Exception e) {
@@ -158,7 +158,7 @@ public class GameSetup {
     }
 
     // Debug print method
-    private void debugPrint(String msg) {
+    public void debugPrint(String msg) {
         if (debugPrints) {
             System.out.println(msg);
         }
