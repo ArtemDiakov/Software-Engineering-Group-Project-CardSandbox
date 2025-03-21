@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="900.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="uk.ac.aber.dcs.gp16.UI.SettingMenuController">
+   <children>
+      <ImageView fitHeight="600.0" fitWidth="900.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/DefaultBackground.jpg" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="150.0" fitWidth="200.0" layoutX="343.0" layoutY="14.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/settings%20buttons/titles/Settings%20x4.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="150.0" fitWidth="200.0" layoutX="37.0" layoutY="222.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/settings%20buttons/titles/Record%20x4.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="88.0" fitWidth="137.0" layoutX="284.0" layoutY="221.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/settings%20buttons/titles/Grid%20x4.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="88.0" fitWidth="137.0" layoutX="606.0" layoutY="152.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/settings%20buttons/titles/Audio%20x4.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="69.0" fitWidth="162.0" layoutX="486.0" layoutY="221.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/settings%20buttons/titles/Music%20x4.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="69.0" fitWidth="162.0" layoutX="727.0" layoutY="221.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/settings%20buttons/titles/SFX%20x4.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="Pause" fitHeight="69.0" fitWidth="97.0" layoutX="79.0" layoutY="300.0" onMouseClicked="#PausedClicked" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/settings%20buttons/Record%20indicator+buttons/Record%20-%20paused%20dark%20x4.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="play" fitHeight="69.0" fitWidth="97.0" layoutX="79.0" layoutY="300.0" onMouseClicked="#PlayClicked" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/settings%20buttons/Record%20indicator+buttons/Record%20-%20play%20x4.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="69.0" fitWidth="97.0" layoutX="309.0" layoutY="300.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/settings%20buttons/grid%20buttons/grid%20button%20light%20x4.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="69.0" fitWidth="97.0" layoutX="520.0" layoutY="300.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/settings%20buttons/Volume%20indicators+buttons/volume%203%20bar%20x4.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="69.0" fitWidth="97.0" layoutX="743.0" layoutY="300.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/settings%20buttons/Volume%20indicators+buttons/volume%20off%20light%20x4.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="exit" fitHeight="67.0" fitWidth="165.0" layoutX="752.0" layoutY="519.0" onMouseClicked="#ExitButtonClicked" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/menu%20titles/exit%20x4.png" />
+         </image>
+      </ImageView>
+   </children>
+</AnchorPane>

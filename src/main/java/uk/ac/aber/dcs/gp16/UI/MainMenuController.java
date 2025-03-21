@@ -15,4 +15,8 @@ public class MainMenuController implements SceneController {
     private void PlayButtonClicked() {
         sceneManager.changeScene("JokerMenu.fxml");
     }
+
+    @FXML
+    private void SettingsButtonClicked() {sceneManager.changeScene("SettingsMenu.fxml"); }
+
 }

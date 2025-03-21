@@ -16,7 +16,7 @@
             <Image url="@../ASSETS/menu%20titles/PLAY%20x4.png" />
          </image>
       </ImageView>
-      <ImageView layoutX="341.0" layoutY="264.0">
+      <ImageView layoutX="341.0" layoutY="264.0" onMouseClicked="#SettingsButtonClicked">
          <image>
             <Image url="@../ASSETS/menu%20titles/Settings%20x4.png" />
          </image>
