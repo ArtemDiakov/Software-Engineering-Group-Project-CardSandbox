@@ -1,0 +1,39 @@
+HOW TO MAKE UI
+Download scenebuilder from gluon
+Make a new fxml file in src/main/resources/FXML
+Open it in scenebuilder
+Include the images to be used from src/main/resources/ASSETS
+Set the fx:id so they can be passed to intellij to be coded (should be in code section bottom right of scenebuilder)
+Can also link to css files in the java css subsection of layout
+
+HOW TO MAKE UI FUNCTION
+Make a controller named after your menu in uk.ac.aber.dcs.gp16.UI
+Look at other controller for reference, you have to use the fx:ids you set of assets in scenebuilder as functions
+https://www.youtube.com/watch?v=_7OM-cMYWbQ&list=PLZPZq0r_RZOM-8vJA3NQFZB7JroDcMwev
+playlist for javafx coding
+
+ALLOWING USERS TO SET IMAGES FOR CARDS AND BACKGROUND
+https://youtu.be/UotiVqAjhDY
+
+HOW TO ADD NEW DEPENDENCIES
+add them to pom.xml and module-info.java
+
+HOW TO ADD IMAGES
+add them to the assets folder in main/java/resources/ASSETS
+
+HOW TO ADD CSS
+add them to the assets folder in main/java/resources/CSS
+
+PASSING SYSTEM CLASSES INTO UI
+If you need to pass the classes into the controllers your gonna have to pass it from application -> scenemanager -> basecontroller
+gamesetup is instantiated in application, passed into scenemanager
+
+baseController.setGameSetup(gameSetup);
+
+it is set to basecontroller (you have to make a setter)
+
+public void setGameSetup(GameSetup gameSetup) {
+        this.gameSetup = gameSetup;
+    }
+
+to be used in every controller through inheritance
