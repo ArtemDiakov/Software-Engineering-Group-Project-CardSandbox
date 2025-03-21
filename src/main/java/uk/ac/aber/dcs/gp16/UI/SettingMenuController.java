@@ -5,24 +5,8 @@ import javafx.scene.image.ImageView;
 import javafx.scene.input.MouseEvent;
 import uk.ac.aber.dcs.gp16.System.Application;
 
-public class SettingMenuController implements SceneController {
-    private SceneManager sceneManager;
-    private Application app;
-
-    @FXML
-    public void initialize() {
-        app = Application.getInstance(); // Get the application instance
-        if (app != null) {
-            sceneManager = app.getSceneManager(); // Get SceneManager from Application
-        }
-    }
-
+public class SettingMenuController extends BaseController {
     public boolean isRecording;
-
-    @Override
-    public void setSceneManager(SceneManager sceneManager) {
-        this.sceneManager = sceneManager;
-    }
 
     @FXML
     public void RecordButtonClicked() {
@@ -40,7 +24,9 @@ public class SettingMenuController implements SceneController {
         sceneManager.changeScene("MainMenu.fxml");
     }
 
-    public void PlayClicked(MouseEvent event) {
+   // public void PlayClicked(MouseEvent event) { // we dont need these mouse events, if you set the fxid of the play button in scenebuilder to the name of your function e.g. PlayClicked, it will work
+    //i have done this one for you but i will leave the other for you ~ kye
+   public void PlayClicked() {
         Pause.setVisible(true);
         play.setVisible(false);
     }
