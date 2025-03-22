@@ -36,7 +36,7 @@
             <Image url="@../ASSETS/settings%20buttons/CardFace%20Menus/Front%20x4.png" />
          </image>
       </ImageView>
-      <ImageView fitHeight="47.0" fitWidth="170.0" layoutX="735.0" layoutY="539.0" pickOnBounds="true" preserveRatio="true">
+      <ImageView fitHeight="47.0" fitWidth="170.0" layoutX="735.0" layoutY="539.0" onMouseClicked="#ContinueClicked" pickOnBounds="true" preserveRatio="true">
          <image>
             <Image url="@../ASSETS/menu%20titles/continue%20x4.png" />
          </image>

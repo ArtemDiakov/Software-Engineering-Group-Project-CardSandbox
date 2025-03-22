@@ -26,6 +26,7 @@ public class GameSetup {
     );
 
     private Image cardsBack = new Image(getClass().getResource("/ASSETS/NewCards/DefaultStyle/BackOfCard.png").toExternalForm());
+    private Image background = new Image(getClass().getResource("/ASSETS/DefaultBackground.jpg").toExternalForm());
 
     private Map<Integer, Image> cardFrontByID_MAP;
     private Map<Integer, String> cardNameByID_MAP;
@@ -180,6 +181,12 @@ public class GameSetup {
     }
     public void resetCardFronts(){
         SetupFilledDecksOnCurrentGame();
+    }
+    public void setBackground(Image newBackground){
+        background = newBackground;
+    }
+    public Image getBackground(){
+        return background;
     }
 
     // Debug print method

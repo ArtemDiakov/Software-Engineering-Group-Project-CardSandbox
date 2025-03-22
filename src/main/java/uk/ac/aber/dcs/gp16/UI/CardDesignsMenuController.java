@@ -36,4 +36,8 @@ public class CardDesignsMenuController extends BaseController {
     public void ExitPressed(){
         sceneManager.changeScene("JokerMenu.fxml");
     }
+    @FXML
+    public void ContinueClicked(){
+        sceneManager.changeScene("BackgroundMenu.fxml");
+    }
 }
