@@ -21,7 +21,7 @@
             <Image url="@../ASSETS/settings%20buttons/CardFace%20Menus/Back%20x4.png" />
          </image>
       </ImageView>
-      <ImageView fitHeight="59.0" fitWidth="191.0" layoutX="185.0" layoutY="405.0" pickOnBounds="true" preserveRatio="true">
+      <ImageView fitHeight="59.0" fitWidth="191.0" layoutX="185.0" layoutY="405.0" onMouseClicked="#BackSettingsClicked" pickOnBounds="true" preserveRatio="true">
          <image>
             <Image url="@../ASSETS/menu%20titles/Settings%20x4.png" />
          </image>
@@ -41,9 +41,9 @@
             <Image url="@../ASSETS/menu%20titles/continue%20x4.png" />
          </image>
       </ImageView>
-      <ImageView fitHeight="196.0" fitWidth="256.0" layoutX="168.0" layoutY="202.0" pickOnBounds="true" preserveRatio="true">
+      <ImageView fx:id="CardBackDisplay" fitHeight="196.0" fitWidth="256.0" layoutX="168.0" layoutY="202.0" pickOnBounds="true" preserveRatio="true">
          <image>
-            <Image url="@../ASSETS/NewCards/DefaultStyle/Back%20of%20Card.png" />
+            <Image url="@../ASSETS/NewCards/DefaultStyle/BackofCard.png" />
          </image>
       </ImageView>
    </children>

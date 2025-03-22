@@ -2,7 +2,6 @@ package uk.ac.aber.dcs.gp16.System;
 
 import javafx.scene.image.Image;
 
-import java.io.File;
 import java.util.Arrays;
 import java.util.HashMap;
 import java.util.List;
@@ -26,10 +25,10 @@ public class GameSetup {
             "8 of Spades", "9 of Spades", "10 of Spades", "Jack of Spades", "Queen of Spades", "King of Spades"
     );
 
-    private Image cardsBack;
+    private Image cardsBack = new Image(getClass().getResource("/ASSETS/NewCards/DefaultStyle/BackOfCard.png").toExternalForm());
 
-    private Map<Integer, Image> cardFrontByID_MAP = new HashMap<>();
-    private Map<Integer, String> cardNameByID_MAP = new HashMap<>();
+    private Map<Integer, Image> cardFrontByID_MAP;
+    private Map<Integer, String> cardNameByID_MAP;
 
     //starts the game if in correct state
     public void startGame() {
@@ -44,18 +43,8 @@ public class GameSetup {
     }
 
     public GameSetup() {
-        //cardsBack = new Image("ASSETS/NewCards/DefaultStyle/Back of Card.png");
-
-        //File imageFile = new File("dev/NewCards/DefaultStyle/Back of Card.png");
-        //debugPrint("Image absolute path: " + imageFile.getAbsolutePath());
-
-        //if (!imageFile.exists()) {
-            //debugPrint("Image file not found at: " + imageFile.getAbsolutePath());
-        //} else {
-            //Image image = new Image("file:" + imageFile.getAbsolutePath());
-            //debugPrint("Image loaded successfully!");
-        //}
-
+        cardNameByID_MAP = new HashMap<>();
+        cardFrontByID_MAP = new HashMap<>();
     }
 
     public void setMultipleCardFront(Image[] cardFronts) {
@@ -100,7 +89,17 @@ public class GameSetup {
 
     // Setups number of decks (including jokers) in a single hashmap cardNameByID_MAP
     public void SetupFilledDecksOnCurrentGame() {
-        // clear hashmaps to avoid duplications
+        // Ensure maps are initialized
+        if (cardNameByID_MAP == null) {
+            System.out.println("cardNameByID_MAP is NULL before clearing! Initializing...");
+            cardNameByID_MAP = new HashMap<>();
+        }
+        if (cardFrontByID_MAP == null) {
+            System.out.println("cardFrontByID_MAP is NULL before clearing! Initializing...");
+            cardFrontByID_MAP = new HashMap<>();
+        }
+
+        // Clear existing data
         cardNameByID_MAP.clear();
         cardFrontByID_MAP.clear();
 
@@ -108,30 +107,43 @@ public class GameSetup {
 
         for (String card : BASE_DECK) { // Setup cards per deck
             cardNameByID_MAP.put(idCounter, card);
-            cardFrontByID_MAP.put(idCounter, loadCardImage(card));
+            String imagePath = "ASSETS/NewCards/DefaultStyle/" + card + ".png";
+            imagePath = imagePath.replace(" ", "%20");
+            Image image = new Image(getClass().getResource(imagePath).toExternalForm());
+            cardFrontByID_MAP.put(idCounter, image);
             idCounter++;
         }
-        cardNameByID_MAP.put(idCounter, "Red joker");
-        cardFrontByID_MAP.put(idCounter, loadCardImage("Red joker"));
-        idCounter++;
 
-        cardNameByID_MAP.put(idCounter, "Red joker");
-        cardFrontByID_MAP.put(idCounter, loadCardImage("Red joker"));
+        // Add Jokers (fixing how many are added)
+        for (int i = 0; i < currentJokers; i++) {
+            cardNameByID_MAP.put(idCounter, "Red joker");
+            String imagePath = "src/main/resources/ASSETS/NewCards/DefaultStyle/" + "Red%20Joker" + ".png";
+            Image image = new Image(getClass().getResource(imagePath).toExternalForm());
+            cardFrontByID_MAP.put(idCounter, image);
+            idCounter++;
+        }
 
         debugPrint("Deck initialized with " + currentDecks + " decks and " + currentJokers + " jokers per deck.");
     }
 
-    // Load card images
-    public Image loadCardImage(String cardName) {
-        try {
-            return new Image("file:dev/NewCards/DefaultStyle/" + cardName + ".png");
-        } catch (Exception e) {
-            debugPrint("Error loading image for: " + cardName);
-            return new Image("file:dev/NewCards/DefaultStyle/Placeholder.png"); // Use a default fallback image;
-        }
-    }
 
-    public void resetcardBack(){cardsBack = new Image("ASSETS/NewCards/DefaultStyle/Back of Card.png");}
+    // Load card images
+    //public Image loadCardImage(String cardName) {
+        //String path = "src/main/resources/ASSETS/NewCards/DefaultStyle/" + cardName + ".png";
+        //InputStream imageStream = getClass().getResourceAsStream(path);
+
+        //if (imageStream == null) {
+            //System.out.println("Error: Image not found at path: " + path);
+            //imageStream = getClass().getResourceAsStream("/ASSETS/NewCards/DefaultStyle/Placeholder.png");
+        //}
+
+        //return new Image(imageStream);
+    //}
+
+
+
+
+    public void resetcardBack(){cardsBack = new Image(getClass().getResource("/ASSETS/NewCards/DefaultStyle/BackOfCard.png").toExternalForm());}
     public int getCurrentDecks() {
         return currentDecks;
     }
