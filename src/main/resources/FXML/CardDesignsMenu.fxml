@@ -26,7 +26,7 @@
             <Image url="@../ASSETS/menu%20titles/Settings%20x4.png" />
          </image>
       </ImageView>
-      <ImageView fitHeight="59.0" fitWidth="191.0" layoutX="567.0" layoutY="405.0" pickOnBounds="true" preserveRatio="true">
+      <ImageView fitHeight="59.0" fitWidth="191.0" layoutX="567.0" layoutY="405.0" onMouseClicked="#FrontSettingsClicked" pickOnBounds="true" preserveRatio="true">
          <image>
             <Image url="@../ASSETS/menu%20titles/Settings%20x4.png" />
          </image>
@@ -44,6 +44,16 @@
       <ImageView fx:id="CardBackDisplay" fitHeight="196.0" fitWidth="256.0" layoutX="168.0" layoutY="202.0" pickOnBounds="true" preserveRatio="true">
          <image>
             <Image url="@../ASSETS/NewCards/DefaultStyle/BackofCard.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="TwoClubFrontDisplay" fitHeight="196.0" fitWidth="209.0" layoutX="557.0" layoutY="202.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/NewCards/DefaultStyle/2%20of%20Clubs.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="47.0" fitWidth="170.0" layoutX="11.0" layoutY="540.0" onMouseClicked="#ExitPressed" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/menu%20titles/exit%20x4.png" />
          </image>
       </ImageView>
    </children>

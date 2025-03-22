@@ -1,0 +1,290 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="900.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="uk.ac.aber.dcs.gp16.UI.SpecificMenuController">
+   <children>
+      <ImageView fitHeight="600.0" fitWidth="900.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/DefaultBackground.jpg" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="ExitPressed" fitHeight="47.0" fitWidth="170.0" layoutX="14.0" layoutY="539.0" onMouseClicked="#ExitPressed" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/menu%20titles/exit%20x4.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="CAce" fitHeight="101.0" fitWidth="101.0" layoutX="90.0" layoutY="59.0" onMouseClicked="#CAceClicked" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/NewCards/DefaultStyle/Ace%20of%20Clubs.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="CTwo" fitHeight="101.0" fitWidth="101.0" layoutX="109.0" layoutY="59.0" onMouseClicked="#CTwoClicked" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/NewCards/DefaultStyle/2%20of%20Clubs.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="CThree" fitHeight="101.0" fitWidth="101.0" layoutX="129.0" layoutY="59.0" onMouseClicked="#CThreeClicked" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/NewCards/DefaultStyle/3%20of%20Clubs.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="CFour" fitHeight="101.0" fitWidth="101.0" layoutX="148.0" layoutY="59.0" onMouseClicked="#CFourClicked" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/NewCards/DefaultStyle/4%20of%20Clubs.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="CFive" fitHeight="101.0" fitWidth="101.0" layoutX="167.0" layoutY="59.0" onMouseClicked="#CFiveClicked" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/NewCards/DefaultStyle/5%20of%20Clubs.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="CSix" fitHeight="101.0" fitWidth="101.0" layoutX="186.0" layoutY="59.0" onMouseClicked="#CSixClicked" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/NewCards/DefaultStyle/6%20of%20Clubs.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="CSeven" fitHeight="101.0" fitWidth="101.0" layoutX="206.0" layoutY="59.0" onMouseClicked="#CSevenClicked" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/NewCards/DefaultStyle/7%20of%20Clubs.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="CEight" fitHeight="101.0" fitWidth="101.0" layoutX="225.0" layoutY="59.0" onMouseClicked="#CEightClicked" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/NewCards/DefaultStyle/8%20of%20Clubs.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="CNine" fitHeight="101.0" fitWidth="101.0" layoutX="244.0" layoutY="59.0" onMouseClicked="#CNineClicked" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/NewCards/DefaultStyle/9%20of%20Clubs.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="CTen" fitHeight="101.0" fitWidth="101.0" layoutX="263.0" layoutY="59.0" onMouseClicked="#CTenClicked" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/NewCards/DefaultStyle/10%20of%20Clubs.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="CJack" fitHeight="101.0" fitWidth="101.0" layoutX="282.0" layoutY="59.0" onMouseClicked="#CJackClicked" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/NewCards/DefaultStyle/Jack%20of%20Clubs.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="CQueen" fitHeight="101.0" fitWidth="101.0" layoutX="302.0" layoutY="59.0" onMouseClicked="#CQueenClicked" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/NewCards/DefaultStyle/Queen%20of%20Clubs.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="CKing" fitHeight="101.0" fitWidth="101.0" layoutX="321.0" layoutY="59.0" onMouseClicked="#CKingClicked" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/NewCards/DefaultStyle/King%20of%20Clubs.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="SAce" fitHeight="101.0" fitWidth="101.0" layoutX="90.0" layoutY="310.0" onMouseClicked="#SAceClicked" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/NewCards/DefaultStyle/Ace%20of%20Spades.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="STwo" fitHeight="101.0" fitWidth="101.0" layoutX="109.0" layoutY="310.0" onMouseClicked="#STwoClicked" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/NewCards/DefaultStyle/2%20of%20Spades.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="SThree" fitHeight="101.0" fitWidth="101.0" layoutX="129.0" layoutY="310.0" onMouseClicked="#SThreeClicked" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/NewCards/DefaultStyle/3%20of%20Spades.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="SFour" fitHeight="101.0" fitWidth="101.0" layoutX="148.0" layoutY="310.0" onMouseClicked="#SFourClicked" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/NewCards/DefaultStyle/4%20of%20Spades.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="SFive" fitHeight="101.0" fitWidth="101.0" layoutX="167.0" layoutY="310.0" onMouseClicked="#SFiveClicked" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/NewCards/DefaultStyle/5%20of%20Spades.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="SSix" fitHeight="101.0" fitWidth="101.0" layoutX="186.0" layoutY="310.0" onMouseClicked="#SSixClicked" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/NewCards/DefaultStyle/6%20of%20Spades.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="SSeven" fitHeight="101.0" fitWidth="101.0" layoutX="206.0" layoutY="310.0" onMouseClicked="#SSevenClicked" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/NewCards/DefaultStyle/7%20of%20Spades.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="SEight" fitHeight="101.0" fitWidth="101.0" layoutX="225.0" layoutY="310.0" onMouseClicked="#SEightClicked" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/NewCards/DefaultStyle/8%20of%20Spades.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="SNine" fitHeight="101.0" fitWidth="101.0" layoutX="244.0" layoutY="310.0" onMouseClicked="#SNineClicked" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/NewCards/DefaultStyle/9%20of%20Spades.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="STen" fitHeight="101.0" fitWidth="101.0" layoutX="263.0" layoutY="310.0" onMouseClicked="#STenClicked" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/NewCards/DefaultStyle/10%20of%20Spades.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="SJack" fitHeight="101.0" fitWidth="101.0" layoutX="282.0" layoutY="310.0" onMouseClicked="#SJackClicked" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/NewCards/DefaultStyle/Jack%20of%20Spades.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="SQueen" fitHeight="101.0" fitWidth="101.0" layoutX="302.0" layoutY="310.0" onMouseClicked="#SQueenClicked" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/NewCards/DefaultStyle/Queen%20of%20Spades.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="SKing" fitHeight="101.0" fitWidth="101.0" layoutX="321.0" layoutY="310.0" onMouseClicked="#SKingClicked" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/NewCards/DefaultStyle/King%20of%20Spades.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="DAce" fitHeight="101.0" fitWidth="101.0" layoutX="91.0" layoutY="185.0" onMouseClicked="#DAceClicked" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/NewCards/DefaultStyle/Ace%20of%20Diamonds.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="DTwo" fitHeight="101.0" fitWidth="101.0" layoutX="110.0" layoutY="185.0" onMouseClicked="#DTwoClicked" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/NewCards/DefaultStyle/2%20of%20Diamonds.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="DThree" fitHeight="101.0" fitWidth="101.0" layoutX="130.0" layoutY="185.0" onMouseClicked="#DThreeClicked" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/NewCards/DefaultStyle/3%20of%20Diamonds.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="DFour" fitHeight="101.0" fitWidth="101.0" layoutX="149.0" layoutY="185.0" onMouseClicked="#DFourClicked" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/NewCards/DefaultStyle/4%20of%20Diamonds.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="DFive" fitHeight="101.0" fitWidth="101.0" layoutX="168.0" layoutY="185.0" onMouseClicked="#DFiveClicked" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/NewCards/DefaultStyle/5%20of%20Diamonds.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="DSix" fitHeight="101.0" fitWidth="101.0" layoutX="187.0" layoutY="185.0" onMouseClicked="#DSixClicked" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/NewCards/DefaultStyle/6%20of%20Diamonds.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="DSeven" fitHeight="101.0" fitWidth="101.0" layoutX="207.0" layoutY="185.0" onMouseClicked="#DSevenClicked" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/NewCards/DefaultStyle/7%20of%20Diamonds.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="DEight" fitHeight="101.0" fitWidth="101.0" layoutX="226.0" layoutY="185.0" onMouseClicked="#DEightClicked" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/NewCards/DefaultStyle/8%20of%20Diamonds.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="DNine" fitHeight="101.0" fitWidth="101.0" layoutX="245.0" layoutY="185.0" onMouseClicked="#DNineClicked" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/NewCards/DefaultStyle/9%20of%20Diamonds.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="DTen" fitHeight="101.0" fitWidth="101.0" layoutX="264.0" layoutY="185.0" onMouseClicked="#DTenClicked" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/NewCards/DefaultStyle/10%20of%20Diamonds.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="DJack" fitHeight="101.0" fitWidth="101.0" layoutX="283.0" layoutY="185.0" onMouseClicked="#DJackClicked" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/NewCards/DefaultStyle/Jack%20of%20Diamonds.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="DQueen" fitHeight="101.0" fitWidth="101.0" layoutX="303.0" layoutY="185.0" onMouseClicked="#DQueenClicked" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/NewCards/DefaultStyle/Queen%20of%20Diamonds.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="DKing" fitHeight="101.0" fitWidth="101.0" layoutX="322.0" layoutY="185.0" onMouseClicked="#DKingClicked" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/NewCards/DefaultStyle/King%20of%20Diamonds.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="HAce" fitHeight="101.0" fitWidth="101.0" layoutX="92.0" layoutY="437.0" onMouseClicked="#HAceClicked" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/NewCards/DefaultStyle/Ace%20of%20Hearts.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="HTwo" fitHeight="101.0" fitWidth="101.0" layoutX="111.0" layoutY="437.0" onMouseClicked="#HTwoClicked" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/NewCards/DefaultStyle/2%20of%20Hearts.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="HThree" fitHeight="101.0" fitWidth="101.0" layoutX="131.0" layoutY="437.0" onMouseClicked="#HThreeClicked" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/NewCards/DefaultStyle/3%20of%20Hearts.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="HFour" fitHeight="101.0" fitWidth="101.0" layoutX="150.0" layoutY="437.0" onMouseClicked="#HFourClicked" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/NewCards/DefaultStyle/4%20of%20Hearts.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="HFive" fitHeight="101.0" fitWidth="101.0" layoutX="169.0" layoutY="437.0" onMouseClicked="#HFiveClicked" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/NewCards/DefaultStyle/5%20of%20Hearts.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="HSix" fitHeight="101.0" fitWidth="101.0" layoutX="188.0" layoutY="437.0" onMouseClicked="#HSixClicked" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/NewCards/DefaultStyle/6%20of%20Hearts.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="HSeven" fitHeight="101.0" fitWidth="101.0" layoutX="208.0" layoutY="437.0" onMouseClicked="#HSevenClicked" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/NewCards/DefaultStyle/7%20of%20Hearts.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="HEight" fitHeight="101.0" fitWidth="101.0" layoutX="227.0" layoutY="437.0" onMouseClicked="#HEightClicked" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/NewCards/DefaultStyle/8%20of%20Hearts.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="HNine" fitHeight="101.0" fitWidth="101.0" layoutX="246.0" layoutY="437.0" onMouseClicked="#HNineClicked" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/NewCards/DefaultStyle/9%20of%20Hearts.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="HTen" fitHeight="101.0" fitWidth="101.0" layoutX="265.0" layoutY="437.0" onMouseClicked="#HTenClicked" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/NewCards/DefaultStyle/10%20of%20Hearts.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="HJack" fitHeight="101.0" fitWidth="101.0" layoutX="284.0" layoutY="437.0" onMouseClicked="#HJackClicked" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/NewCards/DefaultStyle/Jack%20of%20Hearts.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="HQueen" fitHeight="101.0" fitWidth="101.0" layoutX="304.0" layoutY="437.0" onMouseClicked="#HQueenClicked" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/NewCards/DefaultStyle/Queen%20of%20Hearts.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="HKing" fitHeight="101.0" fitWidth="101.0" layoutX="323.0" layoutY="437.0" onMouseClicked="#HKingClicked" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/NewCards/DefaultStyle/King%20of%20Hearts.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="BigDisplay" fitHeight="378.0" fitWidth="292.0" layoutX="520.0" layoutY="110.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/NewCards/DefaultStyle/Empty%20Card.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="150.0" fitWidth="200.0" layoutX="566.0" layoutY="402.0" onMouseClicked="#UploadDesign" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/settings%20buttons/CardFace%20Menus/Upload%20design%20x4.png" />
+         </image>
+      </ImageView>
+   </children>
+</AnchorPane>

@@ -38,13 +38,13 @@ public class GameSetup {
             return;
         }
         gameStarted = true;
-        SetupFilledDecksOnCurrentGame();
         debugPrint("Game started with " + currentDecks + " decks and " + currentJokers + " jokers per deck.");
     }
 
     public GameSetup() {
         cardNameByID_MAP = new HashMap<>();
         cardFrontByID_MAP = new HashMap<>();
+        SetupFilledDecksOnCurrentGame();
     }
 
     public void setMultipleCardFront(Image[] cardFronts) {
@@ -87,7 +87,6 @@ public class GameSetup {
         debugPrint("Number of jokers set to: " + currentJokers);
     }
 
-    // Setups number of decks (including jokers) in a single hashmap cardNameByID_MAP
     public void SetupFilledDecksOnCurrentGame() {
         // Ensure maps are initialized
         if (cardNameByID_MAP == null) {
@@ -105,11 +104,16 @@ public class GameSetup {
 
         int idCounter = 0; // counter for assigning unique IDs
 
-        for (String card : BASE_DECK) { // Setup cards per deck
+        // Setup cards per deck
+        for (String card : BASE_DECK) {
             cardNameByID_MAP.put(idCounter, card);
-            String imagePath = "ASSETS/NewCards/DefaultStyle/" + card + ".png";
-            imagePath = imagePath.replace(" ", "%20");
+            String imagePath = "/ASSETS/NewCards/DefaultStyle/" + card + ".png";// Handle spaces in filenames
             Image image = new Image(getClass().getResource(imagePath).toExternalForm());
+
+            if (image.isError()) {
+                System.out.println("Error loading card image: " + imagePath);
+            }
+
             cardFrontByID_MAP.put(idCounter, image);
             idCounter++;
         }
@@ -117,14 +121,20 @@ public class GameSetup {
         // Add Jokers (fixing how many are added)
         for (int i = 0; i < currentJokers; i++) {
             cardNameByID_MAP.put(idCounter, "Red joker");
-            String imagePath = "src/main/resources/ASSETS/NewCards/DefaultStyle/" + "Red%20Joker" + ".png";
+            String imagePath = "/ASSETS/NewCards/DefaultStyle/Red Joker.png";  // Corrected joker path
             Image image = new Image(getClass().getResource(imagePath).toExternalForm());
+
+            if (image.isError()) {
+                System.out.println("Error loading joker image: " + imagePath);
+            }
+
             cardFrontByID_MAP.put(idCounter, image);
             idCounter++;
         }
 
         debugPrint("Deck initialized with " + currentDecks + " decks and " + currentJokers + " jokers per deck.");
     }
+
 
 
     // Load card images
@@ -167,6 +177,9 @@ public class GameSetup {
     }
     public boolean isGameStarted() {
         return gameStarted;
+    }
+    public void resetCardFronts(){
+        SetupFilledDecksOnCurrentGame();
     }
 
     // Debug print method
