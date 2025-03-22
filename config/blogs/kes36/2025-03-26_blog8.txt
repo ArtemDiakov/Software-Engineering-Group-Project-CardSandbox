@@ -3,10 +3,14 @@ Sprint: 8 (26/03/25)
 
 Assigned actions
 ==============
-Action 1: Coding for US1 and US2
+Action 1: Coding and UI for US1 and US2
+Hours: 1
+Action 2: Coding and UI for US3
+Hours: 11
+Action 3: Coding and UI for US4
 Hours: 1
 
 Other Project Work
 ================
 
-Total hours: 1
+Total hours: 13
