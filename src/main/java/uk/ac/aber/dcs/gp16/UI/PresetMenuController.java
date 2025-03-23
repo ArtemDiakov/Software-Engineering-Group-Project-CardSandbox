@@ -20,7 +20,12 @@ public class PresetMenuController extends BaseController {
         ));
     }
     @FXML
-    private void Preset2Clicked(){}
+    private void Preset2Clicked(){
+        BaseController.gameSetup.setMultipleCardFront(new File("src/main/resources/ASSETS/Pixel Fantasy Front"));
+        BaseController.gameSetup.setCardsBack(new Image(
+                getClass().getClassLoader().getResource("ASSETS/Pixel Fantasy Back/card-back1.png").toExternalForm()
+        ));
+    }
     @FXML
     private void Preset3Clicked(){}
     @FXML
