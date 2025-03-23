@@ -42,4 +42,9 @@ public class BackDesignsController extends BaseController {
     public void ExitClicked(){
         sceneManager.changeScene("CardDesignsMenu.fxml");
     }
+    @FXML
+    public void RestoreToDefault(){
+        BaseController.gameSetup.resetcardBack();
+        CardBackDisplay.setImage(BaseController.gameSetup.getCardsBack());
+    }
 }

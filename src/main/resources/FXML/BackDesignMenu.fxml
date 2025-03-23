@@ -11,7 +11,7 @@
             <Image url="@../ASSETS/DefaultBackground.jpg" />
          </image>
       </ImageView>
-      <ImageView fitHeight="150.0" fitWidth="200.0" layoutX="417.0" layoutY="250.0" onMouseClicked="#BackUploadDesign" pickOnBounds="true" preserveRatio="true">
+      <ImageView fitHeight="150.0" fitWidth="200.0" layoutX="421.0" layoutY="212.0" onMouseClicked="#BackUploadDesign" pickOnBounds="true" preserveRatio="true">
          <image>
             <Image url="@../ASSETS/settings%20buttons/CardFace%20Menus/Upload%20design%20x4.png" />
          </image>
@@ -24,6 +24,11 @@
       <ImageView fx:id="CardBackDisplay" fitHeight="196.0" fitWidth="256.0" layoutX="178.0" layoutY="212.0" pickOnBounds="true" preserveRatio="true">
          <image>
             <Image url="@../ASSETS/NewCards/DefaultStyle/BackofCard.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="150.0" fitWidth="200.0" layoutX="420.0" layoutY="322.0" onMouseClicked="#RestoreToDefault" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/menu%20titles/Restore%20to%20default%20x4.png" />
          </image>
       </ImageView>
    </children>

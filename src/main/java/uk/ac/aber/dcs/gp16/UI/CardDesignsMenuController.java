@@ -40,4 +40,8 @@ public class CardDesignsMenuController extends BaseController {
     public void ContinueClicked(){
         sceneManager.changeScene("BackgroundMenu.fxml");
     }
+    @FXML
+    public void PresetClicked(){
+        sceneManager.changeScene("PresetMenu.fxml");
+    }
 }

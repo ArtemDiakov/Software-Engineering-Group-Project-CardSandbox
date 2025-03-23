@@ -56,5 +56,10 @@
             <Image url="@../ASSETS/menu%20titles/exit%20x4.png" />
          </image>
       </ImageView>
+      <ImageView fitHeight="59.0" fitWidth="186.0" layoutX="361.0" layoutY="21.0" onMouseClicked="#PresetClicked" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/menu%20titles/Preset%20x4.png" />
+         </image>
+      </ImageView>
    </children>
 </AnchorPane>

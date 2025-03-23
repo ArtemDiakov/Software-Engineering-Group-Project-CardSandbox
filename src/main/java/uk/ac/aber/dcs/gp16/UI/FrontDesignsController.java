@@ -28,44 +28,12 @@ public class FrontDesignsController extends BaseController {
         File selectedFolder = directoryChooser.showDialog(null); // No need to reference event source
 
         if (selectedFolder != null) {
-            loadCardImages(selectedFolder);
+            BaseController.gameSetup.setMultipleCardFront(selectedFolder);
         }
     }
-
-    private void loadCardImages(File folder) {
-        // Get all image files (png, jpg, jpeg, gif, bmp, etc.) from the folder
-        File[] imageFiles = folder.listFiles((dir, name) ->
-                name.toLowerCase().endsWith(".png") ||
-                        name.toLowerCase().endsWith(".jpg") ||
-                        name.toLowerCase().endsWith(".jpeg") ||
-                        name.toLowerCase().endsWith(".gif") ||
-                        name.toLowerCase().endsWith(".bmp")
-        );
-
-        if (imageFiles != null) {
-            for (int i = 0; i < imageFiles.length; i++) {
-                File imageFile = imageFiles[i];
-                // Convert file to URI and create an image
-                Image cardImage = new Image(imageFile.toURI().toString());
-
-                // Set the image in the game setup
-                BaseController.gameSetup.setCardFrontByID(i, cardImage);
-            }
-        } else {
-            System.out.println("No image files found in the folder.");
-        }
-    }
-
-
-
-
-
-
-
 
     @FXML
     public void RestoreClicked(){
         BaseController.gameSetup.resetCardFronts();
-        BaseController.gameSetup.resetcardBack();
     }
 }

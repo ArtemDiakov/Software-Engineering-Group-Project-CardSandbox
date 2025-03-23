@@ -1,11 +1,11 @@
 package uk.ac.aber.dcs.gp16.System;
 
+import javafx.application.Platform;
 import javafx.scene.image.Image;
+import uk.ac.aber.dcs.gp16.UI.BaseController;
 
-import java.util.Arrays;
-import java.util.HashMap;
-import java.util.List;
-import java.util.Map;
+import java.io.File;
+import java.util.*;
 
 public class GameSetup {
     private boolean debugPrints = false;
@@ -48,11 +48,40 @@ public class GameSetup {
         SetupFilledDecksOnCurrentGame();
     }
 
-    public void setMultipleCardFront(Image[] cardFronts) {
-        for (int i = 0; i < cardFronts.length; i++) {
-            cardFrontByID_MAP.replace(i, cardFronts[i]);
+    public void setMultipleCardFront(File folder) {
+        if (folder == null || !folder.exists() || !folder.isDirectory()) {
+            System.out.println("Invalid folder path: " + folder);
+            return;
+        }
+
+        File[] imageFiles = folder.listFiles((dir, name) ->
+                name.toLowerCase().matches("\\d+\\.(png|jpg|jpeg|gif|bmp)")
+        );
+
+        if (imageFiles == null || imageFiles.length == 0) {
+            System.out.println("No image files found in the folder: " + folder);
+            return;
+        }
+
+        Arrays.sort(imageFiles, Comparator.comparingInt(f -> {
+            try {
+                return Integer.parseInt(f.getName().replaceAll("\\D+", ""));
+            } catch (NumberFormatException e) {
+                System.err.println("Skipping file due to invalid format: " + f.getName());
+                return Integer.MAX_VALUE;
+            }
+        }));
+
+        for (int i = 0; i < imageFiles.length; i++) {
+            File imageFile = imageFiles[i];
+            int finalI = i;
+            Platform.runLater(() -> {
+                Image cardImage = new Image(imageFile.toURI().toString());
+                setCardFrontByID(finalI, cardImage);
+            });
         }
     }
+
 
     //Sets number of decks and checks for proper input
     public void setNumberOfDecks(int numDecks) {
