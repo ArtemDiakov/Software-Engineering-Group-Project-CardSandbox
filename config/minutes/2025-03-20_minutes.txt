@@ -1,6 +1,6 @@
 Project: Group Project 16
 Meeting: Weekly Project Meeting 
-Persons present: All project members except...
+Persons present: All project members.
 Place and date of meeting: LL-G3, Thursday, 20th March 2025.
 Author: Kacper Szymanczyk
 Version: 1.0
