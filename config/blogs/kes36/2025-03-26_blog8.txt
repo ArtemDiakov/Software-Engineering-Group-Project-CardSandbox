@@ -12,9 +12,9 @@ Hours: 1
 Action 4: Adding Presets
 Hours: 2
 Action 5: Coding Presets
-Hours: 1
+Hours: 2
 
 Other Project Work
 ================
 
-Total hours: 16
+Total hours: 17
