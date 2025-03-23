@@ -31,7 +31,7 @@ public class SettingMenuController extends BaseController {
         play.setVisible(false);
     }
 
-    public void PausedClicked(MouseEvent event) {
+    public void PausedClicked() {
         Pause.setVisible(false);
         play.setVisible(true);
     }

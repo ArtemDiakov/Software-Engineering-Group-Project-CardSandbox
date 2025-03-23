@@ -46,7 +46,7 @@
             <Image url="@../ASSETS/settings%20buttons/Record%20indicator+buttons/Record%20-%20paused%20dark%20x4.png" />
          </image>
       </ImageView>
-      <ImageView fx:id="PlayClicked" fitHeight="69.0" fitWidth="97.0" layoutX="79.0" layoutY="300.0" onMouseClicked="#PlayClicked" pickOnBounds="true" preserveRatio="true">
+      <ImageView fx:id="play" fitHeight="69.0" fitWidth="97.0" layoutX="79.0" layoutY="300.0" onMouseClicked="#PlayClicked" pickOnBounds="true" preserveRatio="true">
          <image>
             <Image url="@../ASSETS/settings%20buttons/Record%20indicator+buttons/Record%20-%20play%20x4.png" />
          </image>
