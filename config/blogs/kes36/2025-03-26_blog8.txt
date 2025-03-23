@@ -9,8 +9,12 @@ Action 2: Coding and UI for US3
 Hours: 11
 Action 3: Coding and UI for US4
 Hours: 1
+Action 4: Adding Presets
+Hours: 2
+Action 5: Coding Presets
+Hours: 1
 
 Other Project Work
 ================
 
-Total hours: 13
+Total hours: 16
