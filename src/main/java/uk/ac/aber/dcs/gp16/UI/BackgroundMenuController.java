@@ -36,4 +36,10 @@ public class BackgroundMenuController extends BaseController {
         }
     }
 
+    @FXML
+    private void RestoreClicked(){
+        BaseController.gameSetup.resetBackground();
+        Background.setImage(gameSetup.getBackground());
+    }
+
 }

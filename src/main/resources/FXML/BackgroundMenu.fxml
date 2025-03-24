@@ -4,7 +4,6 @@
 <?import javafx.scene.image.ImageView?>
 <?import javafx.scene.layout.AnchorPane?>
 
-
 <AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="900.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="uk.ac.aber.dcs.gp16.UI.BackgroundMenuController">
    <children>
       <ImageView fx:id="Background" fitHeight="600.0" fitWidth="900.0" pickOnBounds="true" preserveRatio="true">
@@ -17,7 +16,7 @@
             <Image url="@../ASSETS/menu%20titles/continue%20x4.png" />
          </image>
       </ImageView>
-      <ImageView fitHeight="150.0" fitWidth="200.0" layoutX="350.0" layoutY="263.0" onMouseClicked="#UploadBackground" pickOnBounds="true" preserveRatio="true">
+      <ImageView fitHeight="150.0" fitWidth="200.0" layoutX="350.0" layoutY="205.0" onMouseClicked="#UploadBackground" pickOnBounds="true" preserveRatio="true">
          <image>
             <Image url="@../ASSETS/menu%20titles/Change%20table%20background%20x4.png" />
          </image>
@@ -25,6 +24,11 @@
       <ImageView fitHeight="43.0" fitWidth="208.0" layoutX="14.0" layoutY="14.0" pickOnBounds="true" preserveRatio="true">
          <image>
             <Image url="@../ASSETS/menu%20titles/table%20background%20x4.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="150.0" fitWidth="200.0" layoutX="350.0" layoutY="300.0" onMouseClicked="#RestoreClicked" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/menu%20titles/Restore%20to%20default%20x4.png" />
          </image>
       </ImageView>
    </children>

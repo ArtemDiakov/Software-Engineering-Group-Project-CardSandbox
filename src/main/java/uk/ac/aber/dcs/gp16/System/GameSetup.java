@@ -217,6 +217,9 @@ public class GameSetup {
     public Image getBackground(){
         return background;
     }
+    public void resetBackground(){
+        background = new Image(getClass().getResource("/ASSETS/DefaultBackground.jpg").toExternalForm());
+    }
 
     // Debug print method
     public void debugPrint(String msg) {
