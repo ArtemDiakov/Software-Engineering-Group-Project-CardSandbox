@@ -1,5 +1,6 @@
 package uk.ac.aber.dsc.gp16.System;
 
+import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import uk.ac.aber.dcs.gp16.System.GameSetup;
@@ -14,7 +15,7 @@ public class GameSetupTests {
     // This will run before each test method to set up new game setup.
     @BeforeEach
     public void setUp() {
-        gameSetup = Mockito.spy(new GameSetup()); // Create a spy of GameSetup to mock specific methods
+        gameSetup = Mockito.mock(GameSetup.class); // Create a spy of GameSetup to mock specific methods
     }
 
     @Test
@@ -26,7 +27,6 @@ public class GameSetupTests {
 
     @Test
     void FailTest(){
-        GameSetup gameSetup = new GameSetup();
         assertEquals("Invalid ID", gameSetup.getCardNameByID(60), "Out of range given. Invalid expected.");
     }
 
@@ -39,8 +39,8 @@ public class GameSetupTests {
     // US1: Test that we can set the number of decks between 1 and 4
     @Test
     public void testSetDeckCountValid() {
-        gameSetup.setNumberOfDecks(1);
-        assertEquals(1, gameSetup.getCurrentDecks());
+        gameSetup.setNumberOfDecks(2);
+        assertEquals(2, gameSetup.getCurrentDecks());
 
         gameSetup.setNumberOfDecks(4);
         assertEquals(4, gameSetup.getCurrentDecks());

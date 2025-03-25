@@ -191,7 +191,13 @@ public class GameSetup {
         return currentJokers;
     }
     public String getCardNameByID(int ID) {
-        return cardNameByID_MAP.getOrDefault(ID, "Invalid ID");
+        if(ID < 53 && ID > -1){
+            return cardNameByID_MAP.getOrDefault(ID, "Invalid ID");
+        }
+        else{
+            return "Invalid ID";
+        }
+
     }
     public Image getCardFrontByID(int ID) {
         return cardFrontByID_MAP.get(ID);
