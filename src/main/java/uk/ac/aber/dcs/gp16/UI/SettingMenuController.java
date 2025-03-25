@@ -9,6 +9,9 @@ public class SettingMenuController extends BaseController {
     public boolean isRecording;
 
     @FXML
+    private ImageView Background;
+
+    @FXML
     public void RecordButtonClicked() {
         sceneManager.changeScene("SettingsMenu.fxml");
     }
@@ -18,6 +21,10 @@ public class SettingMenuController extends BaseController {
 
     @FXML
     private ImageView play;
+
+    public void initialize() {
+        Background.setImage(BaseController.gameSetup.getBackground());
+    }
 
     @FXML
     public void ExitButtonClicked() {

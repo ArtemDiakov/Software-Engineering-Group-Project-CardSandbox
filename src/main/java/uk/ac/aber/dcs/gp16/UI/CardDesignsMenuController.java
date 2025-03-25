@@ -11,7 +11,10 @@ public class CardDesignsMenuController extends BaseController {
     @FXML
     private ImageView TwoClubFrontDisplay;
     @FXML
+    private ImageView Background;
+    @FXML
     public void initialize() {
+        Background.setImage(BaseController.gameSetup.getBackground());
         CardBackDisplay.setImage(BaseController.gameSetup.getCardsBack());
         Image testImage = BaseController.gameSetup.getCardFrontByID(27);
         if (testImage != null) {

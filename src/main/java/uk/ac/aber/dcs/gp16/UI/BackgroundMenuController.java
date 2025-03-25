@@ -11,6 +11,9 @@ import java.io.File;
 public class BackgroundMenuController extends BaseController {
     @FXML
     private ImageView Background;
+    public void initialize() {
+        Background.setImage(BaseController.gameSetup.getBackground());
+    }
 
     @FXML
     private void UploadBackground(){
@@ -40,6 +43,11 @@ public class BackgroundMenuController extends BaseController {
     private void RestoreClicked(){
         BaseController.gameSetup.resetBackground();
         Background.setImage(gameSetup.getBackground());
+    }
+
+    @FXML
+    private void ExitClicked(){
+        sceneManager.changeScene("CardDesignsMenu.fxml");
     }
 
 }

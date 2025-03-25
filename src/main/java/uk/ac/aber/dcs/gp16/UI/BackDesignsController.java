@@ -12,7 +12,10 @@ public class BackDesignsController extends BaseController {
     @FXML
     private ImageView CardBackDisplay;
     @FXML
+    private ImageView Background;
+    @FXML
     public void initialize() {
+        Background.setImage(BaseController.gameSetup.getBackground());
         CardBackDisplay.setImage(BaseController.gameSetup.getCardsBack());
     }
     @FXML

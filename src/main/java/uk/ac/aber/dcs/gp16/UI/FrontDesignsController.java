@@ -3,6 +3,7 @@ package uk.ac.aber.dcs.gp16.UI;
 import javafx.fxml.FXML;
 import javafx.scene.Node;
 import javafx.scene.image.Image;
+import javafx.scene.image.ImageView;
 import javafx.stage.DirectoryChooser;
 import javafx.stage.FileChooser;
 
@@ -12,6 +13,11 @@ import java.nio.file.Path;
 import java.util.List;
 
 public class FrontDesignsController extends BaseController {
+    @FXML
+    private ImageView Background;
+    public void initialize() {
+        Background.setImage(BaseController.gameSetup.getBackground());
+    }
     @FXML
     public void ExitPressed(){
         sceneManager.changeScene("CardDesignsMenu.fxml");

@@ -11,7 +11,8 @@ import javafx.stage.Stage;
 import java.io.File;
 
 public class SpecificMenuController extends BaseController {
-
+    @FXML
+    private ImageView Background;
     @FXML
     private ImageView BigDisplay;
     private int FrontId = 0;
@@ -131,6 +132,7 @@ public class SpecificMenuController extends BaseController {
 
     // This method will be called when the controller is initialized
     public void initialize() {
+        Background.setImage(BaseController.gameSetup.getBackground());
         BigDisplay.setImage(new Image(getClass().getResource("/ASSETS/NewCards/DefaultStyle/Empty Card.png").toExternalForm()));
         // Clubs (C)
         CAce.setImage(BaseController.gameSetup.getCardFrontByID(26));

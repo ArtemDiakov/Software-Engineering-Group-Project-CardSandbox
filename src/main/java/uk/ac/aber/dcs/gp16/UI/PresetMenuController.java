@@ -2,11 +2,16 @@ package uk.ac.aber.dcs.gp16.UI;
 
 import javafx.fxml.FXML;
 import javafx.scene.image.Image;
+import javafx.scene.image.ImageView;
 
 import java.io.File;
 
 public class PresetMenuController extends BaseController {
-
+    @FXML
+    private ImageView Background;
+    public void initialize() {
+        Background.setImage(BaseController.gameSetup.getBackground());
+    }
     @FXML
     private void ExitClicked(){
         sceneManager.changeScene("CardDesignsMenu.fxml");
@@ -27,8 +32,14 @@ public class PresetMenuController extends BaseController {
         ));
     }
     @FXML
-    private void Preset3Clicked(){}
+    private void Preset3Clicked(){
+        BaseController.gameSetup.setMultipleCardFront(new File("src/main/resources/ASSETS/Playing Cards Pixelart Front"));
+        BaseController.gameSetup.setCardsBack(new Image(getClass().getClassLoader().getResource("ASSETS/Playing Cards Pixelart Back/Card Back 3.png").toExternalForm()));
+    }
     @FXML
-    private void Preset4Clicked(){}
+    private void Preset4Clicked(){
+        BaseController.gameSetup.setMultipleCardFront(new File("src/main/resources/ASSETS/Hand Drawn Cards Front"));
+        BaseController.gameSetup.setCardsBack(new Image(getClass().getClassLoader().getResource("ASSETS/Hard Drawn Cards Back/Back Blue.png").toExternalForm()));
+    }
 
 }

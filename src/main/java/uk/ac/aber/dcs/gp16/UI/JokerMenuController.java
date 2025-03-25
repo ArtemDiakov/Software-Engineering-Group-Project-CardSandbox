@@ -17,6 +17,8 @@ public class JokerMenuController extends BaseController {
 
     @FXML
     private ImageView jokersNum;
+    @FXML
+    private ImageView Background;
 
     Image zeroImage = new Image(getClass().getResourceAsStream("/ASSETS/numbers and frame/0 x4.png"));
     Image oneImage = new Image(getClass().getResourceAsStream("/ASSETS/numbers and frame/1 x4.png"));
@@ -27,6 +29,7 @@ public class JokerMenuController extends BaseController {
     Image sixImage = new Image(getClass().getResourceAsStream("/ASSETS/numbers and frame/6 x4.png"));
 
     public void initialize() {
+        Background.setImage(BaseController.gameSetup.getBackground());
         slDecks.valueProperty().addListener((observableValue, oldValue, newValue) -> {
             slDecks.setValue(newValue.intValue());
             switch (newValue.intValue()) {
