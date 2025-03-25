@@ -1,0 +1,11 @@
+/* Styling for the label under the deck */
+#deck1NumOfCards {
+    -fx-background-color: lightblue;  /* Light blue background */
+    -fx-text-fill: black;             /* Black text color */
+    -fx-font-size: 10px;              /* Set font size */
+    -fx-font-weight: bold;            /* Bold font for visibility */
+    -fx-padding: 3px;                 /* Padding around the text */
+    -fx-alignment: center;            /* Center the text */
+    -fx-min-width: 50px;              /* Min width for better layout */
+    -fx-min-height: 15px;             /* Min height */
+}
