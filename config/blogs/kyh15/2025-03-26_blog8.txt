@@ -1,0 +1,19 @@
+Author: kyh15
+Sprint: 8 (26/03/25)
+
+Assigned actions
+==============
+Action 1: Fixed developer information file
+
+Changed the file that describes how to complete certain tasks for developers
+
+Hours: 1
+
+Action 2: Fixed jokerMenuController code and sceneManager
+
+Hours: 5
+
+Other Project Work
+================
+
+Total hours: 15
