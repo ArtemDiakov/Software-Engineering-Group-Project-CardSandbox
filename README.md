@@ -44,20 +44,35 @@ The uk.ac.aber.dcs.gp16.System.Card Manipulation Game allows players to interact
 - **Completed:**
     - DS1: UI preview (in slides) for US1-18
     - DS2: deployment diagram, package diagram, sequence diagram and pseudo code
-    - US3: complete coding logic, unit testing
-    - US8: complete coding logic
-    - US9: partial coding logic, partial UI
+    - US1: complete coding logic and UI
+    - US2: complete coding logic and UI
+    - US3: complete coding logic and UI
+    - US4: complete coding logic and UI
+    - US5: complete coding logic
+    - US6: system test is written up but not tested
+    - US9: partial coding logic
+    - US10: partial coding logic
+    - US11: partial coding logic
+    - US12: partial UI
+    - US13: partial UI
 - **In Progress:**
     - DS2: UML diagram, Discussion of key data structures, Table mapping user stories, State diagram
-    - US1: coding logic, UI-JavaFX, unit testing, system testing
-    - US2: coding logic, UI-JavaFX, unit testing, system testing
-    - US3: UI-JavaFX, system testing
-    - US8: UI-JavaFX, unit testing, system testing
-    - US9: coding logic, UI-JavaFX, unit testing, system testing
+    - US1: unit testing, system testing
+    - US2: unit testing, system testing
+    - US3: unit testing, system testing
+    - US4: unit testing, system testing
+    - US5: UI, unit testing, system testing
+    - US6: coding, UI, unit testing, system testing
+    - US7: coding, UI, unit testing, system testing
+    - US8: coding, UI, unit testing, system testing
+    - US9: UI, unit testing, system testing
+    - US10: UI, unit testing, system testing
+    - US11: UI, unit testing, system testing
+    - US12: coding, UI, unit testing, system testing
+    - US13: coding, UI, unit testing, system testing
+
 - **Upcoming:**
-    - US4-7 and US10-18
-    - Change in UI slides according to feedback
-    - New package diagram
+    - US14-US18
 
 ## How to Build and Run
 
