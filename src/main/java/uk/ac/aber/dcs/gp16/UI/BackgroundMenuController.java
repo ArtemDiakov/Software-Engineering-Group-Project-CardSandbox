@@ -50,4 +50,9 @@ public class BackgroundMenuController extends BaseController {
         sceneManager.changeScene("CardDesignsMenu.fxml");
     }
 
+    @FXML
+    private void ContinueClicked(){
+        sceneManager.changeScene("CurrentGameMenu.fxml");
+    }
+
 }

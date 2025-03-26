@@ -20,7 +20,6 @@ public class GameSetupTests {
 
     @Test
     void NameTest(){
-        GameSetup gameSetup = new GameSetup();
         assertEquals("Ace of Hearts", gameSetup.getCardNameByID(0), "Ace of Hearts should be indexed as 0");
         assertEquals("2 of Hearts", gameSetup.getCardNameByID(1), "2 of Hearts should be indexed as 1");
     }
@@ -40,11 +39,14 @@ public class GameSetupTests {
     @Test
     public void testSetDeckCountValid() {
         gameSetup.setNumberOfDecks(2);
+        System.out.println("Decks after setting to 2: " + gameSetup.getCurrentDecks());
         assertEquals(2, gameSetup.getCurrentDecks());
 
         gameSetup.setNumberOfDecks(4);
+        System.out.println("Decks after setting to 4: " + gameSetup.getCurrentDecks());
         assertEquals(4, gameSetup.getCurrentDecks());
     }
+
 
     // US1: Test that trying to set an invalid number of decks throws an error
     @Test
