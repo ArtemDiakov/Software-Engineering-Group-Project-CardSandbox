@@ -2,14 +2,23 @@ package uk.ac.aber.dcs.gp16.System;
 
 import javafx.scene.layout.StackPane;
 
-import java.util.ArrayList;
-import java.util.Collections;
-import java.util.List;
+import java.util.*;
 
 public class Deck {
     private List<Card> Cards; // List to store the cards in the deck
     private int positionX;
     private int positionY;
+
+    private Timer RevealTimer = new Timer();
+
+    private Date RevealDate = new Date();
+    public void setTime(long time) { //sets the time for pressed
+        RevealDate.setTime(time);
+    }
+    public long getTime() { //gets the time for pressed
+        return RevealDate.getTime();
+    }
+
 
     public Deck(int positionX_Passed, int positionY_Passed, StackPane root){
         this.Cards = new ArrayList<>();
@@ -48,9 +57,31 @@ public class Deck {
 
     public void printDeck() {
         for (Card card : Cards) {
-            card.ShowName();
+            System.out.println(card.ShowName());
         }
     }
+
+    public void flipDeck(){
+        for (Card card : Cards)
+        {
+            card.alternateFlip();
+            // needs functionality for drawing cards from decks with an offset (depends on scale, around a 3rd of the width at a guess)
+
+        }
+
+    }
+
+    public void revealDeck(){
+        flipDeck(); //flips the deck to reveal
+        RevealTimer.schedule(new TimerTask() { //sets a timertask to flip the deck back over after 5 seconds have passed
+            @Override
+            public void run() {
+                flipDeck();
+            }
+        }, 5000);
+    }
+
+
 
 
 }

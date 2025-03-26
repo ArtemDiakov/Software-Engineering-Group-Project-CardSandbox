@@ -1,5 +1,6 @@
 package uk.ac.aber.dcs.gp16.System;
 
+import javafx.scene.image.Image;
 import javafx.scene.image.ImageView;
 import javafx.scene.layout.StackPane;
 import java.util.Date;
@@ -33,9 +34,10 @@ public class Card {
     public void printCardBack(){
         System.out.println(cardBack);
     }
+    public Image returnCardFront(){return cardFront;}
 
-    public void ShowName(){
-        System.out.println(cardName);
+    public String ShowName(){
+        return cardName;
     }
 
     public void setTime(long time) { //sets the time for pressed
@@ -44,6 +46,9 @@ public class Card {
     public long getTime() { //gets the time for pressed
         return pressed.getTime();
     }
+
+    public void alternateFlip() {isFaceShowingUp = !isFaceShowingUp;}
+    public boolean getFlip() {return isFaceShowingUp;}
 // TODO
     // Reveal
     // Add rotate to the cards
