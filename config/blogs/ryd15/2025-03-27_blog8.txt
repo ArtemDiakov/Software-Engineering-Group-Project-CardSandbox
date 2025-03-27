@@ -1,0 +1,54 @@
+Author: ryd15
+Week: 8 (27/03/25)
+
+Assigned actions
+==============
+US1.5 System testing
+
+Info: Define number of decks on the table and display those decks.
+
+Hours: 0
+
+US2.5 System testing
+
+Info: Define number of jokers allowed in each card deck.
+
+Hours: 0 
+
+US14.2 User interface 
+ 
+Info: Rotating cards.
+
+Hours: 0
+
+US14.1 Coding
+
+Info: Rotating cards.
+
+Hours: 0 
+
+US14.4 Unit Testing
+
+Info: Rotating cards.
+
+Hours: 0 
+
+US7.5 System Testing
+
+Info: Reposition a card within a group of cards.
+
+Hours: 0
+
+
+Note: Personal issues causing inability to find time and work up to typical hours expected. Notified group & team coach.
+
+Other project work
+================
+Review meeting
+
+Note: Unable to attend. Notified group. See information provided above.
+
+Hours: 0
+
+
+Total hours: 0
