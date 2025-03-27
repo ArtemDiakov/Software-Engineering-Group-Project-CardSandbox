@@ -1,0 +1,79 @@
+Author: kas149
+Sprint: 8 (24/03/25)
+
+Assigned actions
+==============
+
+Action 1: DS2.8 Quality Assurance Check.
+
+Hours: 0
+
+Action 2: PS14 Add proper error handling to UI slides.
+
+Hours: 0
+
+Action 3: US1.6 Check Whether It Conforms to Coding Standards.
+
+Hours: 0
+
+Action 4: US2.6 Check Whether It Conforms to Coding Standards.
+
+Hours: 0
+
+Action 5: US4.6 Check Whether It Conforms to Coding Standards.
+
+Hours: 0
+
+Action 6: US5.6 Check Whether It Conforms to Coding Standards.
+
+Hours: 0
+
+Action 7: US6.1 Coding.
+
+Hours: 0
+
+Action 8: US6.4 Unit Testing.
+
+Hours: 0
+
+Action 9: US7.6 Check Whether It Conforms to Coding Standards.
+
+Hours: 0
+
+Action 10: US10.6 Check Whether It Conforms to Coding Standards.
+
+Hours: 0
+
+Action 11: US11.6 Check Whether It Conforms to Coding Standards.
+
+Hours: 0
+
+Action 12: US13.6 Check Whether It Conforms to Coding Standards.
+
+Hours: 0
+
+Action 13: US14.6 Check Whether It Conforms to Coding Standards.
+
+Hours: 0
+
+
+Other project work
+================
+
+Updated and maintained minutes.
+
+Hours: 2
+
+Completed QA manager teamwork survey chart.
+
+Hours: 1
+
+Alter issue board assignees.
+
+Hours: 1
+
+Attended internal meeting for sprint review.
+
+Hours: 2
+
+Total hours: 6
