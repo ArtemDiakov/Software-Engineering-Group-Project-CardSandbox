@@ -1,0 +1,51 @@
+Author: ard38
+Sprint: 8 (26/03/25)
+
+Assigned actions
+==============
+
+Action 1: US8: Task 8.2: User interface
+
+I have created a current game template, however I was not able to completely finish it due to absence of coding part for it.
+
+Hours: 4
+
+Action 2: US 1: Task 1.4: Unit testing
+
+I have added mockito via  maven in order to get rid of issue where tests cannot run due to load image error. I have also tried to work through those tests as some of them were failing but it proved impossible before Kenu reworked coding part as there were inconsistencies due to our previous set up. 
+
+Hours: 1
+
+Action 3: US2 Task 2.4: Unit testing
+
+I have added mockito via  maven in order to get rid of issue where tests cannot run due to load image error. I have also tried to work through those tests as some of them were failing but it proved impossible before Kenu reworked coding part as there were inconsistencies due to our previous set up. 
+
+Hours: 1
+
+Action 4: Updating README.md file
+
+I have updated Readme.md file it now shows where we are currently standing. I will also be updating it with new references for brand new card styles.
+
+Hours: 1
+
+Action 5: SWS4 Research Scene Builder
+
+I have spent a lot of time looking through others fxml files and controllers for them in order to deepen my knowledge and implement my UI or US 8 in a similar way.
+
+Hours: 2
+
+
+Other project work
+================
+Action: Attend group review meeting
+
+I have attended face-to-face meeting, and we have sorted out things like: reviewed the progress over the sprint, prepared and discussed where we are at the moment in terms of time before the final submission, discussed some of the issues we have faced while coding and some in regards to system testing and unit testing, discussed quality of the code.
+
+Hours: 2
+
+Action: Coordinating work among group members, monitoring quality of work and other
+live communication with group members.
+
+Hours: 1
+
+Total hours: 12
