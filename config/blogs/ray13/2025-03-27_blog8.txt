@@ -1,0 +1,20 @@
+Author: ray13
+Sprint: 8 (27/03/25)
+
+Assigned actions
+==============
+Action 1: Update package diagram 
+Hours: 2 
+
+Action 2: US12.1 & US12.2 UI partially done (not completed) coding is not completed
+Hours: 1 
+
+Action 3: US13.1 & US13.2 UI partially done (not completed) coding is not completed
+Hours: 1
+
+Other Project Work
+================
+Action: Attend group review meeting
+Hours: 2
+
+Total hours: 6
