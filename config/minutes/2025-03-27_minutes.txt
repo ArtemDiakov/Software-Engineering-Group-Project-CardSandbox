@@ -3,7 +3,7 @@ Meeting: Weekly Project Meeting
 Persons present: All project members except ryd15(Personal issues).
 Place and date of meeting: LL-G3, Thursday, 27th March 2025.
 Author: Kacper Szymanczyk
-Version: 1.0
+Version: 1.1
 Circulation list:
 - ewb5: Ewan Begley
 - ard38: Artem Diakov	
@@ -347,7 +347,189 @@ NONE
 NONE
 
 6.	Sprint Backlog stories defined.
-NONE
+
+US1 Define the number of decks on the table and display those decks.
+- Task 1.3: Detailed design state diagram
+Action: thn29
+- Task 1.4: Unit testing
+Action: ard38
+- Task 1.5: System testing
+Action: ryd15
+- Task 1.6: Check whether it conforms to coding standards
+Action: kas149
+
+US2 Define the number of Jokers allowed in each card deck
+- Task 2.3: Detailed design state diagram
+Action: thn29
+- Task 2.4: Unit testing
+Action: ard38
+- Task 2.5: System testing
+Action: ryd15
+- Task 2.6: Check whether it conforms to coding standards
+Action: kas149
+
+US3 Define the images to be used for the cards
+- Task 3.3: Detailed design state diagram
+Action: thn29
+- Task 3.4: Unit testing
+Action: kes36
+- Task 3.5: System testing
+Action: ard38
+
+US4 Define image used for the table background.
+- Task 4.3: Detailed design state diagram
+Action: thn29
+- Task 4.4: Unit testing
+Action: kes36
+- Task 4.5: System testing
+Action: ard38
+- Task 4.6: Check whether it conforms to coding standards
+Action: kas149
+
+US5 Randomly shuffle a card deck.
+- Task 5.1: Coding
+Action: ewb5
+- Task 5.2: User interface
+Action: ewb5 
+- Task 5.3: Detailed design state diagram
+Action: thn29
+- Task 5.4: Unit testing
+Action: ewb5
+- Task 5.5: System testing
+Action: ard38
+- Task 5.6: Check whether it conforms to coding standards
+Action: kas149
+
+US6 Use the mouse or trackpad or keyboard shortcut input to move a single card around the table.
+- Task 6.1: Coding
+Action: kas149
+- Task 6.2: User interface
+Action: kyh15
+- Task 6.3: Detailed design state diagram
+Action: thn29
+- Task 6.4: Unit testing
+Action: kas149
+- Task 6.5: System testing
+Action: thn29
+- Task 6.6: Check whether it conforms to coding standards
+Action: kyh15
+
+US7 Reposition a card within a pack.
+- Task 7.1: Coding
+Action: kyh15
+- Task 7.2: User interface
+Action: kyh15
+- Task 7.3: Detailed design state diagram
+Action: thn29
+- Task 7.4: Unit testing
+Action: kyh15
+- Task 7.5: System testing
+Action: ryd15
+- Task 7.6: Check whether it conforms to coding standards
+Action: kas149
+
+US8 Use the mouse or trackpad or keyboard shortcut input to move a player’s cards around the table
+- Task 8.2: User interface
+Action: ard38
+- Task 8.3: Detailed design state diagram
+Action: thn29
+- Task 8.4: Unit testing
+Action: ewb5
+- Task 8.5: System testing
+Action: ray13
+- Task 8.6: Check whether it conforms to coding standards
+Action: kyh15
+
+US9 Flip individual cards over
+- Task 9.2: User interface
+Action: ard38
+- Task 9.3: Detailed design state diagram
+Action: thn29
+- Task 9.4: Unit testing
+Action: thn29
+- Task 9.5: System testing
+Action: ray13
+- Task 9.6: Check whether it conforms to coding standards
+Action: kas149
+
+US10 Flip a group of cards over.
+- Task 10.1: Coding
+Action: thn29
+- Task 10.2: User interface
+Action: thn29
+- Task 10.3: Detailed design state diagram
+Action: thn29
+- Task 10.4: Unit testing
+Action: thn29
+- Task 10.5: System testing
+Action: ray13
+- Task 10.6: Check whether it conforms to coding standards
+Action: kas149
+
+US11 Reveal a group of cards.
+- Task 11.1: Coding
+Action: thn29
+- Task 11.2: User interface
+Action: thn29
+- Task 11.3: Detailed design state diagram
+Action: thn29
+- Task 11.4: Unit testing
+Action: thn29
+- Task 11.5: System testing
+Action: kyh15
+- Task 11.6: Check whether it conforms to coding standards
+Action: kas149
+
+US12 Save dealing layout configuration.
+- Task 12.1: Coding
+Action: ray13
+- Task 12.2: User interface
+Action: ray13
+- Task 12.3: Detailed design state diagram
+Action: thn29
+- Task 12.4: Unit testing
+Action: ray13
+- Task 12.5: System testing
+Action: ewb5
+- Task 12.6: Check whether it conforms to coding standards
+Action: kyh15
+
+US13 Deal out cards to match a saved layout.
+- Task 13.1: Coding
+Action: ray13
+- Task 13.2: User interface
+Action: ray13
+- Task 13.3: Detailed design state diagram
+Action: thn29
+- Task 13.4: Unit testing
+Action: ray13
+- Task 13.5: System testing
+Action: kes36
+- Task 13.6: Check whether it conforms to coding standards
+Action: kas149
+
+US14 Rotating cards.
+- Task 14.1: Coding
+Action: ryd15
+- Task 14.2: User interface
+Action: ryd15
+- Task 14.3: Detailed design state diagram
+Action: thn29
+- Task 14.4: Unit testing
+Action: ryd15
+- Task 14.5: System testing
+Action: ray13
+- Task 14.6: Check whether it conforms to coding standards
+Action: kas149
+
+PS13 Update package diagram.
+Action: ray13
+
+PS14 Add proper error handling to UI slides
+Action: kyh15, kas149, thn29
+
+PS18 Maintaining Sequence & UML DIAGRAMS
+Action: ard38, ewb5
 
 7.	Product Backlog refined.
 NONE
