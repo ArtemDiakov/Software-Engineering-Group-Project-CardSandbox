@@ -1,0 +1,14 @@
+Author: kes36
+Sprint: 8 (02/04/25)
+
+Assigned actions
+==============
+Action 1: Coding JUnit tests for US1-4
+Hours: 2
+Action 2: Adding and Writing System Tests for US12-13
+Hours: 1
+
+Other Project Work
+================
+
+Total hours: 3
