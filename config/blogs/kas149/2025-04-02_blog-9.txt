@@ -19,6 +19,14 @@ Hours: 0
 Other project work
 ================
 
+Create child tasks for UI error handling.
+
+Hours: 0
+
+Create child tasks for all system testing.
+
+Hours: 0
+
 Updated and maintained minutes.
 
 Hours: 0
