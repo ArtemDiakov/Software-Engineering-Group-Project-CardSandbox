@@ -1,0 +1,46 @@
+Author: kas149
+Sprint: 9 (02/04/25)
+
+Assigned actions
+==============
+
+Action 1: US6.1 Coding.
+
+Hours: 0
+
+Action 2: US6.4 Unit Testing.
+
+Hours: 0
+
+Action 3: PS14 Add proper error handling to UI slides.
+
+Hours: 0
+
+Other project work
+================
+
+Create child tasks for UI error handling.
+
+Hours: 0
+
+Create child tasks for all system testing.
+
+Hours: 0
+
+Updated and maintained minutes.
+
+Hours: 0
+
+Completed QA manager teamwork survey chart.
+
+Hours: 0
+
+Alter issue board assignees.
+
+Hours: 0
+
+Attended internal meeting for sprint review.
+
+Hours: 0
+
+Total hours: 0
