@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="47.0" prefWidth="77.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="uk.ac.aber.dcs.gp16.UI.DeckGroupController">
+   <children>
+      <Group id="deck1" fx:id="originalGroup" layoutX="-8.0" layoutY="1.0">
+         <children>
+            <ImageView id="deck1card2" fx:id="deckRoot" fitHeight="94.0" fitWidth="96.0" layoutX="8.0" onMouseClicked="#clickDeck" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../ASSETS/NewCards/DefaultStyle/BackofCard.png" />
+               </image>
+            </ImageView>
+            <Label id="deck1NumOfCards" fx:id="amountOfCards" layoutX="26.0" layoutY="91.0" text="52/52" textAlignment="CENTER" />
+            <ImageView fx:id="selectMenu" fitHeight="95.0" fitWidth="100.0" layoutX="67.0" layoutY="-0.5" onMouseClicked="#clickedSelectMenu" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../ASSETS/NewCards/DefaultStyle/BackofCard.png%20" />
+               </image>
+            </ImageView>
+         </children>
+      </Group>
+   </children>
+</AnchorPane>

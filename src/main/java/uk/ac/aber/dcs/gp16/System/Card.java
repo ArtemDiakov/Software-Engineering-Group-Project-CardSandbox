@@ -2,6 +2,7 @@ package uk.ac.aber.dcs.gp16.System;
 
 import javafx.scene.image.Image;
 import javafx.scene.image.ImageView;
+import javafx.scene.layout.AnchorPane;
 import javafx.scene.layout.StackPane;
 import java.util.Date;
 
@@ -59,8 +60,23 @@ public class Card {
     private ImageView cardImageView; // Declare a field to store the ImageView reference
     // We use this to avoid redrawing all
 
-    public void drawCard(int posX, int posY, GameSetup gameSetup, StackPane root) {
+    public void drawCard(int posX, int posY, GameSetup gameSetup, AnchorPane root) {
         System.out.println("Card Name: " + cardName);
+
+
+
+    }
+
+
+
+
+
+}
+
+
+
+
+        /*
 
         javafx.scene.image.Image image;
         if (isFaceShowingUp) {
@@ -108,10 +124,6 @@ public class Card {
             // If the ImageView already exists, just update the image
             cardImageView.setImage(image);
         }
-    }
 
 
-
-
-
-}
+         */

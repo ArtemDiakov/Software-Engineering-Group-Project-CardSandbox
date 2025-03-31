@@ -1,7 +1,12 @@
 package uk.ac.aber.dcs.gp16.System;
 
-import javafx.scene.layout.StackPane;
+import javafx.fxml.FXMLLoader;
+import javafx.scene.Group;
+import javafx.scene.layout.AnchorPane;
+import uk.ac.aber.dcs.gp16.UI.DeckGroupController;
 
+import java.io.IOException;
+import java.net.URL;
 import java.util.*;
 
 public class Deck {
@@ -20,16 +25,21 @@ public class Deck {
     }
 
 
-    public Deck(int positionX_Passed, int positionY_Passed, StackPane root){
+    public Deck(int positionX_Passed, int positionY_Passed){
         this.Cards = new ArrayList<>();
         this.positionX = positionX_Passed;
         this.positionY = positionY_Passed;
+
     }
 
     public void addCard(GameSetup gameSetup, int cardIteration) {
         Cards.add(new Card(cardIteration, gameSetup));  // Add the card with its ID and game setup
         // Uses the card cardIteration because we want to be able to set a card by ID, in this example using the Decks size would work but later on it would lead to problems.
         // NOTE Could shuffle every time when a new card is added
+
+        // Display the decks top card each time new card is added
+
+
     }
 
 
@@ -38,10 +48,40 @@ public class Deck {
     }
 
 
-    public void drawTopCard(GameSetup gameSetup, StackPane root) {
+
+    public void drawTopCard(GameSetup gameSetup, AnchorPane root) {
         Card topCard = getTopCard();
         topCard.drawCard(this.positionX, this.positionY, gameSetup, root);
+
+        try {
+            FXMLLoader loader = new FXMLLoader(getClass().getResource("/FXML/DeckGroup.fxml"));
+            AnchorPane deckVisual = loader.load();
+
+            // Get the controller and inject this Deck
+            DeckGroupController controller = loader.getController();
+            controller.setDeck(this); // ✅ now the controller knows which Deck it belongs to
+
+            // Position the group
+            deckVisual.setLayoutX(this.positionX);
+            deckVisual.setLayoutY(this.positionY);
+
+            root.getChildren().add(deckVisual);
+        } catch (IOException e) {
+            e.printStackTrace();
+        }
     }
+
+
+
+
+    /*
+            FXMLLoader loader = new FXMLLoader(getClass().getResource("/FXML/DeckGroup.fxml"));
+            AnchorPane deckVisual = loader.load();
+
+            deckVisual.setLayoutX(this.positionX);
+            deckVisual.setLayoutY(this.positionY);
+            root.getChildren().add(deckVisual);
+ */
 
 
 

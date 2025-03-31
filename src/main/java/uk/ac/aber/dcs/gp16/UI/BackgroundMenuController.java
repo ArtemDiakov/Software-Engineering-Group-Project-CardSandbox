@@ -3,8 +3,11 @@ package uk.ac.aber.dcs.gp16.UI;
 import javafx.fxml.FXML;
 import javafx.scene.image.Image;
 import javafx.scene.image.ImageView;
+import javafx.scene.layout.AnchorPane;
+import javafx.scene.layout.StackPane;
 import javafx.stage.FileChooser;
 import javafx.stage.Stage;
+import uk.ac.aber.dcs.gp16.System.CurrentGame;
 
 import java.io.File;
 
@@ -14,6 +17,7 @@ public class BackgroundMenuController extends BaseController {
     public void initialize() {
         Background.setImage(BaseController.gameSetup.getBackground());
     }
+
 
     @FXML
     private void UploadBackground(){
@@ -50,9 +54,18 @@ public class BackgroundMenuController extends BaseController {
         sceneManager.changeScene("CardDesignsMenu.fxml");
     }
 
+
+
+    CurrentGame currentGame = new CurrentGame();
+
+    @FXML
+    private AnchorPane root; // fx:id = "root" in FXML
+
+
     @FXML
     private void ContinueClicked(){
         sceneManager.changeScene("CurrentGameMenu.fxml");
+
     }
 
 }
