@@ -1,17 +1,20 @@
 package uk.ac.aber.dcs.gp16.System;
 
 import javafx.application.Platform;
+import javafx.fxml.FXML;
 import javafx.scene.image.Image;
 import uk.ac.aber.dcs.gp16.UI.BaseController;
 
 import java.io.File;
 import java.util.*;
+import java.security.SecureRandom;
 
 public class GameSetup {
     private boolean debugPrints = false;
     private boolean gameStarted = false; //bool for controlling game state
     private int currentJokers = 0;
     private int currentDecks = 1;
+    private SecureRandom random = new SecureRandom();
 
     // Base deck without jokers
     private static final List<String> BASE_DECK = Arrays.asList(
@@ -43,6 +46,31 @@ public class GameSetup {
         cardNameByID_MAP = new HashMap<>();
         cardFrontByID_MAP = new HashMap<>();
         SetupFilledDecksOnCurrentGame();
+        int randomSetup = random.nextInt(5);
+        if (randomSetup == 0) {
+            setMultipleCardFront(new File("src/main/resources/ASSETS/GoldFantasyFront"));
+            setCardsBack(new Image(
+                    getClass().getClassLoader().getResource("ASSETS/Gold Fantasy Preset.Back/back_black_design_02.png").toExternalForm()
+            ));
+            setBackground(new Image(getClass().getResource("/ASSETS/PokerTable.png").toExternalForm()));
+        }
+        if (randomSetup == 1) {
+            setMultipleCardFront(new File("src/main/resources/ASSETS/Pixel Fantasy Front"));
+            setCardsBack(new Image(
+                    getClass().getClassLoader().getResource("ASSETS/Pixel Fantasy Back/card-back1.png").toExternalForm()
+            ));
+            setBackground(new Image(getClass().getResource("/ASSETS/SandBackground.png").toExternalForm()));
+        }
+        if (randomSetup == 2) {
+            setMultipleCardFront(new File("src/main/resources/ASSETS/Playing Cards Pixelart Front"));
+            setCardsBack(new Image(getClass().getClassLoader().getResource("ASSETS/Playing Cards Pixelart Back/Card Back 3.png").toExternalForm()));
+            setBackground(new Image(getClass().getResource("/ASSETS/WoodBackground.png").toExternalForm()));
+        }
+        if (randomSetup == 3) {
+            setMultipleCardFront(new File("src/main/resources/ASSETS/Hand Drawn Cards Front"));
+            setCardsBack(new Image(getClass().getClassLoader().getResource("ASSETS/Hard Drawn Cards Back/Back Blue.png").toExternalForm()));
+            setBackground(new Image(getClass().getResource("/ASSETS/PoolTable.png").toExternalForm()));
+        }
     }
 
     public void setMultipleCardFront(File folder) {
