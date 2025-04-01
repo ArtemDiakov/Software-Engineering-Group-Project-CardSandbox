@@ -9,6 +9,8 @@ Action 2: Adding and Writing System Tests for US12-13
 Hours: 1
 Action 3: Adding new Backgrounds and Coding random presets
 Hours: 1
+Action 4: Fixing joker setup.
+Hours: 0
 Other Project Work
 ================
 Action 1: Separating Pseudocode by User Story.
