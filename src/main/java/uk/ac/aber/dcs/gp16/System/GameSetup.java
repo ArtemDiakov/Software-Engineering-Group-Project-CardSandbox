@@ -158,27 +158,9 @@ public class GameSetup {
             cardFrontByID_MAP.put(idCounter, image);
             idCounter++;
         }
-
+        debugPrint("Total cards in the deck after setup: " + cardNameByID_MAP.size());
         debugPrint("Deck initialized with " + currentDecks + " decks and " + currentJokers + " jokers per deck.");
     }
-
-
-
-    // Load card images
-    //public Image loadCardImage(String cardName) {
-        //String path = "src/main/resources/ASSETS/NewCards/DefaultStyle/" + cardName + ".png";
-        //InputStream imageStream = getClass().getResourceAsStream(path);
-
-        //if (imageStream == null) {
-            //System.out.println("Error: Image not found at path: " + path);
-            //imageStream = getClass().getResourceAsStream("/ASSETS/NewCards/DefaultStyle/Placeholder.png");
-        //}
-
-        //return new Image(imageStream);
-    //}
-
-
-
 
     public void resetcardBack(){cardsBack = new Image(getClass().getResource("/ASSETS/NewCards/DefaultStyle/BackOfCard.png").toExternalForm());}
     public int getCurrentDecks() {
@@ -187,15 +169,25 @@ public class GameSetup {
     public int getCurrentJokers() {
         return currentJokers;
     }
+
+//    public String getCardNameByID(int ID) {
+//        if(ID < 54 && ID > -1){     //  Note watch out in general this was wrong being at 53...
+//            return cardNameByID_MAP.getOrDefault(ID, "Invalid ID");
+//        }
+//        else{
+//            return "Invalid ID";
+//        }
+//
+//    }
+
     public String getCardNameByID(int ID) {
-        if(ID < 54 && ID > -1){     //  Note watch out in general this was wrong being at 53...
+        if (ID >= 0 && ID < cardNameByID_MAP.size()) {
             return cardNameByID_MAP.getOrDefault(ID, "Invalid ID");
-        }
-        else{
+        } else {
             return "Invalid ID";
         }
-
     }
+
     public Image getCardFrontByID(int ID) {
         return cardFrontByID_MAP.get(ID);
     }
