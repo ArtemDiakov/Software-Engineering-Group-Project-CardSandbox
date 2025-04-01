@@ -1,0 +1,254 @@
+Project: Group Project 16
+Meeting: Weekly Review Meeting 
+Persons present: All project members except...
+Place and date of meeting: Hugh Owen Group Study Room 6, 2nd April 2025.
+Author: Kacper Szymanczyk
+Version: 1.0
+Circulation list:
+- ewb5: Ewan Begley
+- ard38: Artem Diakov	
+- kyh15: Kye Howard
+- kas149: Kacper Szymanczyk	
+- thn29: Thomas Newcombe
+- ray13: Ranithu Yamasinghege
+- kes36: Kenu Sumanasiri	
+- ryd15: Ryan Dunn
+- yss1 : Yasir Saleem (Team Coach)
+
+Stories covered by review and their review status
+================================================
+1.	Sprint goal defined.
+Decide what this is: Complete US1 through to US14.
+Action: All
+Status: Rolled Over
+
+US1 Define the number of decks on the table and display those decks.
+- Task 1.3: Detailed design state diagram
+Action: thn29
+Status: ???
+- Task 1.4: Unit testing
+Action: ard38
+Status: 
+- Task 1.5: System testing
+Action: kas149
+Status:
+(Moved from ryd15 to kas149. ryd15 informed he could not complete on time.)
+
+
+US2 Define the number of Jokers allowed in each card deck
+- Task 2.3: Detailed design state diagram
+Action: thn29
+Status:
+- Task 2.4: Unit testing
+Action: ard38
+Status:
+- Task 2.5: System testing
+Action: kas149
+Status:
+(Moved from ryd15 to kas149. ryd15 informed he could not complete on time.)
+
+US3 Define the images to be used for the cards
+- Task 3.3: Detailed design state diagram
+Action: thn29
+Status:
+- Task 3.4: Unit testing
+Action: kes36
+Status:
+- Task 3.5: System testing
+Action: ard38
+Status:
+
+US4 Define image used for the table background.
+- Task 4.3: Detailed design state diagram
+Action: thn29
+Status:
+- Task 4.4: Unit testing
+Action: kes36
+Status:
+- Task 4.5: System testing
+Action: ard38
+Status:
+
+US5 Randomly shuffle a card deck.
+- Task 5.1: Coding
+Action: ewb5
+Status:
+- Task 5.2: User interface
+Action: ewb5 
+Status:
+- Task 5.3: Detailed design state diagram
+Action: thn29
+Status:
+- Task 5.4: Unit testing
+Action: ewb5
+Status:
+- Task 5.5: System testing
+Action: ard38
+Status:
+
+US6 Use the mouse or trackpad or keyboard shortcut input to move a single card around the table.
+- Task 6.1: Coding
+Action: kas149
+Status:
+- Task 6.2: User interface
+Action: kyh15
+Status:
+- Task 6.3: Detailed design state diagram
+Action: thn29
+Status:
+- Task 6.4: Unit testing
+Action: kas149
+Status:
+- Task 6.5: System testing
+Action: thn29
+Status:
+
+US7 Reposition a card within a pack.
+- Task 7.1: Coding
+Action: kyh15
+Status:
+- Task 7.2: User interface
+Action: kyh15
+Status:
+- Task 7.3: Detailed design state diagram
+Action: thn29
+Status:
+- Task 7.4: Unit testing
+Action: kyh15
+Status:
+- Task 7.5: System testing
+Action: ryd15
+Status:
+
+US8 Use the mouse or trackpad or keyboard shortcut input to move a player’s cards around the table
+- Task 8.2: User interface
+Action: ard38
+Status:
+- Task 8.3: Detailed design state diagram
+Action: thn29
+Status:
+- Task 8.4: Unit testing
+Action: ewb5
+Status:
+- Task 8.5: System testing
+Action: ray13
+Status:
+
+US9 Flip individual cards over
+- Task 9.2: User interface
+Action: ard38
+Status:
+- Task 9.3: Detailed design state diagram
+Action: thn29
+Status:
+- Task 9.4: Unit testing
+Action: thn29
+Status:
+- Task 9.5: System testing
+Action: ray13
+Status:
+
+US10 Flip a group of cards over.
+- Task 10.1: Coding
+Action: thn29
+Status:
+- Task 10.2: User interface
+Action: thn29
+Status:
+- Task 10.3: Detailed design state diagram
+Action: thn29
+Status:
+- Task 10.4: Unit testing
+Action: thn29
+Status:
+- Task 10.5: System testing
+Action: ray13
+Status:
+
+US11 Reveal a group of cards.
+- Task 11.1: Coding
+Action: thn29
+Status:
+- Task 11.2: User interface
+Action: thn29
+Status:
+- Task 11.3: Detailed design state diagram
+Action: thn29
+Status:
+- Task 11.4: Unit testing
+Action: thn29
+Status:
+- Task 11.5: System testing
+Action: kyh15
+Status:
+
+US12 Save dealing layout configuration.
+- Task 12.1: Coding
+Action: ray13
+Status:
+- Task 12.2: User interface
+Action: ray13
+Status:
+- Task 12.3: Detailed design state diagram
+Action: thn29
+Status:
+- Task 12.4: Unit testing
+Action: ray13
+Status:
+- Task 12.5: System testing
+Action: ewb5
+Status:
+
+US13 Deal out cards to match a saved layout.
+- Task 13.1: Coding
+Action: ray13
+Status:
+- Task 13.2: User interface
+Action: ray13
+Status:
+- Task 13.3: Detailed design state diagram
+Action: thn29
+Status:
+- Task 13.4: Unit testing
+Action: ray13
+Status:
+- Task 13.5: System testing
+Action: kes36
+Status:
+
+US14 Rotating cards.
+- Task 14.1: Coding
+Action: ryd15
+Status:
+- Task 14.2: User interface
+Action: ryd15
+Status:
+- Task 14.3: Detailed design state diagram
+Action: thn29
+Status:
+- Task 14.4: Unit testing
+Action: ryd15
+Status:
+- Task 14.5: System testing
+Action: ray13
+Status:
+
+PS13 Update package diagram.
+Action: ray13
+Status:
+
+PS14 Add proper error handling to UI slides
+Action: kyh15, kas149, thn29
+Status:
+
+PS18 Maintaining Sequence & UML DIAGRAMS
+Action: ard38, ewb5
+Status: Rolled Over
+
+New business 
+============
+NONE
+
+AOB 
+===
+NONE	
