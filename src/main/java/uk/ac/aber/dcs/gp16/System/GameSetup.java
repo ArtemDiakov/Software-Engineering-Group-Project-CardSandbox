@@ -147,16 +147,33 @@ public class GameSetup {
 
         // Add Jokers (fixing how many are added)
         for (int i = 0; i < currentJokers; i++) {
-            cardNameByID_MAP.put(idCounter, "Red joker");
-            String imagePath = "/ASSETS/NewCards/DefaultStyle/Red Joker.png";  // Corrected joker path
-            Image image = new Image(getClass().getResource(imagePath).toExternalForm());
+            boolean joker = false;
+            if(!joker) {
+                cardNameByID_MAP.put(idCounter, "Red joker");
+                String imagePath = "/ASSETS/NewCards/DefaultStyle/Red Joker.png";  // Corrected joker path
+                Image image = new Image(getClass().getResource(imagePath).toExternalForm());
 
-            if (image.isError()) {
-                System.out.println("Error loading joker image: " + imagePath);
+                if (image.isError()) {
+                    System.out.println("Error loading joker image: " + imagePath);
+                }
+
+                cardFrontByID_MAP.put(idCounter, image);
+                idCounter++;
+                joker = true;
             }
+            if(joker) {
+                cardNameByID_MAP.put(idCounter, "Black joker");
+                String imagePath = "/ASSETS/NewCards/DefaultStyle/Black Joker.png";  // Corrected joker path
+                Image image = new Image(getClass().getResource(imagePath).toExternalForm());
 
-            cardFrontByID_MAP.put(idCounter, image);
-            idCounter++;
+                if (image.isError()) {
+                    System.out.println("Error loading joker image: " + imagePath);
+                }
+
+                cardFrontByID_MAP.put(idCounter, image);
+                idCounter++;
+                joker = false;
+            }
         }
         debugPrint("Total cards in the deck after setup: " + cardNameByID_MAP.size());
         debugPrint("Deck initialized with " + currentDecks + " decks and " + currentJokers + " jokers per deck.");
