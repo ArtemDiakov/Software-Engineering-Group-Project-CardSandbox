@@ -6,9 +6,9 @@ Assigned actions
 
 Action 1: US8: Task 8.2: User interface
 
-...
+Set up basic Deck generation with Ewan and proper layout.
 
-Hours:
+Hours: 3
 
 Action 2: US 1: Task 1.4: Unit testing
 
@@ -24,34 +24,28 @@ for US2 to a new testing file with some additional tests and updates according t
 
 Hours: 0.5
 
-Action 4: Updating README.md file
-
-...
-
-Hours:
-
-Action 5: US3 Task 3.5, US4 Task 4.5, US5 Task 5.5
+Action 4: US3 Task 3.5, US4 Task 4.5, US5 Task 5.5
 
 Updated system testing for US3,4. Found few bits missing, informed group members and will get it fixed.
-Added a template for US5.
+Added a template for US5. Since there were quite a few fixes, I had to append the file a couple of times
+and make sure that all the previous tests are correct after those changes were applied.
 
-Hours: 3
+Hours: 2
 
 
 Other project work
 ================
 Action: Attend group review meeting
 
-I have attended face-to-face meeting, and we have sorted out things like: reviewed the progress over the sprint,
-prepared and discussed where we are at the moment in terms of time before the final submission, discussed some of
-the issues we have faced while coding and some in regards to system testing and unit testing, discussed quality of
-the code.
+I have attended face-to-face meeting, and we have sorted out things like: progress after the sprint,
+system tests, unit tests, ATP3, plan for the Easter break, UI slides were mentioned, diagrams and
+group productivity.
 
-Hours:
+Hours: 2
 
 Action: Coordinating work among group members, monitoring quality of work and other
 live communication with group members.
 
-Hours:
+Hours: 1
 
-Total hours:
+Total hours: 9
