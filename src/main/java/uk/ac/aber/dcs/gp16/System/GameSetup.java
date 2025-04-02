@@ -214,17 +214,6 @@ public class GameSetup {
     public int getCurrentJokers() {
         return currentJokers;
     }
-
-//    public String getCardNameByID(int ID) {
-//        if(ID < 54 && ID > -1){     //  Note watch out in general this was wrong being at 53...
-//            return cardNameByID_MAP.getOrDefault(ID, "Invalid ID");
-//        }
-//        else{
-//            return "Invalid ID";
-//        }
-//
-//    }
-
     public String getCardNameByID(int ID) {
         if (ID >= 0 && ID < cardNameByID_MAP.size()) {
             return cardNameByID_MAP.getOrDefault(ID, "Invalid ID");
