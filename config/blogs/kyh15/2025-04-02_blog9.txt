@@ -1,0 +1,25 @@
+Author: kyh15
+Sprint: 9 (02/04/25)
+
+Assigned actions
+==============
+Action 1: Updated Design specification
+
+Changed package diagram and altered document history and front cover
+
+Hours: 1
+
+Action 2: Fixed UI slides
+
+Hours: 1
+
+Other Project Work
+================
+Action 4: Attend group review meeting
+
+Attended group meeting to review current sprint work and allocate new sprint work.
+
+Hours: 2
+
+
+Total hours: 4
