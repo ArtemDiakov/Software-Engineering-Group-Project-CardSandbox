@@ -286,9 +286,9 @@
             <Image url="@../ASSETS/settings%20buttons/CardFace%20Menus/Upload%20design%20x4.png" />
          </image>
       </ImageView>
-      <ImageView fx:id="InvalidAsset" fitHeight="79.0" fitWidth="81.0" layoutX="440.0" layoutY="14.0" pickOnBounds="true" preserveRatio="true">
+      <ImageView fx:id="InvalidAsset" fitHeight="147.0" fitWidth="251.0" layoutX="371.0" pickOnBounds="true" preserveRatio="true">
          <image>
-            <Image url="@../ASSETS/no%20x4.png" />
+            <Image url="@../ASSETS/menu%20titles/Popup/Invalid%20File%20x4.png" />
          </image>
       </ImageView>
    </children>
