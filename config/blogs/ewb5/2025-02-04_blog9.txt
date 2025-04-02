@@ -7,6 +7,9 @@ Assigned actions
 Action 1: DS5 Code and GUI Finsihed. 
 Hours : 8 
 
+Action 2: Junit testing for US5 and system testing. 
+Hours : 0
+
 Other project work
 ================
 Action: Attend group review meeting
