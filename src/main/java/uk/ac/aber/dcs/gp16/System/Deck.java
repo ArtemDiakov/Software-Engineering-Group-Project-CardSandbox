@@ -47,7 +47,9 @@ public class Deck {
         return Cards.getLast();     // NOTE someone should test this stuff works correctly should be in the right order for in and out throughout the code
     }
 
-
+    public List<Card> getCards() {
+        return Cards;
+    }
 
     public void drawTopCard(GameSetup gameSetup, AnchorPane root) {
         Card topCard = getTopCard();
@@ -105,11 +107,10 @@ public class Deck {
         for (Card card : Cards)
         {
             card.alternateFlip();
-            // needs functionality for drawing cards from decks with an offset (depends on scale, around a 3rd of the width at a guess)
-
         }
-
     }
+
+
 
     public void revealDeck(){
         flipDeck(); //flips the deck to reveal
