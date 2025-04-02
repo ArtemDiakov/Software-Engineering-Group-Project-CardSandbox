@@ -1,5 +1,6 @@
 package uk.ac.aber.dcs.gp16.UI;
 
+import javafx.animation.PauseTransition;
 import javafx.fxml.FXML;
 import javafx.geometry.Bounds;
 import javafx.scene.image.Image;
@@ -7,6 +8,7 @@ import javafx.scene.image.ImageView;
 import javafx.scene.input.MouseEvent;
 import javafx.stage.FileChooser;
 import javafx.stage.Stage;
+import javafx.util.Duration;
 
 import java.io.File;
 
@@ -123,6 +125,8 @@ public class SpecificMenuController extends BaseController {
     private ImageView DQueen;
     @FXML
     private ImageView DKing;
+    @FXML
+    private ImageView InvalidAsset;
 
 
     @FXML
@@ -132,6 +136,7 @@ public class SpecificMenuController extends BaseController {
 
     // This method will be called when the controller is initialized
     public void initialize() {
+        InvalidAsset.setVisible(false);
         Background.setImage(BaseController.gameSetup.getBackground());
         BigDisplay.setImage(new Image(getClass().getResource("/ASSETS/NewCards/DefaultStyle/Empty Card.png").toExternalForm()));
         // Clubs (C)
@@ -565,10 +570,19 @@ public class SpecificMenuController extends BaseController {
             // Convert file to JavaFX Image
             Image image = new Image(selectedFile.toURI().toString());
 
-            // Pass image to gameSetup
-            BaseController.gameSetup.setCardFrontByID(FrontId, image);
-            initialize();
-            BigDisplay.setImage(BaseController.gameSetup.getCardFrontByID(FrontId));
+            if(image.getWidth() > image.getHeight()){
+                InvalidAsset.setVisible(true);
+                System.out.println("Image is too large.");
+                PauseTransition delay = new PauseTransition(Duration.seconds(2));
+                delay.setOnFinished(event -> InvalidAsset.setVisible(false));
+                delay.play();
+            }
+            else{
+                // Pass image to gameSetup
+                BaseController.gameSetup.setCardFrontByID(FrontId, image);
+                initialize();
+                BigDisplay.setImage(BaseController.gameSetup.getCardFrontByID(FrontId));
+            }
         }
     }
 }
