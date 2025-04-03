@@ -1,0 +1,34 @@
+Author: thn29
+Sprint: 9 (26/03/25)
+
+Assigned actions
+==============
+
+Action 1: US10: Task 10.1: Coding
+
+coded functionality for setting the flip status of a group of cards as well as related methods
+
+Hours: 3
+
+Action 2: US9+10: Task 9+10.4: Unit testing
+
+set up classes for unit testing of the deck class and card class, adding related tests to the creation of each as well as unit testing for US9 and US10.
+Hours:4
+
+Action 3: State diagrams
+
+looked over feedback from atp3 and started work on updating current state model diagrams in relation
+
+Hours: 1
+
+
+Other project work
+================
+
+Action 3: attended review meeting
+
+could not attend due to personal issue (medical), notified the group of my work of the week through the groupchat 
+Hours: 0
+
+
+Total hours: 8
