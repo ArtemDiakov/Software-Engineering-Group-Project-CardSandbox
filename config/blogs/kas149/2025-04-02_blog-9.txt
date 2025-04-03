@@ -16,6 +16,10 @@ Action 3: PS14 Add proper error handling to UI slides.
 
 Hours: 0
 
+Action 4: System Testing US1 & US2
+
+Hours: 1
+
 Other project work
 ================
 
@@ -25,22 +29,18 @@ Hours: 0
 
 Create child tasks for all system testing.
 
-Hours: 0
+Hours: 1
 
 Updated and maintained minutes.
 
-Hours: 0
-
-Completed QA manager teamwork survey chart.
-
-Hours: 0
+Hours: 1
 
 Alter issue board assignees.
 
-Hours: 0
+Hours: 1
 
 Attended internal meeting for sprint review.
 
-Hours: 0
+Hours: 2
 
-Total hours: 0
+Total hours: 6
