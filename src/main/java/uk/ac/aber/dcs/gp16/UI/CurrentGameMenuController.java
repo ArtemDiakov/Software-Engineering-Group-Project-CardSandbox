@@ -13,7 +13,8 @@ public class CurrentGameMenuController extends BaseController {
 
     @FXML
     private ImageView selectMenu;
-
+    @FXML
+    private ImageView background;
 
 
 
@@ -25,6 +26,7 @@ public class CurrentGameMenuController extends BaseController {
 
     @FXML
     public void initialize() {
+        background.setImage(BaseController.gameSetup.getBackground());
         currentGame.CurrentGameRender(BaseController.gameSetup, root);
     }
 

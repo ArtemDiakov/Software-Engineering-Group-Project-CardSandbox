@@ -32,7 +32,7 @@
       </GridPane>
 
        <!-- Background Image -->
-      <ImageView id="currentGameBgId" fitHeight="600.0" fitWidth="900.0" pickOnBounds="true" preserveRatio="true">
+      <ImageView id="currentGameBgId" fx:id="background" fitHeight="600.0" fitWidth="900.0" pickOnBounds="true" preserveRatio="true">
          <image>
             <Image url="@../ASSETS/DefaultBackground.jpg" />
          </image></ImageView>
