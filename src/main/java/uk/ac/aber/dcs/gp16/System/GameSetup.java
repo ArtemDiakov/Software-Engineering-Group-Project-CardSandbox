@@ -250,6 +250,9 @@ public class GameSetup {
     public void resetBackground(){
         background = new Image(getClass().getResource("/ASSETS/DefaultBackground.jpg").toExternalForm());
     }
+    public void setGameStarted(boolean gameStarted) {
+        this.gameStarted = gameStarted;
+    }
 
     // Debug print method
     public void debugPrint(String msg) {

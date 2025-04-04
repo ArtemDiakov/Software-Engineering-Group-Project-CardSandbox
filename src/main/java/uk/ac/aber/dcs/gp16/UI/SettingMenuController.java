@@ -91,6 +91,7 @@ public class SettingMenuController extends BaseController {
     @FXML
     private void MenuPressed(){
         sounds.playButtonSound();
+        BaseController.gameSetup.setGameStarted(false);
         sceneManager.changeScene("MainMenu.fxml");
     }
 
