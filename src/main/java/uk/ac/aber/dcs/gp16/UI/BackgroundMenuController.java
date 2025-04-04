@@ -21,6 +21,7 @@ public class BackgroundMenuController extends BaseController {
 
     @FXML
     private void UploadBackground(){
+        sounds.playButtonSound();
         // Create FileChooser
         FileChooser fileChooser = new FileChooser();
         fileChooser.setTitle("Select an Image");
@@ -45,12 +46,14 @@ public class BackgroundMenuController extends BaseController {
 
     @FXML
     private void RestoreClicked(){
+        sounds.playButtonSound();
         BaseController.gameSetup.resetBackground();
         Background.setImage(gameSetup.getBackground());
     }
 
     @FXML
     private void ExitClicked(){
+        sounds.playButtonSound();
         sceneManager.changeScene("CardDesignsMenu.fxml");
     }
 
@@ -64,8 +67,8 @@ public class BackgroundMenuController extends BaseController {
 
     @FXML
     private void ContinueClicked(){
+        BaseController.gameSetup.startGame();
         sceneManager.changeScene("CurrentGameMenu.fxml");
-
     }
 
 }

@@ -26,7 +26,7 @@
             <Image url="@../ASSETS/menu%20titles/Replay%20x4.png" />
          </image>
       </ImageView>
-      <ImageView layoutX="367.0" layoutY="322.0">
+      <ImageView layoutX="367.0" layoutY="322.0" onMouseClicked="#ExitPressed">
          <image>
             <Image url="@../ASSETS/menu%20titles/exit%20x4.png" />
          </image>

@@ -1,17 +1,60 @@
 package uk.ac.aber.dcs.gp16.UI;
 
+import uk.ac.aber.dcs.gp16.System.Sounds;
 import uk.ac.aber.dcs.gp16.System.GameSetup;
+import uk.ac.aber.dcs.gp16.System.Settings;
 
 public class BaseController {
     protected static GameSetup gameSetup;
-    protected SceneManager sceneManager; // Now every controller has access to sceneManager
+    protected SceneManager sceneManager;
+    protected static Sounds sounds;
+
+    protected static Settings settings = createDefaultSettings();
+
+    private static Settings createDefaultSettings() {
+        Settings s = new Settings();
+        s.setMusic(true);
+        s.setSfx(true);
+        s.setGrid(false);
+        s.setRecording(false);
+        return s;
+    }
+
+    public BaseController() {
+        // Only get singleton instance
+        sounds = Sounds.getInstance();
+        // Optional: start music here if you want it to auto-play once when the app launches
+        sounds.playBackgroundMusic();
+    }
 
     public void setSceneManager(SceneManager sceneManager) {
         this.sceneManager = sceneManager;
     }
 
-    // Method to set the GameSetup
     public void setGameSetup(GameSetup gameSetup) {
-        this.gameSetup = gameSetup;
+        BaseController.gameSetup = gameSetup;
+    }
+
+    public void setSettings(Settings s) {
+        BaseController.settings = s;
+        s.setMusic(true);
+        s.setSfx(true);
+        s.setGrid(false);
+        s.setRecording(false);
+
+        // You could dynamically toggle the music here if needed:
+        if (s.isMusic()) {
+            sounds.playBackgroundMusic();
+        } else {
+            sounds.stopBackgroundMusic();
+        }
+    }
+
+    public Sounds getSounds() {
+        return sounds;
+    }
+
+    public void setSounds(Sounds s) {
+        BaseController.sounds = s;
     }
 }

@@ -20,6 +20,7 @@ public class BackDesignsController extends BaseController {
     }
     @FXML
     public void BackUploadDesign(){
+        sounds.playButtonSound();
         // Create FileChooser
         FileChooser fileChooser = new FileChooser();
         fileChooser.setTitle("Select an Image");
@@ -43,10 +44,12 @@ public class BackDesignsController extends BaseController {
     }
     @FXML
     public void ExitClicked(){
+        sounds.playButtonSound();
         sceneManager.changeScene("CardDesignsMenu.fxml");
     }
     @FXML
     public void RestoreToDefault(){
+        sounds.playButtonSound();
         BaseController.gameSetup.resetcardBack();
         CardBackDisplay.setImage(BaseController.gameSetup.getCardsBack());
     }

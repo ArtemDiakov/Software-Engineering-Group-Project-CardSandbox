@@ -9,14 +9,26 @@ public class MainMenuController extends BaseController {
     public void setSceneManager(SceneManager sceneManager) {
         this.sceneManager = sceneManager;
     }
+    public void initialize() {
+        BaseController.sounds.getInstance().playBackgroundMusic();
+    }
 
     // Button click handler
     @FXML
     private void PlayButtonClicked() {
+        sounds.playButtonSound();
         sceneManager.changeScene("JokerMenu.fxml");
     }
 
     @FXML
-    private void SettingsButtonClicked() {sceneManager.changeScene("SettingsMenu.fxml"); }
+    private void SettingsButtonClicked() {
+        sounds.playButtonSound();
+        sceneManager.changeScene("SettingsMenu.fxml");
+    }
+    @FXML
+    private void ExitPressed(){
+        sounds.playButtonSound();
+        System.exit(0);
+    }
 
 }

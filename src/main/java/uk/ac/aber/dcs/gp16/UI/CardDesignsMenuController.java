@@ -28,23 +28,28 @@ public class CardDesignsMenuController extends BaseController {
     }
     @FXML
     public void BackSettingsClicked(){
+        sounds.playButtonSound();
         sceneManager.changeScene("BackDesignMenu.fxml");
     }
 
     @FXML
     public void FrontSettingsClicked(){
+        sounds.playButtonSound();
         sceneManager.changeScene("FrontDesignMenu.fxml");
     }
     @FXML
     public void ExitPressed(){
+        sounds.playButtonSound();
         sceneManager.changeScene("JokerMenu.fxml");
     }
     @FXML
     public void ContinueClicked(){
+        sounds.playButtonSound();
         sceneManager.changeScene("BackgroundMenu.fxml");
     }
     @FXML
     public void PresetClicked(){
+        sounds.playButtonSound();
         sceneManager.changeScene("PresetMenu.fxml");
     }
 }

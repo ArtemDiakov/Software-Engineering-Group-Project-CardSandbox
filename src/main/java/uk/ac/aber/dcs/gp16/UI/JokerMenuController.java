@@ -35,15 +35,19 @@ public class JokerMenuController extends BaseController {
             switch (newValue.intValue()) {
                 case 1:
                     decksNum.setImage(oneImage);
+                    sounds.playSliderSoundEffect();
                     break;
                 case 2:
                     decksNum.setImage(twoImage);
+                    sounds.playSliderSoundEffect();
                     break;
                 case 3:
                     decksNum.setImage(threeImage);
+                    sounds.playSliderSoundEffect();
                     break;
                 case 4:
                     decksNum.setImage(fourImage);
+                    sounds.playSliderSoundEffect();
                     break;
                 default:
                     System.out.println("Invalid deck number!");
@@ -55,24 +59,31 @@ public class JokerMenuController extends BaseController {
             switch (newValue.intValue()) {
                 case 0:
                     jokersNum.setImage(zeroImage);
+                    sounds.playSliderSoundEffect();
                     break;
                 case 1:
                     jokersNum.setImage(oneImage);
+                    sounds.playSliderSoundEffect();
                     break;
                 case 2:
                     jokersNum.setImage(twoImage);
+                    sounds.playSliderSoundEffect();
                     break;
                 case 3:
                     jokersNum.setImage(threeImage);
+                    sounds.playSliderSoundEffect();
                     break;
                 case 4:
                     jokersNum.setImage(fourImage);
+                    sounds.playSliderSoundEffect();
                     break;
                 case 5:
                     jokersNum.setImage(fiveImage);
+                    sounds.playSliderSoundEffect();
                     break;
                 case 6:
                     jokersNum.setImage(sixImage);
+                    sounds.playSliderSoundEffect();
                     break;
                 default:
                     System.out.println("Invalid jokers number!");
@@ -83,11 +94,13 @@ public class JokerMenuController extends BaseController {
     // Button click handler
     @FXML
     private void MenuButtonClicked() {
+        sounds.playButtonSound();
         sceneManager.changeScene("MainMenu.fxml");
     }
 
     @FXML
     private void ContinueButtonClicked() {
+        sounds.playButtonSound();
         gameSetup.setNumberOfDecks((int) slDecks.getValue());
         gameSetup.setNumberOfJokers((int) slJokers.getValue());
         System.out.println("Current decks:"+ gameSetup.getCurrentDecks());

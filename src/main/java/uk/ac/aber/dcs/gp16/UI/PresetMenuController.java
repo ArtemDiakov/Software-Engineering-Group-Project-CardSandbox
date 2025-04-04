@@ -14,10 +14,12 @@ public class PresetMenuController extends BaseController {
     }
     @FXML
     private void ExitClicked(){
+        sounds.playButtonSound();
         sceneManager.changeScene("CardDesignsMenu.fxml");
     }
     @FXML
     private void Preset1Clicked(){
+        sounds.playButtonSound();
         BaseController.gameSetup.setMultipleCardFront(new File("src/main/resources/ASSETS/GoldFantasyFront"));
 
         BaseController.gameSetup.setCardsBack(new Image(
@@ -26,6 +28,7 @@ public class PresetMenuController extends BaseController {
     }
     @FXML
     private void Preset2Clicked(){
+        sounds.playButtonSound();
         BaseController.gameSetup.setMultipleCardFront(new File("src/main/resources/ASSETS/Pixel Fantasy Front"));
         BaseController.gameSetup.setCardsBack(new Image(
                 getClass().getClassLoader().getResource("ASSETS/Pixel Fantasy Back/card-back1.png").toExternalForm()
@@ -33,11 +36,13 @@ public class PresetMenuController extends BaseController {
     }
     @FXML
     private void Preset3Clicked(){
+        sounds.playButtonSound();
         BaseController.gameSetup.setMultipleCardFront(new File("src/main/resources/ASSETS/Playing Cards Pixelart Front"));
         BaseController.gameSetup.setCardsBack(new Image(getClass().getClassLoader().getResource("ASSETS/Playing Cards Pixelart Back/Card Back 3.png").toExternalForm()));
     }
     @FXML
     private void Preset4Clicked(){
+        sounds.playButtonSound();
         BaseController.gameSetup.setMultipleCardFront(new File("src/main/resources/ASSETS/Hand Drawn Cards Front"));
         BaseController.gameSetup.setCardsBack(new Image(getClass().getClassLoader().getResource("ASSETS/Hard Drawn Cards Back/Back Blue.png").toExternalForm()));
     }

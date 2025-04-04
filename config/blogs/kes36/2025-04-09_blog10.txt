@@ -1,0 +1,15 @@
+Author: kes36
+Sprint: 10 (09/04/25)
+
+Assigned actions
+==============
+Action 1: Coding US18
+Hours: 2
+Action 2: US for US18
+Hours: 1
+Action 3: Assets for US18
+Hours: 1
+Other Project Work
+================
+
+Total hours: 8

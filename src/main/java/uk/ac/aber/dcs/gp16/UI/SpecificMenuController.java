@@ -554,6 +554,7 @@ public class SpecificMenuController extends BaseController {
     }
     @FXML
     public void UploadDesign(){
+        sounds.playButtonSound();
         // Create FileChooser
         FileChooser fileChooser = new FileChooser();
         fileChooser.setTitle("Select an Image");

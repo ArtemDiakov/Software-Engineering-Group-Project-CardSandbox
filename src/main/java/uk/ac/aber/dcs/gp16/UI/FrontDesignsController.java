@@ -20,14 +20,17 @@ public class FrontDesignsController extends BaseController {
     }
     @FXML
     public void ExitPressed(){
+        sounds.playButtonSound();
         sceneManager.changeScene("CardDesignsMenu.fxml");
     }
     @FXML
     public void SpecificClicked(){
+        sounds.playButtonSound();
         sceneManager.changeScene("SpecificMenu.fxml");
     }
     @FXML
     public void AllClicked() {
+        sounds.playButtonSound();
         // Create a DirectoryChooser for selecting the image folder
         DirectoryChooser directoryChooser = new DirectoryChooser();
         directoryChooser.setTitle("Select Card Image Folder");
@@ -40,6 +43,7 @@ public class FrontDesignsController extends BaseController {
 
     @FXML
     public void RestoreClicked(){
+        sounds.playButtonSound();
         BaseController.gameSetup.resetCardFronts();
     }
 }

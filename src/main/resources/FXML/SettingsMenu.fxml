@@ -56,12 +56,12 @@
             <Image url="@../ASSETS/settings%20buttons/grid%20buttons/grid%20button%20light%20x4.png" />
          </image>
       </ImageView>
-      <ImageView fitHeight="69.0" fitWidth="97.0" layoutX="520.0" layoutY="300.0" pickOnBounds="true" preserveRatio="true">
+      <ImageView fx:id="MusicOn" fitHeight="69.0" fitWidth="97.0" layoutX="520.0" layoutY="300.0" onMouseClicked="#MusicOnPressed" pickOnBounds="true" preserveRatio="true">
          <image>
             <Image url="@../ASSETS/settings%20buttons/Volume%20indicators+buttons/volume%203%20bar%20x4.png" />
          </image>
       </ImageView>
-      <ImageView fitHeight="69.0" fitWidth="97.0" layoutX="743.0" layoutY="300.0" pickOnBounds="true" preserveRatio="true">
+      <ImageView fx:id="SFXOff" fitHeight="69.0" fitWidth="97.0" layoutX="743.0" layoutY="300.0" onMouseClicked="#SFXOffPressed" pickOnBounds="true" preserveRatio="true">
          <image>
             <Image url="@../ASSETS/settings%20buttons/Volume%20indicators+buttons/volume%20off%20light%20x4.png" />
          </image>
@@ -69,6 +69,16 @@
       <ImageView fx:id="exit" fitHeight="67.0" fitWidth="165.0" layoutX="752.0" layoutY="519.0" onMouseClicked="#ExitButtonClicked" pickOnBounds="true" preserveRatio="true">
          <image>
             <Image url="@../ASSETS/menu%20titles/exit%20x4.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="MusicOff" fitHeight="69.0" fitWidth="97.0" layoutX="520.0" layoutY="300.0" onMouseClicked="#MusicOffPressed" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/settings%20buttons/Volume%20indicators+buttons/volume%20off%20light%20x4.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="SFXOn" fitHeight="69.0" fitWidth="97.0" layoutX="743.0" layoutY="300.0" onMouseClicked="#SFXOnPressed" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/settings%20buttons/Volume%20indicators+buttons/volume%203%20bar%20x4.png" />
          </image>
       </ImageView>
    </children>

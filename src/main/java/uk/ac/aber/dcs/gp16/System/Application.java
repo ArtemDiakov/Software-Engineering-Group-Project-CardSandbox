@@ -13,11 +13,13 @@ public class Application extends javafx.application.Application {
     private static Application instance; // Static reference to application instance
     private SceneManager sceneManager;
     public GameSetup gameSetup;
+    public Settings settings;
 
     @Override
     public void start(Stage stage) throws IOException {
         gameSetup = new GameSetup();
         sceneManager = new SceneManager(stage, gameSetup);
+        settings = new Settings();
 
         sceneManager.changeScene("MainMenu.fxml");
     }

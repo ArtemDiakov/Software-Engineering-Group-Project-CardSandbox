@@ -28,5 +28,11 @@ public class CurrentGameMenuController extends BaseController {
         currentGame.CurrentGameRender(BaseController.gameSetup, root);
     }
 
+    @FXML
+    private void SettingsButtonPressed(){
+        sounds.playButtonSound();
+        sceneManager.changeScene("SettingsMenu.fxml");
+    }
+
 
 }

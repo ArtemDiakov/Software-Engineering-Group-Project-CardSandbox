@@ -71,6 +71,7 @@ public class GameSetup {
             setCardsBack(new Image(getClass().getClassLoader().getResource("ASSETS/Hard Drawn Cards Back/Back Blue.png").toExternalForm()));
             setBackground(new Image(getClass().getResource("/ASSETS/PoolTable.png").toExternalForm()));
         }
+        System.out.println(randomSetup);
     }
 
     public void setMultipleCardFront(File folder) {
