@@ -67,6 +67,7 @@ public class BackgroundMenuController extends BaseController {
 
     @FXML
     private void ContinueClicked(){
+        sounds.playButtonSound();
         BaseController.gameSetup.startGame();
         sceneManager.changeScene("CurrentGameMenu.fxml");
     }

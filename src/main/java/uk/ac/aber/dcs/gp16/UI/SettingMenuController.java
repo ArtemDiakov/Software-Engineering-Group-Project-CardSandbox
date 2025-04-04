@@ -34,11 +34,20 @@ public class SettingMenuController extends BaseController {
     @FXML
     private ImageView GridOff;
 
+    @FXML
+    private ImageView Menu;
+
     public void initialize() {
         // Defensive: Check if gameSetup and settings have been set.
         if (BaseController.gameSetup == null || settings == null) {
             System.out.println("Warning: gameSetup or settings is not initialized in SettingMenuController.");
             return;
+        }
+        if (BaseController.gameSetup.isGameStarted()){
+            Menu.setVisible(true);
+        }
+        else{
+            Menu.setVisible(false);
         }
 
         Background.setImage(BaseController.gameSetup.getBackground());
@@ -78,6 +87,11 @@ public class SettingMenuController extends BaseController {
             GridOn.setVisible(false);
             GridOff.setVisible(true);
         }
+    }
+    @FXML
+    private void MenuPressed(){
+        sounds.playButtonSound();
+        sceneManager.changeScene("MainMenu.fxml");
     }
 
     @FXML
