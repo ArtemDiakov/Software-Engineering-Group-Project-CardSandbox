@@ -6,7 +6,6 @@ import javafx.scene.input.MouseEvent;
 import uk.ac.aber.dcs.gp16.System.Settings;
 
 public class SettingMenuController extends BaseController {
-    public boolean isRecording;
 
     @FXML
     private ImageView Background;
@@ -28,6 +27,12 @@ public class SettingMenuController extends BaseController {
 
     @FXML
     private ImageView play;
+
+    @FXML
+    private ImageView GridOn;
+
+    @FXML
+    private ImageView GridOff;
 
     public void initialize() {
         // Defensive: Check if gameSetup and settings have been set.
@@ -55,10 +60,29 @@ public class SettingMenuController extends BaseController {
             MusicOn.setVisible(false);
             MusicOff.setVisible(true);
         }
+
+        if (settings.isRecording()) {
+            play.setVisible(false);
+            Pause.setVisible(true);
+        }
+        else{
+            play.setVisible(true);
+            Pause.setVisible(false);
+        }
+
+        if (settings.isGrid()) {
+            GridOn.setVisible(true);
+            GridOff.setVisible(false);
+        }
+        else {
+            GridOn.setVisible(false);
+            GridOff.setVisible(true);
+        }
     }
 
     @FXML
     public void ExitButtonClicked() {
+        sounds.playButtonSound();
         // Check if gameSetup is initialized before using it
         if (BaseController.gameSetup != null && gameSetup.isGameStarted()) {
             sceneManager.changeScene("CurrentGameMenu.fxml");
@@ -69,11 +93,15 @@ public class SettingMenuController extends BaseController {
 
     // Called via FXML event wiring using fx:id or onAction
     public void PlayClicked() {
+        sounds.playButtonSound();
+        settings.setRecording(true);
         Pause.setVisible(true);
         play.setVisible(false);
     }
 
     public void PausedClicked() {
+        sounds.playButtonSound();
+        settings.setRecording(false);
         Pause.setVisible(false);
         play.setVisible(true);
     }
@@ -112,5 +140,22 @@ public class SettingMenuController extends BaseController {
         settings.setMusic(true);
         sounds.setMusicOn(true); // Resume music
     }
+
+    @FXML
+    public void GridOnPressed(){
+        sounds.playButtonSound();
+        GridOn.setVisible(false);
+        GridOff.setVisible(true);
+        settings.setGrid(false);
+    }
+
+    @FXML
+    public void GridOffPressed(){
+        sounds.playButtonSound();
+        GridOn.setVisible(true);
+        GridOff.setVisible(false);
+        settings.setGrid(true);
+    }
+
 
 }

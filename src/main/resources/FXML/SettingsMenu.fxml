@@ -51,7 +51,7 @@
             <Image url="@../ASSETS/settings%20buttons/Record%20indicator+buttons/Record%20-%20play%20x4.png" />
          </image>
       </ImageView>
-      <ImageView fitHeight="69.0" fitWidth="97.0" layoutX="309.0" layoutY="300.0" pickOnBounds="true" preserveRatio="true">
+      <ImageView fx:id="GridOff" fitHeight="69.0" fitWidth="97.0" layoutX="309.0" layoutY="300.0" onMouseClicked="#GridOffPressed" pickOnBounds="true" preserveRatio="true">
          <image>
             <Image url="@../ASSETS/settings%20buttons/grid%20buttons/grid%20button%20light%20x4.png" />
          </image>
@@ -79,6 +79,11 @@
       <ImageView fx:id="SFXOn" fitHeight="69.0" fitWidth="97.0" layoutX="743.0" layoutY="300.0" onMouseClicked="#SFXOnPressed" pickOnBounds="true" preserveRatio="true">
          <image>
             <Image url="@../ASSETS/settings%20buttons/Volume%20indicators+buttons/volume%203%20bar%20x4.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="GridOn" fitHeight="69.0" fitWidth="97.0" layoutX="309.0" layoutY="300.0" onMouseClicked="#GridOnPressed" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/settings%20buttons/grid%20buttons/grid%20button%20dark%20x4.png" />
          </image>
       </ImageView>
    </children>
