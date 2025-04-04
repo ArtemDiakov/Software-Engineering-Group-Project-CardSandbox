@@ -13,5 +13,7 @@ Action 4: Unit Testing for US18
 Hours: 1
 Other Project Work
 ================
+Action 1: Fixing Main Game background and Updating Settings so it works with the Settings class
+Hours: 1
 
-Total hours: 5
+Total hours: 6
