@@ -131,6 +131,7 @@ public class SpecificMenuController extends BaseController {
 
     @FXML
     public void ExitPressed() {
+        sounds.playButtonSound();
         sceneManager.changeScene("FrontDesignMenu.fxml");
     }
 
