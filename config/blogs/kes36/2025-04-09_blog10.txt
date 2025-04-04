@@ -1,5 +1,5 @@
 Author: kes36
-Sprint: 10 (09/04/25)
+Sprint: 10 (09/04/25)(Easter holiday Week 1)
 
 Assigned actions
 ==============
@@ -9,7 +9,9 @@ Action 2: US for US18
 Hours: 1
 Action 3: Assets for US18
 Hours: 1
+Action 4: Unit Testing for US18
+Hours: 1
 Other Project Work
 ================
 
-Total hours: 8
+Total hours: 5
