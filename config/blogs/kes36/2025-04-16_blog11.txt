@@ -1,0 +1,12 @@
+Author: kes36
+Sprint: 11 (16/04/25)(Easter holiday Week 2)
+
+Assigned actions
+==============
+Action 1: Coding and implementing Card Face Menu.
+Hours: 2
+Other Project Work
+================
+
+
+Total hours: 2
