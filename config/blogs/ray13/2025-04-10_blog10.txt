@@ -1,0 +1,21 @@
+Author: ray13
+Sprint: 10 (10/04/25)
+
+Assigned actions
+==============
+												
+Action 1: US14 System testing(everything in the table is complete except the output)
+Hours: 1
+
+Action 2: US12.1 & US12.2 UI partially done (not completed) coding is not completed
+Hours: 1 
+
+Action 3: US13.1 & US13.2 UI partially done (not completed) coding is not completed
+Hours: 1
+
+
+Other Project Work
+================
+
+
+Total hours: 3
