@@ -36,14 +36,23 @@ public class DeckGroupController {
             if (distToDeck < threshold) {
                 BaseController.closestDeckController = this;
                 System.out.println("Deck selected: " + deck.getTopCard().ShowName());
+            } else if (distToDeck > threshold && BaseController.closestDeckController != null) {
+                BaseController.closestDeckController = null;
             }
         });
     }
 
-
-    public void ShuffleDeck(){
-        deck.shuffle();
+    public void ShuffleDeck() {
+        if (BaseController.closestDeckController == this) {
+            deck.shuffle();
+            playShuffleAnimation();
+            BaseController.sounds.playShuffleSound();
+            BaseController.closestDeckController = null;
+        } else {
+            System.out.println("Deck not selected for shuffling!");
+        }
     }
+
 
 
     // This is a click on the deck this should decide which menu to show after this its dependent on which menus are visible

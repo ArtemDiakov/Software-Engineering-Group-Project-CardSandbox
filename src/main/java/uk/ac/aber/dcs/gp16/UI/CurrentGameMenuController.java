@@ -129,8 +129,6 @@ public class CurrentGameMenuController extends BaseController {
         if (BaseController.closestDeckController != null) {
             DeckGroupController deckCtrl = BaseController.closestDeckController;
             deckCtrl.ShuffleDeck(); // Shuffle the actual deck
-            deckCtrl.playShuffleAnimation(); // Play the animation
-            BaseController.sounds.playShuffleSound();
             CardFaceMenu.setVisible(false);
         } else {
             System.out.println("No deck selected for shuffling!");
