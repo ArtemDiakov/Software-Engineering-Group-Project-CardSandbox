@@ -26,9 +26,9 @@ public class DeckGroupController {
     public void clickedSelectMenu(MouseEvent mouseEvent) {
         System.out.println("click select menu");
         System.out.println(mouseEvent);
-        System.out.println(deck.getTopCard().ShowName());
-        deck.shuffle();
-        playShuffleAnimation();
+        //System.out.println(deck.getTopCard().ShowName());
+        //deck.shuffle();
+        //playShuffleAnimation();
     }
 
 
