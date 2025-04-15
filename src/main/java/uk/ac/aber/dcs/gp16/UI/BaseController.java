@@ -1,5 +1,6 @@
 package uk.ac.aber.dcs.gp16.UI;
 
+import uk.ac.aber.dcs.gp16.System.Deck;
 import uk.ac.aber.dcs.gp16.System.Sounds;
 import uk.ac.aber.dcs.gp16.System.GameSetup;
 import uk.ac.aber.dcs.gp16.System.Settings;
@@ -8,6 +9,8 @@ public class BaseController {
     protected static GameSetup gameSetup;
     protected SceneManager sceneManager;
     protected static Sounds sounds;
+    protected static String choice = "Nothing";
+    public static DeckGroupController closestDeckController;
 
     protected static Settings settings = createDefaultSettings();
 

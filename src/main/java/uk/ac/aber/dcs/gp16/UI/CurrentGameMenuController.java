@@ -42,15 +42,28 @@ public class CurrentGameMenuController extends BaseController {
             double mouseY = event.getSceneY();
             double offsetY = -20;
 
-            if (event.getButton() == MouseButton.SECONDARY) { // Right-click
+            if (event.getButton() == MouseButton.SECONDARY && !MoveMenu.isVisible()) {
+                // Find the node under the mouse
+                javafx.scene.Node clickedNode = event.getPickResult().getIntersectedNode();
+
+                // Check if it's a deck image
+                if (clickedNode instanceof ImageView && clickedNode.getId() != null && clickedNode.getId().equals("deckRoot")) {
+                    if (clickedNode.getUserData() instanceof DeckGroupController deckCtrl) {
+                        deckCtrl.registerAsClosestDeck();
+                    }
+                }
+
                 cooldown = true;
+
+                // Hide the other menu if it's visible
+                if (MoveMenu.isVisible()) {
+                    MoveMenu.setVisible(false);
+                }
+
+                // Show the CardFaceMenu
                 CardFaceMenu.setLayoutX(mouseX);
                 CardFaceMenu.setLayoutY(mouseY + offsetY);
                 CardFaceMenu.setVisible(true);
-            } else if (event.getButton() == MouseButton.PRIMARY && !cooldown) { // Left-click
-                MoveMenu.setLayoutX(mouseX);
-                MoveMenu.setLayoutY(mouseY + offsetY);
-                MoveMenu.setVisible(true);
             }
         });
 
@@ -72,6 +85,29 @@ public class CurrentGameMenuController extends BaseController {
             }
         });
 
+        MoveMenu.setOnMouseClicked(event -> {
+            double clickY = event.getY();
+            BaseController.sounds.playButtonSound();
+
+            if (clickY <= 50) {
+                Move();
+            } else if (clickY <= 64) {
+                Flip();
+            } else if (clickY <= 100) {
+                Reveal();
+            } else {
+                Rotate();
+            }
+
+            // Hide MoveMenu after a click
+            MoveMenu.setVisible(false);
+
+            cooldown = true;
+            PauseTransition delay = new PauseTransition(Duration.seconds(0.25));
+            delay.setOnFinished(e -> cooldown = false);
+            delay.play();
+        });
+
         CardFaceMenu.setOnMouseClicked(event -> {
             double clickY = event.getY();
             BaseController.sounds.playButtonSound();
@@ -87,31 +123,21 @@ public class CurrentGameMenuController extends BaseController {
             }
         });
 
-        MoveMenu.setOnMouseClicked(event -> {
-            double clickY = event.getY();
-            BaseController.sounds.playButtonSound();
-
-            if (clickY <= 50) {
-                Move();
-            } else if (clickY <= 64) {
-                Flip();
-            } else if (clickY <= 100) {
-                Reveal();
-            } else {
-                Rotate();
-            }
-
-            MoveMenu.setVisible(false);
-            cooldown = true;
-            PauseTransition delay = new PauseTransition(Duration.seconds(0.25));
-            delay.setOnFinished(e -> cooldown = false);
-            delay.play();
-        });
     }
 
     private void Shuffle() {
-        System.out.println("Shuffle method called");
+        if (BaseController.closestDeckController != null) {
+            DeckGroupController deckCtrl = BaseController.closestDeckController;
+            deckCtrl.ShuffleDeck(); // Shuffle the actual deck
+            deckCtrl.playShuffleAnimation(); // Play the animation
+            BaseController.sounds.playShuffleSound();
+            CardFaceMenu.setVisible(false);
+        } else {
+            System.out.println("No deck selected for shuffling!");
+        }
     }
+
+
 
     private void Bottom() {
         System.out.println("Bottom method called");

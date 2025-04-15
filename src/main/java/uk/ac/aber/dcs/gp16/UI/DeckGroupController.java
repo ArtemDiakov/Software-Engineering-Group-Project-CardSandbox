@@ -7,25 +7,56 @@ import javafx.scene.image.ImageView;
 import javafx.scene.input.MouseEvent;
 import javafx.util.Duration;
 import uk.ac.aber.dcs.gp16.System.Deck;
+import javafx.geometry.Point2D;
 
 public class DeckGroupController {
+    @FXML
+    private ImageView deckRoot;
     private Deck deck;
 
     public void setDeck(Deck deck) {
         this.deck = deck;
     }
 
+    @FXML
+    public void initialize() {
+        deckRoot.setId("deckRoot");
+        deckRoot.setUserData(this); // optional, if you're using it elsewhere
+        deckRoot.setImage(BaseController.gameSetup.getCardsBack());
+
+        // Set this DeckGroupController as the "selected deck"
+        deckRoot.setOnMouseClicked(mouseEvent -> {
+            double mouseX = mouseEvent.getSceneX();
+            double mouseY = mouseEvent.getSceneY();
+            double threshold = 100;
+
+            Point2D deckPos = deckRoot.localToScene(0, 0);
+            double distToDeck = Math.hypot(mouseX - deckPos.getX(), mouseY - deckPos.getY());
+
+            if (distToDeck < threshold) {
+                BaseController.closestDeckController = this;
+                System.out.println("Deck selected: " + deck.getTopCard().ShowName());
+            }
+        });
+    }
+
+
+    public void ShuffleDeck(){
+        deck.shuffle();
+    }
+
 
     // This is a click on the deck this should decide which menu to show after this its dependent on which menus are visible
     public void clickDeck(MouseEvent mouseEvent) {
-        System.out.println("click deck");
-        System.out.println(mouseEvent);
+
+        //System.out.println("click deck");
+        //System.out.println(mouseEvent);
     }
 
 
     public void clickedSelectMenu(MouseEvent mouseEvent) {
-        System.out.println("click select menu");
-        System.out.println(mouseEvent);
+        //System.out.println("click select menu");
+        //System.out.println(mouseEvent);
         //System.out.println(deck.getTopCard().ShowName());
         //deck.shuffle();
         //playShuffleAnimation();
@@ -34,13 +65,7 @@ public class DeckGroupController {
 
     private boolean isShuffling = false;
 
-    @FXML
-    private ImageView deckRoot;
 
-    @FXML
-    public void initialize() {
-        deckRoot.setImage(BaseController.gameSetup.getCardsBack());
-    }
 
 
     public void playShuffleAnimation() {
@@ -62,6 +87,10 @@ public class DeckGroupController {
         shuffle.setOnFinished(e -> isShuffling = false);
         shuffle.play();
     }
+    public void registerAsClosestDeck() {
+        BaseController.closestDeckController = this;
+    }
+
 
 
 
