@@ -8,6 +8,14 @@ public class CurrentGame {
     private boolean debugPrints = false;
     private List<Deck> Decks; // List to store the decks in the current game
 
+    public List<Deck> getDecks() {
+        return Decks;
+    }
+
+    public void setDecks(List<Deck> decks) {
+        Decks = decks;
+    }
+
     public void CurrentGameRender(GameSetup gameSetup, AnchorPane root) {
         debugPrint(String.valueOf(root));
         debugPrint("Current Game Render Ran");

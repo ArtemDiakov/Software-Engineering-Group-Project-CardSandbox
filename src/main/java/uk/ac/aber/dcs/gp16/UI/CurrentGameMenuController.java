@@ -13,11 +13,12 @@ import javafx.scene.layout.StackPane;
 import javafx.util.Duration;
 import uk.ac.aber.dcs.gp16.System.Card;
 import uk.ac.aber.dcs.gp16.System.CurrentGame;
+import uk.ac.aber.dcs.gp16.System.Deck;
 
 public class CurrentGameMenuController extends BaseController {
 
     @FXML
-    private ImageView selectMenu;
+    private ImageView SelectMenu;
     @FXML
     private ImageView background;
     @FXML
@@ -30,6 +31,9 @@ public class CurrentGameMenuController extends BaseController {
     private boolean cooldown = false;
     private CurrentGame currentGame = new CurrentGame();
 
+    private double mouseX;
+    private double mouseY;
+
     @FXML
     public void initialize() {
         MoveMenu.setVisible(false);
@@ -38,19 +42,22 @@ public class CurrentGameMenuController extends BaseController {
         currentGame.CurrentGameRender(BaseController.gameSetup, root);
 
         root.setOnMouseClicked(event -> {
-            double mouseX = event.getSceneX();
-            double mouseY = event.getSceneY();
+            mouseX = event.getSceneX();
+            mouseY = event.getSceneY();
             double offsetY = -20;
 
-            if (event.getButton() == MouseButton.SECONDARY) { // Right-click
+            if (event.getButton() == MouseButton.SECONDARY && !cooldown) { // Right-click
                 cooldown = true;
                 CardFaceMenu.setLayoutX(mouseX);
                 CardFaceMenu.setLayoutY(mouseY + offsetY);
                 CardFaceMenu.setVisible(true);
+                MoveMenu.setVisible(false);
             } else if (event.getButton() == MouseButton.PRIMARY && !cooldown) { // Left-click
-                MoveMenu.setLayoutX(mouseX);
-                MoveMenu.setLayoutY(mouseY + offsetY);
-                MoveMenu.setVisible(true);
+                cooldown = true;
+                SelectMenu.setLayoutX(mouseX);
+                SelectMenu.setLayoutY(mouseY + offsetY);
+                SelectMenu.setVisible(true);
+                MoveMenu.setVisible(false);
             }
         });
 
@@ -61,6 +68,7 @@ public class CurrentGameMenuController extends BaseController {
 
             double distToCardMenu = Math.hypot(mouseX - CardFaceMenu.getLayoutX(), mouseY - CardFaceMenu.getLayoutY());
             double distToMoveMenu = Math.hypot(mouseX - MoveMenu.getLayoutX(), mouseY - MoveMenu.getLayoutY());
+            double distToSelectMenu = Math.hypot(mouseX - SelectMenu.getLayoutX(), mouseY - SelectMenu.getLayoutY());
 
             if (distToCardMenu > threshold) {
                 CardFaceMenu.setVisible(false);
@@ -69,6 +77,12 @@ public class CurrentGameMenuController extends BaseController {
 
             if (distToMoveMenu > threshold) {
                 MoveMenu.setVisible(false);
+                cooldown = false;
+            }
+
+            if (distToSelectMenu > threshold) {
+                SelectMenu.setVisible(false);
+                cooldown = false;
             }
         });
 
@@ -85,7 +99,38 @@ public class CurrentGameMenuController extends BaseController {
             } else {
                 Deal();
             }
+
+            CardFaceMenu.setVisible(false);
+            cooldown = true;
+            PauseTransition delay = new PauseTransition(Duration.seconds(0.25));
+            delay.setOnFinished(e -> cooldown = false);
+            delay.play();
         });
+
+        SelectMenu.setOnMouseClicked(event -> {
+            double clickY = event.getY();
+            BaseController.sounds.playButtonSound();
+
+            if (clickY <= 75) {
+                SelectSingle();
+            } else {
+                Rotate();
+            }
+
+            SelectMenu.setVisible(false);
+            cooldown = true;
+            PauseTransition delay = new PauseTransition(Duration.seconds(0.25));
+            delay.setOnFinished(e -> cooldown = false);
+            delay.play();
+        });
+    }
+
+    private void SelectSingle() {
+        MoveMenu.setLayoutX(mouseX);
+        MoveMenu.setLayoutY(mouseY);
+        MoveMenu.setVisible(true);
+        SelectMenu.setVisible(false);
+
 
         MoveMenu.setOnMouseClicked(event -> {
             double clickY = event.getY();
@@ -109,16 +154,27 @@ public class CurrentGameMenuController extends BaseController {
         });
     }
 
+
     private void Shuffle() {
-        System.out.println("Shuffle method called");
+        System.out.println("Random method called");
+        //deck.shuffle()
     }
 
     private void Bottom() {
-        System.out.println("Bottom method called");
+        //Card topCard = deck.getTopCard();
+        //deck.removeTopCard();
+
+        //deck.addCardAtIndex(topCard, 0);
     }
 
     private void Random() {
         System.out.println("Random method called");
+        //Card topCard = deck.getTopCard();
+        //deck.removeTopCard();
+        //int totalCards = deck.size() + gameSetup.getCurrentJokers()
+        //int randIndex = (int)(Math.random() * (totalCards + 1));
+
+        //deck.addCardAtIndex(topCard, randIndex);
     }
 
     private void Deal() {

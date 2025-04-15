@@ -47,8 +47,16 @@ public class Deck {
         return Cards.getLast();     // NOTE someone should test this stuff works correctly should be in the right order for in and out throughout the code
     }
 
+    public void removeTopCard() {
+        Cards.removeLast();
+    }
+
     public List<Card> getCards() {
         return Cards;
+    }
+
+    public void addCardAtIndex(Card card, int index) {
+        Cards.add(index, card); // cards is your ArrayList<Card>
     }
 
     public void drawTopCard(GameSetup gameSetup, AnchorPane root) {
