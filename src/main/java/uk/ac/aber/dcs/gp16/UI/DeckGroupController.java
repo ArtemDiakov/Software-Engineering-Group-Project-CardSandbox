@@ -44,6 +44,7 @@ public class DeckGroupController {
 
 
     public void playShuffleAnimation() {
+        BaseController.sounds.playShuffleSound();
         if (isShuffling) return;
         isShuffling = true;
 

@@ -21,6 +21,7 @@ public class Sounds {
         loadSound("ButtonPressed", "/ASSETS/SoundEffects/ButtonPressed.mp3");
         loadSound("Confirmed", "/ASSETS/SoundEffects/ButtonPressed.mp3");
         loadSound("SliderSoundEffect", "/ASSETS/SoundEffects/SliderSoundEffect.mp3");
+        loadSound("Shuffle", "/ASSETS/SoundEffects/Shuffle.mp3");
     }
 
     public static Sounds getInstance() {
@@ -133,6 +134,9 @@ public class Sounds {
     }
     public void playSliderSoundEffect(){
         playSound("SliderSoundEffect");
+    }
+    public void playShuffleSound(){
+        playSound("Shuffle");
     }
     public Map<String, MediaPlayer> getSoundMap() {
         return soundMap;
