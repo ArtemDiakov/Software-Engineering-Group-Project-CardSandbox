@@ -96,6 +96,11 @@
             <Image url="@../ASSETS/CardMenus/SBRD%20x4.png" />
          </image>
       </ImageView>
+      <ImageView fx:id="MoveMenu" fitHeight="150.0" fitWidth="200.0" layoutX="408.0" layoutY="145.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/CardMenus/MFRR%20card%20menu%20x4.png" />
+         </image>
+      </ImageView>
 
    </children>
 </AnchorPane>
