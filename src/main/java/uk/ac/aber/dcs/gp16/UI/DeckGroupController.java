@@ -37,6 +37,11 @@ public class DeckGroupController {
     @FXML
     private ImageView deckRoot;
 
+    @FXML
+    public void initialize() {
+        deckRoot.setImage(BaseController.gameSetup.getCardsBack());
+    }
+
 
     public void playShuffleAnimation() {
         if (isShuffling) return;

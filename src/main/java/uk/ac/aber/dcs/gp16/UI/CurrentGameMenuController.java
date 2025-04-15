@@ -36,147 +36,79 @@ public class CurrentGameMenuController extends BaseController {
         CardFaceMenu.setVisible(false);
         background.setImage(BaseController.gameSetup.getBackground());
         currentGame.CurrentGameRender(BaseController.gameSetup, root);
-        root.setOnMouseClicked(new EventHandler<MouseEvent>() {
-            @Override
-            public void handle(MouseEvent event) {
-                // Check if the right mouse button was clicked
-                if (event.getButton() == MouseButton.SECONDARY) { // Right-click
-                    // Get the mouse position on the pane
-                    double mouseX = event.getSceneX();
-                    double mouseY = event.getSceneY();
 
-                    // Apply an offset to the Y-coordinate
-                    double offsetY = -20; // You can change this offset as needed
+        root.setOnMouseClicked(event -> {
+            double mouseX = event.getSceneX();
+            double mouseY = event.getSceneY();
+            double offsetY = -20;
 
-                    // Move the ImageView to the mouse position with the Y offset
-                    CardFaceMenu.setLayoutX(mouseX);
-                    CardFaceMenu.setLayoutY(mouseY + offsetY); // Add the offset to Y
-                    CardFaceMenu.setVisible(true);
-                }
+            if (event.getButton() == MouseButton.SECONDARY) { // Right-click
+                cooldown = true;
+                CardFaceMenu.setLayoutX(mouseX);
+                CardFaceMenu.setLayoutY(mouseY + offsetY);
+                CardFaceMenu.setVisible(true);
+            } else if (event.getButton() == MouseButton.PRIMARY && !cooldown) { // Left-click
+                MoveMenu.setLayoutX(mouseX);
+                MoveMenu.setLayoutY(mouseY + offsetY);
+                MoveMenu.setVisible(true);
             }
         });
+
         root.setOnMouseMoved(event -> {
             double mouseX = event.getSceneX();
             double mouseY = event.getSceneY();
-
-            // Get the current position of the ImageView
-            double imageViewX = CardFaceMenu.getLayoutX();
-            double imageViewY = CardFaceMenu.getLayoutY();
-
-            // Calculate the distance between the mouse and the ImageView
-            double distance = Math.sqrt(Math.pow(mouseX - imageViewX, 2) + Math.pow(mouseY - imageViewY, 2));
-
-            // Define a threshold distance (e.g., 100 pixels)
             double threshold = 150;
 
-            // If the distance exceeds the threshold, hide the ImageView
-            if (distance > threshold) {
+            double distToCardMenu = Math.hypot(mouseX - CardFaceMenu.getLayoutX(), mouseY - CardFaceMenu.getLayoutY());
+            double distToMoveMenu = Math.hypot(mouseX - MoveMenu.getLayoutX(), mouseY - MoveMenu.getLayoutY());
+
+            if (distToCardMenu > threshold) {
                 CardFaceMenu.setVisible(false);
+                cooldown = false;
             }
-        });
-        CardFaceMenu.setOnMouseClicked(new EventHandler<MouseEvent>() {
-            @Override
-            public void handle(MouseEvent event) {
-                // Get the Y-coordinate of the mouse click relative to the ImageView
-                double clickY = event.getY();
 
-                // ImageView height is 256 pixels, split into 4 segments of 64 pixels each
-                if (clickY <= 50) {
-                    BaseController.sounds.playButtonSound();
-                    Shuffle(); // Top segment
-                } else if (clickY <= 64) {
-                    BaseController.sounds.playButtonSound();
-                    Bottom(); // Second segment
-                } else if (clickY <= 100) {
-                    BaseController.sounds.playButtonSound();
-                    Random(); // Third segment
-                } else {
-                    BaseController.sounds.playButtonSound();
-                    Deal(); // Bottom segment
-                }
-            }
-        });
-        root.setOnMouseClicked(new EventHandler<MouseEvent>() {
-            @Override
-            public void handle(MouseEvent event) {
-                // Check if the left mouse button was clicked
-                if (event.getButton() == MouseButton.PRIMARY && !cooldown) { // Right-click
-                    // Get the mouse position on the pane
-                    double mouseX = event.getSceneX();
-                    double mouseY = event.getSceneY();
-
-                    // Apply an offset to the Y-coordinate
-                    double offsetY = -20; // You can change this offset as needed
-
-                    // Move the ImageView to the mouse position with the Y offset
-                    MoveMenu.setLayoutX(mouseX);
-                    MoveMenu.setLayoutY(mouseY + offsetY); // Add the offset to Y
-                    MoveMenu.setVisible(true);
-                }
-            }
-        });
-        root.setOnMouseMoved(event -> {
-            double mouseX = event.getSceneX();
-            double mouseY = event.getSceneY();
-
-            // Get the current position of the ImageView
-            double imageViewX = MoveMenu.getLayoutX();
-            double imageViewY = MoveMenu.getLayoutY();
-
-            // Calculate the distance between the mouse and the ImageView
-            double distance = Math.sqrt(Math.pow(mouseX - imageViewX, 2) + Math.pow(mouseY - imageViewY, 2));
-
-            // Define a threshold distance (e.g., 100 pixels)
-            double threshold = 150;
-
-            // If the distance exceeds the threshold, hide the ImageView
-            if (distance > threshold) {
+            if (distToMoveMenu > threshold) {
                 MoveMenu.setVisible(false);
             }
         });
-        MoveMenu.setOnMouseClicked(new EventHandler<MouseEvent>() {
-            @Override
-            public void handle(MouseEvent event) {
-                // Get the Y-coordinate of the mouse click relative to the ImageView
-                double clickY = event.getY();
 
-                // ImageView height is 256 pixels, split into 4 segments of 64 pixels each
-                if (clickY <= 50) {
-                    BaseController.sounds.playButtonSound();
-                    Move();// Top segment
-                    MoveMenu.setVisible(false);
-                    cooldown = true;
-                    PauseTransition delay = new PauseTransition(Duration.seconds(0.25));
-                    delay.setOnFinished(e -> cooldown = false);
-                    delay.play();
-                } else if (clickY <= 64) {
-                    BaseController.sounds.playButtonSound();
-                    Flip(); // Second segment
-                    MoveMenu.setVisible(false);
-                    cooldown = true;
-                    PauseTransition delay = new PauseTransition(Duration.seconds(0.25));
-                    delay.setOnFinished(e -> cooldown = false);
-                    delay.play();
-                } else if (clickY <= 100) {
-                    BaseController.sounds.playButtonSound();
-                    Reveal(); // Third segment
-                    MoveMenu.setVisible(false);
-                    cooldown = true;
-                    PauseTransition delay = new PauseTransition(Duration.seconds(0.25));
-                    delay.setOnFinished(e -> cooldown = false);
-                    delay.play();
-                } else {
-                    BaseController.sounds.playButtonSound();
-                    Rotate(); // Bottom segment
-                    MoveMenu.setVisible(false);
-                    cooldown = true;
-                    PauseTransition delay = new PauseTransition(Duration.seconds(0.25));
-                    delay.setOnFinished(e -> cooldown = false);
-                    delay.play();
-                }
+        CardFaceMenu.setOnMouseClicked(event -> {
+            double clickY = event.getY();
+            BaseController.sounds.playButtonSound();
+
+            if (clickY <= 50) {
+                Shuffle();
+            } else if (clickY <= 64) {
+                Bottom();
+            } else if (clickY <= 100) {
+                Random();
+            } else {
+                Deal();
             }
         });
+
+        MoveMenu.setOnMouseClicked(event -> {
+            double clickY = event.getY();
+            BaseController.sounds.playButtonSound();
+
+            if (clickY <= 50) {
+                Move();
+            } else if (clickY <= 64) {
+                Flip();
+            } else if (clickY <= 100) {
+                Reveal();
+            } else {
+                Rotate();
+            }
+
+            MoveMenu.setVisible(false);
+            cooldown = true;
+            PauseTransition delay = new PauseTransition(Duration.seconds(0.25));
+            delay.setOnFinished(e -> cooldown = false);
+            delay.play();
+        });
     }
+
     private void Shuffle() {
         System.out.println("Shuffle method called");
     }
