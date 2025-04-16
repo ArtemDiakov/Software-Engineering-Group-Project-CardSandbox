@@ -13,6 +13,8 @@ public class DeckGroupController {
     @FXML
     private ImageView deckRoot;
     private Deck deck;
+    public double Ypos;
+    public double Xpos;
 
     public void setDeck(Deck deck) {
         this.deck = deck;
@@ -32,6 +34,8 @@ public class DeckGroupController {
 
             Point2D deckPos = deckRoot.localToScene(0, 0);
             double distToDeck = Math.hypot(mouseX - deckPos.getX(), mouseY - deckPos.getY());
+            Xpos = deckPos.getX();
+            Ypos = deckPos.getY();
 
             if (distToDeck < threshold) {
                 BaseController.closestDeckController = this;

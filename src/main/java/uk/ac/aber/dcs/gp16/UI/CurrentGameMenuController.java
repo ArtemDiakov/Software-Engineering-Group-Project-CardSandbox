@@ -40,9 +40,10 @@ public class CurrentGameMenuController extends BaseController {
         root.setOnMouseClicked(event -> {
             double mouseX = event.getSceneX();
             double mouseY = event.getSceneY();
-            double offsetY = -20;
+            double offsetY = -150;
+            double offsetX = -50;
 
-            if (event.getButton() == MouseButton.SECONDARY && !MoveMenu.isVisible()) {
+            if (event.getButton() == MouseButton.SECONDARY && !MoveMenu.isVisible() && BaseController.closestDeckController != null) {
                 // Find the node under the mouse
                 javafx.scene.Node clickedNode = event.getPickResult().getIntersectedNode();
 
@@ -61,16 +62,40 @@ public class CurrentGameMenuController extends BaseController {
                 }
 
                 // Show the CardFaceMenu
-                CardFaceMenu.setLayoutX(mouseX);
-                CardFaceMenu.setLayoutY(mouseY + offsetY);
+                CardFaceMenu.setLayoutX(BaseController.closestDeckController.Xpos + offsetX);
+                CardFaceMenu.setLayoutY(BaseController.closestDeckController.Ypos + offsetY);
                 CardFaceMenu.setVisible(true);
             }
+            if (event.getButton() == MouseButton.PRIMARY && !CardFaceMenu.isVisible() && BaseController.closestDeckController != null) {
+                // Find the node under the mouse
+                javafx.scene.Node clickedNode = event.getPickResult().getIntersectedNode();
+
+                // Check if it's a deck image
+                if (clickedNode instanceof ImageView && clickedNode.getId() != null && clickedNode.getId().equals("deckRoot")) {
+                    if (clickedNode.getUserData() instanceof DeckGroupController deckCtrl) {
+                        deckCtrl.registerAsClosestDeck();
+                    }
+                }
+
+                cooldown = true;
+
+                // Hide the other menu if it's visible
+                if (CardFaceMenu.isVisible()) {
+                    CardFaceMenu.setVisible(false);
+                }
+
+                // Show the CardFaceMenu
+                MoveMenu.setLayoutX(BaseController.closestDeckController.Xpos);
+                MoveMenu.setLayoutY(BaseController.closestDeckController.Ypos + offsetY);
+                MoveMenu.setVisible(true);
+            }
         });
+
 
         root.setOnMouseMoved(event -> {
             double mouseX = event.getSceneX();
             double mouseY = event.getSceneY();
-            double threshold = 150;
+            double threshold = 300;
 
             double distToCardMenu = Math.hypot(mouseX - CardFaceMenu.getLayoutX(), mouseY - CardFaceMenu.getLayoutY());
             double distToMoveMenu = Math.hypot(mouseX - MoveMenu.getLayoutX(), mouseY - MoveMenu.getLayoutY());
@@ -82,6 +107,7 @@ public class CurrentGameMenuController extends BaseController {
 
             if (distToMoveMenu > threshold) {
                 MoveMenu.setVisible(false);
+                cooldown = false;
             }
         });
 
@@ -139,23 +165,37 @@ public class CurrentGameMenuController extends BaseController {
 
     private void Bottom() {
         System.out.println("Bottom method called");
+        CardFaceMenu.setVisible(false);
     }
 
     private void Random() {
         System.out.println("Random method called");
+        CardFaceMenu.setVisible(false);
     }
 
     private void Deal() {
         System.out.println("Deal method called");
+        CardFaceMenu.setVisible(false);
     }
 
-    private void Move(){System.out.println("Move method called");}
+    private void Move(){
+        System.out.println("Move method called");
+        MoveMenu.setVisible(false);
+    }
 
-    private void Rotate(){System.out.println("Rotate method called");}
+    private void Rotate(){
+        System.out.println("Rotate method called");
+        MoveMenu.setVisible(false);}
 
-    private void Flip(){System.out.println("Flip method called");}
+    private void Flip(){
+        System.out.println("Flip method called");
+        MoveMenu.setVisible(false);
+    }
 
-    private void Reveal(){System.out.println("Reveal method called");}
+    private void Reveal(){
+        System.out.println("Reveal method called");
+        MoveMenu.setVisible(false);
+    }
 
     @FXML
     private void SettingsButtonPressed(){
