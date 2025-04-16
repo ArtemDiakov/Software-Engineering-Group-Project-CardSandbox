@@ -20,6 +20,8 @@ public class DeckGroupController {
         this.deck = deck;
     }
 
+    public Deck getDeck() { return deck;}
+
     @FXML
     public void initialize() {
         deckRoot.setId("deckRoot");

@@ -51,6 +51,10 @@ public class Deck {
         Cards.removeLast();
     }
 
+    public Card getBottomCard() {
+        return Cards.getFirst();     // NOTE someone should test this stuff works correctly should be in the right order for in and out throughout the code
+    }
+
     public List<Card> getCards() {
         return Cards;
     }

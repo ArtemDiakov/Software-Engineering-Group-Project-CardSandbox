@@ -67,10 +67,9 @@ public class Card {
 
     }
 
-
-
-
-
+    public String getCardName() {
+        return cardName;
+    }
 }
 
 
@@ -127,3 +126,4 @@ public class Card {
 
 
          */
+

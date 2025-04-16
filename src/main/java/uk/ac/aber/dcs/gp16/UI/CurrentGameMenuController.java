@@ -13,6 +13,7 @@ import javafx.scene.layout.StackPane;
 import javafx.util.Duration;
 import uk.ac.aber.dcs.gp16.System.Card;
 import uk.ac.aber.dcs.gp16.System.CurrentGame;
+import uk.ac.aber.dcs.gp16.System.Deck;
 
 public class CurrentGameMenuController extends BaseController {
 
@@ -29,6 +30,7 @@ public class CurrentGameMenuController extends BaseController {
     private AnchorPane root;
     private boolean cooldown = false;
     private CurrentGame currentGame = new CurrentGame();
+    DeckGroupController deckCtrl;
 
     @FXML
     public void initialize() {
@@ -166,11 +168,44 @@ public class CurrentGameMenuController extends BaseController {
     private void Bottom() {
         System.out.println("Bottom method called");
         CardFaceMenu.setVisible(false);
+
+        deckCtrl = BaseController.closestDeckController;
+        Deck deck = deckCtrl.getDeck();
+        Card topCard = deck.getTopCard();
+        Card bottomCard = deck.getBottomCard();
+
+        System.out.println("Top card: " + topCard.ShowName());
+        deck.removeTopCard();
+
+        System.out.println("Bottom card: " + bottomCard.ShowName());
+        deck.addCardAtIndex(topCard, 0);
+        bottomCard = deck.getBottomCard();
+        System.out.println("Bottom card after swap: " + bottomCard.ShowName());
+
     }
 
     private void Random() {
         System.out.println("Random method called");
         CardFaceMenu.setVisible(false);
+
+        deckCtrl = BaseController.closestDeckController;
+        Deck deck = deckCtrl.getDeck();
+        Card topCard = deck.getTopCard();
+        deck.removeTopCard();
+        int totalCards = deck.getCards().size() + gameSetup.getCurrentJokers() + 1;
+        System.out.println("Total cards in deck: " + totalCards);
+        int randIndex = (int)(Math.random() * (totalCards-1));
+        System.out.println("Random index: " + randIndex);
+        System.out.println("Top card: " + topCard.ShowName());
+        System.out.println("Card at index " + randIndex + ": " + deck.getCards().get(randIndex).ShowName());
+
+        deck.addCardAtIndex(topCard, randIndex);
+        topCard = deck.getTopCard();
+        deckCtrl.playShuffleAnimation();
+        BaseController.sounds.playShuffleSound();
+        System.out.println("Top card after swap: " + topCard.ShowName());
+        System.out.println("Card after swap at index " + randIndex + ": " + deck.getCards().get(randIndex).ShowName());
+
     }
 
     private void Deal() {
