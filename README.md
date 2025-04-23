@@ -7,9 +7,7 @@ This project is a card manipulation game where players can shuffle, move, flip, 
 1. Project Description
 2. Team
 3. Current Status
-4. How to Build and Run
-5. Prerequisites
-6. Setting Up the Project
+4. Setting Up the Project
 5. Credits for Sources
 6. License
 
@@ -74,16 +72,23 @@ The uk.ac.aber.dcs.gp16.System.Card Manipulation Game allows players to interact
 - **Upcoming:**
     - US14-US18
 
-## How to Build and Run
-
-### Prerequisites
-
 ### Setting Up the Project
 
 1. **Clone the Repository:**
    ```bash
    git clone git@gitlab.aber.ac.uk:ard38/group16.git
    cd card_Sandbox
+
+2. Open the project in IntelliJ IDEA. If it's your first time opening it, IntelliJ should detect the Maven project automatically. Look for a pop-up in the bottom right corner prompting to import Maven or enable auto-import. Click **Import** or **Enable Auto-Import** to let IntelliJ set up the project.
+
+3. **If the pop-up does not appear, or if it is accidentally closed or ignored:**
+  - Navigate to **File > Project Structure > Project** and ensure the correct SDK is selected (Java 23 or higher is recommended).
+  - Open the Maven tool window by going to **View > Tool Windows > Maven**.
+  - In the Maven window (typically on the right sidebar), click the **Reload All Maven Projects** button (circular arrow icon) to manually import the project and download dependencies.
+
+4. Confirm that Java is installed and configured in IntelliJ. If it is not, download it from the official JDK website and add it in **Project Structure > SDKs**.
+
+5. Once Maven has finished resolving dependencies and indexing is complete, you can build and run the project using IntelliJ's **Run** button.
 
 ## Credits for Sources
 
