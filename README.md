@@ -94,12 +94,16 @@ The uk.ac.aber.dcs.gp16.System.Card Manipulation Game allows players to interact
 
 - **Code**: Developed by the project team.
 - **Images and Icons**:
-    - Playing Cards: Sourced from [OpenGameArt](https://opengameart.org/content/playing-cards-vector-png).
-    - Poker Table Background: Designed by [Freepik](https://www.freepik.com/free-vector/flat-design-poker-table-background_88532181.htm), used under a [Freepik License](https://www.freepik.com).
-    - uk.ac.aber.dcs.gp16.System.Card Icons: PNG images sourced from [PNGEgg](https://www.pngegg.com/en/png-crrve) and [PNGEgg](https://www.pngegg.com/en/png-czrqi).
+  - Playing Cards:
+    - [elvgames - Playing Cards Pixelart Asset Pack](https://elvgames.itch.io/playing-cards-pixelart-asset-pack)
+    - [ddant1100 - TTRPG Legacy Cards 1](https://ddant1100.itch.io/ttrpg-legacy-cards-1)
+    - [hazmat-game-studios - Hand Drawn Playing Cards](https://hazmat-game-studios.itch.io/hand-drawn-playing-cards)
+    - [cazwolf - Pixel Fantasy Cards](https://cazwolf.itch.io/pixel-fantasy-cards)
+  - Poker Table Background: Designed by [Freepik](https://www.freepik.com/free-vector/flat-design-poker-table-background_88532181.htm), used under a [Freepik License](https://www.freepik.com).
+  - Icons: PNG images sourced from [PNGEgg #1](https://www.pngegg.com/en/png-crrve) and [PNGEgg #2](https://www.pngegg.com/en/png-czrqi).
 - **Fonts**:
     - Font used: [Press Start 2P](https://fonts.google.com/specimen/Press+Start+2P) from Google Fonts.
-- **Sound Effects and Music**: Licensed from [Freesound](https://freesound.org) and [OpenGameArt](https://opengameart.org).
+- **Sound Effects and Music**: Licensed from [Freesound](https://freesound.org) and [OpenGameArt](https://opengameart.org), [Shuffling](https://www.youtube.com/watch?v=mGlJKooVPYM&ab_channel=HDSoundEffects), [SoundFX](https://www.youtube.com/watch?v=OHSUmbCtPd4&ab_channel=RoyaltyFreeSoundFX), [Background](youtube.com/watch?v=Q7HjxOAU5Kc&ab_channel=BreakingCopyright--RoyaltyFreeMusic).
 - **UI Components**: Utilizes components from various open-source libraries.
 - **Ideas and Inspiration**: Inspired by traditional card games and modern card manipulation mechanics.
 
