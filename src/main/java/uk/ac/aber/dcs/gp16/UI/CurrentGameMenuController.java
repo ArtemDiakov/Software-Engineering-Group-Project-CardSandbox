@@ -158,6 +158,10 @@ public class CurrentGameMenuController extends BaseController {
         System.out.println("clickedNode : " + clickedNode);
         System.out.println("userData : " + userData);
 
+        if (fanOutPane != null && isDescendantOf(clickedNode, fanOutPane)) {
+            return; // Do not hide the menu
+        }
+
         // If the user clicked on a deck
         if ("deckRoot".equals(clickedNode.getId())) {
             mostRecentlySelectedDeck = (DeckGroupController) userData;
@@ -176,8 +180,17 @@ public class CurrentGameMenuController extends BaseController {
         if (clickedNode == CardFaceMenu || clickedNode == MoveMenu || clickedNode == SelectMenu) {
             return;
         }
+
         // Otherwise, clicked somewhere else — hide all menus
         hideAllMenus();
+    }
+
+    private boolean isDescendantOf(Node node, Pane potentialParent) {
+        while (node != null) {
+            if (node == potentialParent) return true;
+            node = node.getParent();
+        }
+        return false;
     }
 
     private void handleRootMouseMoved(MouseEvent event) {
