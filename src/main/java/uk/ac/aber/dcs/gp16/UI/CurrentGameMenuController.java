@@ -49,9 +49,10 @@ public class CurrentGameMenuController extends BaseController {
     private boolean isDeckFannedOut = false;
     private DeckGroupController fannedOutDeck = null;
 
-    private Node movingCardNode; // Changed to movingCardNode and made a class field.
+    private Node movingCardNode;
     private double mouseOffsetX;
     private double mouseOffsetY;
+    private Card movedCard; // Add this field to store the card being moved
 
 
 
@@ -248,9 +249,9 @@ public class CurrentGameMenuController extends BaseController {
 
         if (clickY <= 50) {
             if (isMultiSelectMode) {
-                //MoveMultiple();
+                //MoveDeck();
             } else {
-                Move(event);
+                MoveTopCard(event);
             }
         } else if (clickY <= 64) {
             if (isMultiSelectMode) {
@@ -310,7 +311,57 @@ public class CurrentGameMenuController extends BaseController {
         }
     }
 
-    private void Move(MouseEvent event) {
+    private void MoveTopCard(MouseEvent event) {
+        System.out.println("MoveTopCard method called");
+
+        if (mostRecentlySelectedDeck != null && !mostRecentlySelectedDeck.getDeck().getCards().isEmpty()) {
+            // Get the top card from the selected deck
+            movedCard = mostRecentlySelectedDeck.getDeck().getTopCard();
+
+            // Create ImageView for the moving card
+            Image cardImage;
+            if (movedCard.getFlip()) {
+                cardImage = movedCard.getCardFront();
+            } else {
+                cardImage = movedCard.getCardBack();
+            }
+            movingCardNode = new ImageView(cardImage);
+            movingCardNode.setVisible(true);
+            movingCardNode.toFront();
+
+            // Get the initial position of the deck in scene coordinates
+            double deckSceneX = mostRecentlySelectedDeck.getDeckRoot().localToScene(0, 0).getX();
+            double deckSceneY = mostRecentlySelectedDeck.getDeckRoot().localToScene(0, 0).getY();
+
+            // Set the initial position of the moving card to be on top of the deck
+            movingCardNode.setLayoutX(deckSceneX);
+            movingCardNode.setLayoutY(deckSceneY);
+
+            // Add the moving card to the root
+            root.getChildren().add(movingCardNode);
+
+            // Calculate the mouse offset relative to the card's top-left corner
+            mouseOffsetX = event.getSceneX() - movingCardNode.getLayoutX();
+            mouseOffsetY = event.getSceneY() - movingCardNode.getLayoutY();
+
+            // Start following the mouse
+            root.setOnMouseMoved(this::handleMouseMoveToMove);
+            PauseTransition delay = new PauseTransition(Duration.millis(100));
+            delay.setOnFinished(e -> root.setOnMouseClicked(this::handleMouseClickToPlaceTopCard));
+            delay.play();
+
+            // Immediately remove the top card from the Deck (logic)
+            mostRecentlySelectedDeck.getDeck().removeTopCard();
+            // Immediately update the visual of the original deck
+            mostRecentlySelectedDeck.UpdateDeckVisually();
+        }
+    }
+
+
+    private void MoveDeck(MouseEvent event) {
+        //this doesnt work properly
+
+
         System.out.println("Move method called");
 
         if (mostRecentlySelectedDeck != null) {
@@ -328,13 +379,60 @@ public class CurrentGameMenuController extends BaseController {
 
             // ⏳ Delay the click handler to avoid placing instantly
             PauseTransition delay = new PauseTransition(Duration.millis(100));
-            delay.setOnFinished(e -> root.setOnMouseClicked(this::handleMouseClickToPlace));
+            delay.setOnFinished(e -> root.setOnMouseClicked(this::handleMouseClickToPlaceDeck));
             delay.play();
         }
     }
 
+    private void handleMouseClickToPlaceTopCard(MouseEvent event) {
+        // Stop following the mouse
+        root.setOnMouseMoved(null);
+        root.setOnMouseClicked(null); // Remove the placement handler
 
-    private void handleMouseClickToPlace(MouseEvent event) {
+        // If the card was moved and placed, create a new deck
+        if (movingCardNode != null && movedCard != null) { // Ensure movedCard is not null
+            // Create a new deck on the board where the user dropped the card
+            double dropX = event.getSceneX();
+            double dropY = event.getSceneY();
+
+            // Create a new deck and place the card in it
+            Deck newDeck = new Deck(dropX, dropY);
+            newDeck.addCard(movedCard);  // Add the stored movedCard to the new deck
+
+            try {
+                FXMLLoader loader = new FXMLLoader(getClass().getResource("/FXML/DeckGroup.fxml"));
+                Pane newDeckPane = loader.load();
+                DeckGroupController newDeckController = loader.getController();
+                newDeckController.setDeck(newDeck);
+                newDeckController.UpdateDeckVisually();
+
+                newDeckPane.setLayoutX(dropX);
+                newDeckPane.setLayoutY(dropY);
+
+                // Add the new deck's visual to the root
+                root.getChildren().add(newDeckPane);
+
+            } catch (IOException e) {
+                System.err.println("Error loading DeckGroup.fxml: " + e.getMessage());
+                e.printStackTrace();
+                // Handle the error appropriately (e.g., show an alert)
+            }
+
+            System.out.println("Card placed in a new deck at X: " + dropX + ", Y: " + dropY);
+            root.getChildren().remove(movingCardNode); // Remove the moving card visual
+            movingCardNode = null; // Clear the moving card reference
+            movedCard = null; // Clear the stored moved card
+        }
+
+        // Re-enable click handling for deck selection
+        root.setOnMouseClicked(this::handleRootMouseClick); // Reattach the root mouse click handler
+    }
+
+
+
+
+
+    private void handleMouseClickToPlaceDeck(MouseEvent event) {
         // Stop following the mouse
         root.setOnMouseMoved(null);
         root.setOnMouseClicked(null); // Remove the placement handler
@@ -357,9 +455,10 @@ public class CurrentGameMenuController extends BaseController {
             double newY = event.getSceneY() - mouseOffsetY;
             movingCardNode.setLayoutX(newX);
             movingCardNode.setLayoutY(newY);
-            System.out.println("Moving Deck X: " + newX + ", Y: " + newY);
+            System.out.println("Moving Deck/card X: " + newX + ", Y: " + newY);
         }
     }
+
 
     private void Rotate(){
         System.out.println("Rotate method called");
@@ -404,9 +503,14 @@ public class CurrentGameMenuController extends BaseController {
         System.out.println("Shuffle method called from CurrentGameMenuController");
 
         if (BaseController.closestDeckController != null) {
-            mostRecentlySelectedDeck.ShuffleDeck(); // Shuffle the actual deck
+            if (mostRecentlySelectedDeck.getDeck().getCards().size() > 1) {
+                mostRecentlySelectedDeck.ShuffleDeck(); // Shuffle the actual deck
+                mostRecentlySelectedDeck.UpdateDeckVisually();
+            } else {
+                System.out.println("Deck has one or zero cards. Shuffle operation has no effect.");
+                // Optionally, provide visual feedback
+            }
             hideAllMenus();
-            mostRecentlySelectedDeck.UpdateDeckVisually();
         } else {
             System.out.println("No deck selected for shuffling!");
         }
@@ -415,18 +519,26 @@ public class CurrentGameMenuController extends BaseController {
     private void Bottom() {
         System.out.println("Bottom method called");
 
-        System.out.println("Old bottom card was : " + mostRecentlySelectedDeck.getDeck().getBottomCard().getCardName());
-
-        mostRecentlySelectedDeck.playShuffleAnimation();  // Play this animation for visual feedback (might want to use another one)
-        hideAllMenus();
-
         Deck deck = mostRecentlySelectedDeck.getDeck();
+        if (deck.getCards().size() > 1) {
+            System.out.println("Old bottom card was : " + deck.getBottomCard().getCardName());
 
-        Card topCard = deck.getTopCard();
-        deck.removeTopCard();                    // Remove from top
-        deck.addCardAtIndex(topCard, 0);         // Add top card to the bottom
+            mostRecentlySelectedDeck.playShuffleAnimation();
+            hideAllMenus();
 
-        mostRecentlySelectedDeck.UpdateDeckVisually();
+            Card topCard = deck.getTopCard();
+            deck.removeTopCard();                    // Remove from top
+            deck.addCardAtIndex(topCard, 0);         // Add top card to the bottom
+
+            mostRecentlySelectedDeck.UpdateDeckVisually();
+        } else if (deck.getCards().size() == 1) {
+            System.out.println("Deck has only one card. Bottom operation has no effect.");
+            hideAllMenus();
+            // Optionally, you could provide some visual feedback that the action had no effect.
+        } else {
+            System.out.println("Deck is empty. Bottom operation has no effect.");
+            hideAllMenus();
+        }
     }
 
     private void Random() {
@@ -434,24 +546,28 @@ public class CurrentGameMenuController extends BaseController {
         CardFaceMenu.setVisible(false);
 
         Deck deck = mostRecentlySelectedDeck.getDeck();
-        Card topCard = deck.getTopCard();
-        deck.removeTopCard();
-        int totalCards = deck.getCards().size() + gameSetup.getCurrentJokers();
-        System.out.println("Total cards in deck: " + totalCards);
-        int randIndex = (int)(Math.random() * (totalCards-1));
-        System.out.println("Random index: " + randIndex);
-        System.out.println("Top card: " + topCard.ShowName());
-        System.out.println("Card at index " + randIndex + ": " + deck.getCards().get(randIndex).ShowName());
-        System.out.println(totalCards-1);
-        deck.addCardAtIndex(topCard, randIndex);
-        topCard = deck.getTopCard();
-        mostRecentlySelectedDeck.playShuffleAnimation();
-        BaseController.sounds.playShuffleSound();
-        mostRecentlySelectedDeck.UpdateDeckVisually();
+        if (deck.getCards().size() > 1) {
+            Card topCard = deck.getTopCard();
+            deck.removeTopCard();
+            int totalCards = deck.getCards().size() + gameSetup.getCurrentJokers();
+            System.out.println("Total cards in deck: " + totalCards);
+            int randIndex = (int)(Math.random() * (totalCards-1));
+            System.out.println("Random index: " + randIndex);
+            System.out.println("Top card: " + topCard.ShowName());
+            System.out.println("Card at index " + randIndex + ": " + deck.getCards().get(randIndex).ShowName());
+            System.out.println(totalCards-1);
+            deck.addCardAtIndex(topCard, randIndex);
+            topCard = deck.getTopCard();
+            mostRecentlySelectedDeck.playShuffleAnimation();
+            BaseController.sounds.playShuffleSound();
+            mostRecentlySelectedDeck.UpdateDeckVisually();
 
-        System.out.println("Top card after swap: " + topCard.ShowName());
-        System.out.println("Card after swap at index " + randIndex + ": " + deck.getCards().get(randIndex).ShowName());
-
+            System.out.println("Top card after swap: " + topCard.ShowName());
+            System.out.println("Card after swap at index " + randIndex + ": " + deck.getCards().get(randIndex).ShowName());
+        } else if (deck.getCards().size() <= 1) {
+            System.out.println("Deck has one or zero cards. Random operation has no effect.");
+            // Optionally, provide visual feedback
+        }
     }
 
     private void Deal() {

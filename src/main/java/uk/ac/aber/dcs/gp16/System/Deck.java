@@ -13,8 +13,8 @@ import java.util.*;
 
 public class Deck {
     private List<Card> Cards; // List to store the cards in the deck
-    private int positionX;
-    private int positionY;
+    private double positionX;
+    private double positionY;
 
     private Timer RevealTimer = new Timer();
 
@@ -27,7 +27,7 @@ public class Deck {
     }
 
 
-    public Deck(int positionX_Passed, int positionY_Passed){
+    public Deck(double positionX_Passed, double positionY_Passed){
         this.Cards = new ArrayList<>();
         this.positionX = positionX_Passed;
         this.positionY = positionY_Passed;
@@ -42,6 +42,10 @@ public class Deck {
         // Display the decks top card each time new card is added
 
 
+    }
+
+    public void addCard(Card card) {
+        Cards.add(card);
     }
 
 

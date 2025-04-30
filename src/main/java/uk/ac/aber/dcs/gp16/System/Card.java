@@ -53,6 +53,21 @@ public class Card {
     public void faceCardDown() {isFaceShowingUp = false;}
     public boolean getFlip() {return isFaceShowingUp;}
 
+    public Image getCardBack() {
+        return cardBack;
+    }
+
+    public void setCardBack(Image cardBack) {
+        this.cardBack = cardBack;
+    }
+
+    public Image getCardFront() {
+        return cardFront;
+    }
+
+    public void setCardFront(Image cardFront) {
+        this.cardFront = cardFront;
+    }
 
     public Image returnFacingImageOfCard(){
         if (isFaceShowingUp) {
@@ -72,7 +87,7 @@ public class Card {
     private ImageView cardImageView; // Declare a field to store the ImageView reference
     // We use this to avoid redrawing all
 
-    public void drawCard(int posX, int posY, GameSetup gameSetup, AnchorPane root) {
+    public void drawCard(double posX, double posY, GameSetup gameSetup, AnchorPane root) {
         System.out.println("Card Name: " + cardName);
 
 
