@@ -73,7 +73,7 @@ public class Deck {
 
             // Get the controller and inject this Deck
             DeckGroupController controller = loader.getController();
-            controller.setDeck(this); // ✅ now the controller knows which Deck it belongs to
+            controller.setDeck(this);
 
             // Position the group
             deckVisual.setLayoutX(this.positionX);

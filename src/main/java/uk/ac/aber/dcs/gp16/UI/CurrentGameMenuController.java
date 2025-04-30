@@ -221,6 +221,10 @@ public class CurrentGameMenuController extends BaseController {
     private void Flip(){
         System.out.println("Flip method called");
 
+        mostRecentlySelectedDeck.getDeck().flipDeck();
+        mostRecentlySelectedDeck.UpdateDeckVisually();
+
+
         //deckRoot.setImage(BaseController.gameSetup.getCardsBack());
 
         hideAllMenus();
@@ -244,32 +248,35 @@ public class CurrentGameMenuController extends BaseController {
         System.out.println("Shuffle method called from CurrentGameMenuController");
 
         if (BaseController.closestDeckController != null) {
-            DeckGroupController deckCtrl = BaseController.closestDeckController;
-            deckCtrl.ShuffleDeck(); // Shuffle the actual deck
-            CardFaceMenu.setVisible(false);
+            mostRecentlySelectedDeck.ShuffleDeck(); // Shuffle the actual deck
+            hideAllMenus();
+            mostRecentlySelectedDeck.UpdateDeckVisually();
         } else {
             System.out.println("No deck selected for shuffling!");
         }
+
+
     }
 
 
 
     private void Bottom() {
         System.out.println("Bottom method called");
-        CardFaceMenu.setVisible(false);
 
-        mostRecentlySelectedDeck = BaseController.closestDeckController;
+        System.out.println("Old bottom card was : " + mostRecentlySelectedDeck.getDeck().getBottomCard().getCardName());
+
+        mostRecentlySelectedDeck.playShuffleAnimation();  // Play this animation for visual feedback (might want to use another one)
+        hideAllMenus();
+
+
         Deck deck = mostRecentlySelectedDeck.getDeck();
+
         Card topCard = deck.getTopCard();
-        Card bottomCard = deck.getBottomCard();
+        deck.removeTopCard();                    // Remove from top
+        deck.addCardAtIndex(topCard, 0);         // Add top card to the bottom
 
-        System.out.println("Top card: " + topCard.ShowName());
-        deck.removeTopCard();
 
-        System.out.println("Bottom card: " + bottomCard.ShowName());
-        deck.addCardAtIndex(topCard, 0);
-        bottomCard = deck.getBottomCard();
-        System.out.println("Bottom card after swap: " + bottomCard.ShowName());
+        mostRecentlySelectedDeck.UpdateDeckVisually();
 
     }
 
@@ -277,7 +284,6 @@ public class CurrentGameMenuController extends BaseController {
         System.out.println("Random method called");
         CardFaceMenu.setVisible(false);
 
-        mostRecentlySelectedDeck = BaseController.closestDeckController;
         Deck deck = mostRecentlySelectedDeck.getDeck();
         Card topCard = deck.getTopCard();
         deck.removeTopCard();

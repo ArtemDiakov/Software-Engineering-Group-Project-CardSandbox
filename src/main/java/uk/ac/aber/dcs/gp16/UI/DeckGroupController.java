@@ -90,9 +90,9 @@ public class DeckGroupController {
     }
      */
 
+    // NOTE NEED TO UPDATE CARD COUNT
     public void UpdateDeckVisually(){
-        deckRoot.setImage(BaseController.gameSetup.getCardsBack());
-
+        deckRoot.setImage(deck.getTopCard().returnFacingImageOfCard());
     }
 
 

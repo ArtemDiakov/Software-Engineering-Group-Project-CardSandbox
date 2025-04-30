@@ -50,6 +50,16 @@ public class Card {
 
     public void alternateFlip() {isFaceShowingUp = !isFaceShowingUp;}
     public boolean getFlip() {return isFaceShowingUp;}
+
+
+    public Image returnFacingImageOfCard(){
+        if (isFaceShowingUp) {
+            return cardFront;
+        } else {
+            return cardBack;
+        }
+    }
+
 // TODO
     // Reveal
     // Add rotate to the cards
