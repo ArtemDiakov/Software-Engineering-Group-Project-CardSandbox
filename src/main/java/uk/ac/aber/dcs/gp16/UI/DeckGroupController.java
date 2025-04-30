@@ -36,8 +36,20 @@ public class DeckGroupController {
         deckRoot.setUserData(this); // optional, if you're using it elsewhere
         deckRoot.setImage(BaseController.gameSetup.getCardsBack());
         if (BaseController.gameSetup.preset == 2) {
-            deckRoot.setFitHeight(128);
-            deckRoot.setFitWidth(128);
+            deckRoot.setFitHeight(120);
+            deckRoot.setFitWidth(120);
+        }
+        if (BaseController.gameSetup.preset == 1) {
+            deckRoot.setFitHeight(90);
+            deckRoot.setFitWidth(90);
+        }
+        if (BaseController.gameSetup.preset == 3) {
+            deckRoot.setFitHeight(90);
+            deckRoot.setFitWidth(90);
+        }
+        if (BaseController.gameSetup.preset == 0) {
+            deckRoot.setFitHeight(100);
+            deckRoot.setFitWidth(100);
         }
 
         // Set this DeckGroupController as the "selected deck"
