@@ -21,8 +21,6 @@ import java.util.List;
 
 public class CurrentGameMenuController extends BaseController {
 
-
-
     // The menus are on the screen but the menu is controlled from here
     // @FXML menus fx:id name spelt correctly will get that menu
     @FXML
@@ -40,6 +38,8 @@ public class CurrentGameMenuController extends BaseController {
     private boolean cooldown = false;
     private CurrentGame currentGame = new CurrentGame();
     DeckGroupController mostRecentlySelectedDeck;
+    private boolean isMultiSelectMode = false;
+
 
     private List<ImageView> allMenus; // This records all menus
 
@@ -85,8 +85,6 @@ public class CurrentGameMenuController extends BaseController {
         }
     }
 
-
-
     private void handleRootMouseClick(MouseEvent event) {
         double mouseX = event.getSceneX();
         double mouseY = event.getSceneY();
@@ -123,14 +121,9 @@ public class CurrentGameMenuController extends BaseController {
         if (clickedNode == CardFaceMenu || clickedNode == MoveMenu || clickedNode == SelectMenu) {
             return;
         }
-
         // Otherwise, clicked somewhere else — hide all menus
         hideAllMenus();
     }
-
-
-
-
 
     private void handleRootMouseMoved(MouseEvent event) {
         double mouseX = event.getSceneX();
@@ -156,13 +149,25 @@ public class CurrentGameMenuController extends BaseController {
         BaseController.sounds.playButtonSound();
 
         if (clickY <= 50) {
-            Move();
+            if (isMultiSelectMode) {
+                //MoveMultiple();
+            } else {
+                Move();
+            }
         } else if (clickY <= 64) {
-            Flip();
+            if (isMultiSelectMode) {
+                //FlipMultiple();
+            } else {
+                Flip();
+            }
         } else if (clickY <= 100) {
-            Reveal();
+            if (isMultiSelectMode) {
+                //RevealMultiple();
+            } else {
+                Reveal();
+            }
         } else {
-            Rotate();
+            Rotate(); // Assume rotate works the same in both modes for now
         }
 
         MoveMenu.setVisible(false);
@@ -172,6 +177,7 @@ public class CurrentGameMenuController extends BaseController {
         delay.setOnFinished(e -> cooldown = false);
         delay.play();
     }
+
 
     private void handleCardFaceMenuClick(MouseEvent event) {
         double clickY = event.getY();
@@ -188,33 +194,24 @@ public class CurrentGameMenuController extends BaseController {
         }
     }
 
-
-
-
-
-
     private void handleSelectMenuClick(MouseEvent event) {
         double clickY = event.getY();
-//        BaseController.sounds.playButtonSound();
+        BaseController.sounds.playButtonSound();
 
         if (clickY <= 70) {
             System.out.println("Select single");
+            isMultiSelectMode = false;
 
             makeMenuAppearButHideTheOthers(MoveMenu, SelectMenu.getLayoutX(), SelectMenu.getLayoutY());
 
-
         } else {
             System.out.println("Select multiple");
+            isMultiSelectMode = true;
+
+            // Show the same MoveMenu, but it should behave differently
+            makeMenuAppearButHideTheOthers(MoveMenu, SelectMenu.getLayoutX(), SelectMenu.getLayoutY());
         }
     }
-
-
-
-
-
-
-
-
 
 
     private void Move(){
@@ -232,24 +229,15 @@ public class CurrentGameMenuController extends BaseController {
         mostRecentlySelectedDeck.getDeck().flipDeck();
         mostRecentlySelectedDeck.UpdateDeckVisually();
 
-
         //deckRoot.setImage(BaseController.gameSetup.getCardsBack());
 
         hideAllMenus();
-
-
-
-
-
     }
 
     private void Reveal(){
         System.out.println("Reveal method called");
         MoveMenu.setVisible(false);
     }
-
-
-
 
     // NOTE Shuffle, bottom, random and deal
     private void Shuffle() {
@@ -262,11 +250,7 @@ public class CurrentGameMenuController extends BaseController {
         } else {
             System.out.println("No deck selected for shuffling!");
         }
-
-
     }
-
-
 
     private void Bottom() {
         System.out.println("Bottom method called");
@@ -276,16 +260,13 @@ public class CurrentGameMenuController extends BaseController {
         mostRecentlySelectedDeck.playShuffleAnimation();  // Play this animation for visual feedback (might want to use another one)
         hideAllMenus();
 
-
         Deck deck = mostRecentlySelectedDeck.getDeck();
 
         Card topCard = deck.getTopCard();
         deck.removeTopCard();                    // Remove from top
         deck.addCardAtIndex(topCard, 0);         // Add top card to the bottom
 
-
         mostRecentlySelectedDeck.UpdateDeckVisually();
-
     }
 
     private void Random() {
@@ -311,22 +292,14 @@ public class CurrentGameMenuController extends BaseController {
 
     }
 
-
     private void Deal() {
         System.out.println("Deal method called");
         CardFaceMenu.setVisible(false);
     }
-
-
-
-
-
 
     @FXML
     private void SettingsButtonPressed(){
         sounds.playButtonSound();
         sceneManager.changeScene("SettingsMenu.fxml");
     }
-
-
 }
