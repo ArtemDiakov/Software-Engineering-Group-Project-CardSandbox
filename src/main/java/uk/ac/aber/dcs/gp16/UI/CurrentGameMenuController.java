@@ -46,6 +46,8 @@ public class CurrentGameMenuController extends BaseController {
     private boolean isMultiSelectMode = false;
     private Pane fanOutPane = new Pane(); // Container for fan-out cards
     private Map<ImageView, Card> imageViewCardMap = new HashMap<>();
+    private boolean isDeckFannedOut = false;
+    private DeckGroupController fannedOutDeck = null;
 
     private List<ImageView> allMenus; // This records all menus
 
@@ -118,7 +120,25 @@ public class CurrentGameMenuController extends BaseController {
 
         deckController.getDeckRoot().setVisible(false);
 
+        // Track fanned-out state
+        isDeckFannedOut = true;
+        fannedOutDeck = deckController;
+
         root.getChildren().add(fanOutPane);
+    }
+
+    private void collapseFannedOutDeck() {
+        if (fanOutPane != null) {
+            root.getChildren().remove(fanOutPane); // <== This is what's missing
+            fanOutPane = null;
+        }
+
+        if (fannedOutDeck != null) {
+            fannedOutDeck.getDeckRoot().setVisible(true);
+        }
+
+        isDeckFannedOut = false;
+        fannedOutDeck = null;
     }
 
     private void makeMenuAppearButHideTheOthers(ImageView menuToShow, double posToAppearX, double posToAppearY) {
@@ -141,15 +161,15 @@ public class CurrentGameMenuController extends BaseController {
     }
 
     private void handleRootMouseClick(MouseEvent event) {
-        double mouseX = event.getSceneX();
-        double mouseY = event.getSceneY();
-
         double offsetY = 0;
         double offsetX = -100;
 
         javafx.scene.Node clickedNode = event.getPickResult().getIntersectedNode();
         if (clickedNode == null) {
             hideAllMenus();
+            if (isDeckFannedOut && fannedOutDeck != null) {
+                collapseFannedOutDeck();
+            }
             return;
         }
 
@@ -158,8 +178,9 @@ public class CurrentGameMenuController extends BaseController {
         System.out.println("clickedNode : " + clickedNode);
         System.out.println("userData : " + userData);
 
+        // If clicked inside the fanOutPane, ignore
         if (fanOutPane != null && isDescendantOf(clickedNode, fanOutPane)) {
-            return; // Do not hide the menu
+            return;
         }
 
         // If the user clicked on a deck
@@ -181,8 +202,11 @@ public class CurrentGameMenuController extends BaseController {
             return;
         }
 
-        // Otherwise, clicked somewhere else — hide all menus
+        // Otherwise, clicked somewhere else — hide menus and collapse deck if needed
         hideAllMenus();
+        if (isDeckFannedOut && fannedOutDeck != null) {
+            collapseFannedOutDeck();
+        }
     }
 
     private boolean isDescendantOf(Node node, Pane potentialParent) {
