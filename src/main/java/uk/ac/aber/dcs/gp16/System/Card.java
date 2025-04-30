@@ -48,7 +48,7 @@ public class Card {
         return pressed.getTime();
     }
 
-    public void alternateFlip() {isFaceShowingUp = !isFaceShowingUp;}
+    public void flipCard() {isFaceShowingUp = !isFaceShowingUp;}
     public boolean getFlip() {return isFaceShowingUp;}
 
 

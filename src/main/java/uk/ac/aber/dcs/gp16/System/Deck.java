@@ -120,20 +120,8 @@ public class Deck {
     public void flipDeck(){
         for (Card card : Cards)
         {
-            card.alternateFlip();
+            card.flipCard();
         }
-    }
-
-
-
-    public void revealDeck(){
-        flipDeck(); //flips the deck to reveal
-        RevealTimer.schedule(new TimerTask() { //sets a timertask to flip the deck back over after 5 seconds have passed
-            @Override
-            public void run() {
-                flipDeck();
-            }
-        }, 5000);
     }
 
 
