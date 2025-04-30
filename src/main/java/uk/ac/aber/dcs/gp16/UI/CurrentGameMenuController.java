@@ -222,7 +222,7 @@ public class CurrentGameMenuController extends BaseController {
     private void Flip(){
         System.out.println("Flip method called");
 
-        mostRecentlySelectedDeck.getDeck().flipDeck();
+        mostRecentlySelectedDeck.getDeck().getTopCard().flipCard();
         mostRecentlySelectedDeck.UpdateDeckVisually();
 
 
@@ -238,7 +238,16 @@ public class CurrentGameMenuController extends BaseController {
 
     private void Reveal(){
         System.out.println("Reveal method called");
-        MoveMenu.setVisible(false);
+
+        if (!mostRecentlySelectedDeck.getDeck().getTopCard().getFlip()) {
+            Flip();
+        }
+
+
+        hideAllMenus();
+
+
+
     }
 
 
@@ -288,17 +297,19 @@ public class CurrentGameMenuController extends BaseController {
         Deck deck = mostRecentlySelectedDeck.getDeck();
         Card topCard = deck.getTopCard();
         deck.removeTopCard();
-        int totalCards = deck.getCards().size() + gameSetup.getCurrentJokers() + 1;
+        int totalCards = deck.getCards().size() + gameSetup.getCurrentJokers();
         System.out.println("Total cards in deck: " + totalCards);
         int randIndex = (int)(Math.random() * (totalCards-1));
         System.out.println("Random index: " + randIndex);
         System.out.println("Top card: " + topCard.ShowName());
         System.out.println("Card at index " + randIndex + ": " + deck.getCards().get(randIndex).ShowName());
-
+        System.out.println(totalCards-1);
         deck.addCardAtIndex(topCard, randIndex);
         topCard = deck.getTopCard();
         mostRecentlySelectedDeck.playShuffleAnimation();
         BaseController.sounds.playShuffleSound();
+        mostRecentlySelectedDeck.UpdateDeckVisually();
+
         System.out.println("Top card after swap: " + topCard.ShowName());
         System.out.println("Card after swap at index " + randIndex + ": " + deck.getCards().get(randIndex).ShowName());
 

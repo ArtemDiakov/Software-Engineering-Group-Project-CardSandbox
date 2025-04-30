@@ -58,7 +58,7 @@ public class DeckTests {
         deck.addCard(gameSetup, 2);
         deck.addCard(gameSetup, 3);
 
-        deck.revealDeck();
+
 
         // Ensure the top card is flipped initially
         assertTrue(deck.getTopCard().getFlip(), "Top card should be flipped immediately after reveal");
