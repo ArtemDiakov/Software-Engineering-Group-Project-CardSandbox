@@ -14,18 +14,18 @@ Hours: 2
 
 Action 3: US5.5 System Testing (Perform System Test)
 
-Hours: 1
+Hours: 0
 
-Action 4: Write System Tests for US7 & US10 & US11.
+Action 4: Write System Tests for US7, US10, US11, and US18.
 
-Hours: 1
+Hours: 2
 
 Other project work
 ================
 
 Manage gitlab and reassign all tasks + complete review minutes and tutorial minutes (template)
 
-Hours: 0
+Hours: 3
 
 Attended online meeting with kes36 and ewb5.
 
@@ -35,4 +35,4 @@ Attended internal meeting for sprint review.
 
 Hours: 2
 
-Total hours: 6
+Total hours: 10
