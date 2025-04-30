@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+
+<StackPane prefHeight="94.0" prefWidth="96.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="uk.ac.aber.dcs.gp16.UI.CardController">
+    <children>
+        <ImageView id="cardImage" fx:id="cardRoot" fitHeight="94.0" fitWidth="96.0" preserveRatio="true">
+         <image>
+            <Image url="@../ASSETS/NewCards/DefaultStyle/BackofCard.png" />
+         </image></ImageView>
+    </children>
+</StackPane>

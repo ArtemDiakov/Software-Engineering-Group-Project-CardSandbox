@@ -4,6 +4,7 @@ import javafx.animation.PauseTransition;
 import javafx.animation.SequentialTransition;
 import javafx.animation.TranslateTransition;
 import javafx.fxml.FXML;
+import javafx.scene.Node;
 import javafx.scene.image.ImageView;
 import javafx.scene.input.MouseEvent;
 import javafx.util.Duration;
@@ -132,5 +133,9 @@ public class DeckGroupController {
         });
 
         pause.play(); // Start the timer
+    }
+
+    public Node getDeckRoot() {
+        return deckRoot; // Now correct: ImageView IS a Node
     }
 }

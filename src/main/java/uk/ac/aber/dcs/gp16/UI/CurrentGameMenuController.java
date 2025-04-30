@@ -3,6 +3,8 @@ package uk.ac.aber.dcs.gp16.UI;
 import javafx.animation.PauseTransition;
 import javafx.event.EventHandler;
 import javafx.fxml.FXML;
+import javafx.fxml.FXMLLoader;
+import javafx.scene.Node;
 import javafx.scene.control.Label;
 import javafx.scene.image.Image;
 import javafx.scene.image.ImageView;
@@ -16,8 +18,11 @@ import uk.ac.aber.dcs.gp16.System.Card;
 import uk.ac.aber.dcs.gp16.System.CurrentGame;
 import uk.ac.aber.dcs.gp16.System.Deck;
 
+import java.io.IOException;
 import java.util.Arrays;
+import java.util.HashMap;
 import java.util.List;
+import java.util.Map;
 
 public class CurrentGameMenuController extends BaseController {
 
@@ -32,14 +37,15 @@ public class CurrentGameMenuController extends BaseController {
     @FXML
     private ImageView SelectMenu;
 
-
     @FXML
     private AnchorPane root;
     private boolean cooldown = false;
     private CurrentGame currentGame = new CurrentGame();
     DeckGroupController mostRecentlySelectedDeck;
-    private boolean isMultiSelectMode = false;
 
+    private boolean isMultiSelectMode = false;
+    private Pane fanOutPane = new Pane(); // Container for fan-out cards
+    private Map<ImageView, Card> imageViewCardMap = new HashMap<>();
 
     private List<ImageView> allMenus; // This records all menus
 
@@ -65,6 +71,55 @@ public class CurrentGameMenuController extends BaseController {
 
     }
 
+    private void showFanOutCards(DeckGroupController deckController) {
+        Deck deck = deckController.getDeck();
+        List<Card> cards = deck.getCards();
+
+        if (fanOutPane != null) {
+            root.getChildren().remove(fanOutPane);
+        }
+
+        fanOutPane = new Pane();
+        fanOutPane.setPickOnBounds(false);
+
+        double cardWidth = 96;
+        double cardHeight = 94;
+        double overlapX = 25;   // Overlap horizontally
+        double overlapY = 30;   // Space vertically between rows
+        int cardsPerRow = 29;   // Max cards in each row
+
+        double startX = 20; // Distance from left edge
+        double startY = 20; // Distance from top edge
+
+        for (int i = 0; i < cards.size(); i++) {
+            Card card = cards.get(i);
+
+            FXMLLoader loader = new FXMLLoader(getClass().getResource("/FXML/Card.fxml"));
+            StackPane cardPane;
+            try {
+                cardPane = loader.load();
+            } catch (IOException e) {
+                System.out.println("Failed to load Card.fxml: " + e.getMessage());
+                continue;
+            }
+
+            // Determine row and column
+            int row = i / cardsPerRow;
+            int col = i % cardsPerRow;
+
+            double x = startX + col * overlapX;
+            double y = startY + row * overlapY;
+
+            cardPane.setLayoutX(x);
+            cardPane.setLayoutY(y);
+
+            fanOutPane.getChildren().add(cardPane);
+        }
+
+        deckController.getDeckRoot().setVisible(false);
+
+        root.getChildren().add(fanOutPane);
+    }
 
     private void makeMenuAppearButHideTheOthers(ImageView menuToShow, double posToAppearX, double posToAppearY) {
         for (ImageView menu : allMenus) {
@@ -203,16 +258,14 @@ public class CurrentGameMenuController extends BaseController {
             isMultiSelectMode = false;
 
             makeMenuAppearButHideTheOthers(MoveMenu, SelectMenu.getLayoutX(), SelectMenu.getLayoutY());
-
         } else {
             System.out.println("Select multiple");
             isMultiSelectMode = true;
 
-            // Show the same MoveMenu, but it should behave differently
             makeMenuAppearButHideTheOthers(MoveMenu, SelectMenu.getLayoutX(), SelectMenu.getLayoutY());
+            showFanOutCards(mostRecentlySelectedDeck); // ← Add this
         }
     }
-
 
     private void Move(){
         System.out.println("Move method called");
