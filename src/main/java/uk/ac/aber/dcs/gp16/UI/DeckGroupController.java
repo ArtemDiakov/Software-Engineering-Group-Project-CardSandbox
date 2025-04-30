@@ -11,6 +11,9 @@ import uk.ac.aber.dcs.gp16.System.Card;
 import uk.ac.aber.dcs.gp16.System.Deck;
 import javafx.geometry.Point2D;
 
+import java.util.HashMap;
+import java.util.Map;
+
 public class DeckGroupController {
     @FXML
     private ImageView deckRoot;
@@ -106,20 +109,28 @@ public class DeckGroupController {
     public void revealDeck() {
         System.out.println("Reveal method called");
 
+        // Store original flip states
+        Map<Card, Boolean> originalStates = new HashMap<>();
         for (Card card : deck.getCards()) {
-            card.faceCardUp();
+            originalStates.put(card, card.getFlip());
+            if (!card.getFlip()) {
+                card.faceCardUp();
+            }
         }
-        UpdateDeckVisually(); // Show the back of the card
-        // Use PauseTransition for the 3-second delay.
+
+        UpdateDeckVisually(); // Update display to show all cards face-up
+
+        // Pause for 5 seconds before restoring original states
         PauseTransition pause = new PauseTransition(Duration.seconds(5));
         pause.setOnFinished(event -> {
             for (Card card : deck.getCards()) {
-                card.faceCardDown();
+                if (!originalStates.get(card)) {
+                    card.faceCardDown(); // Restore only if it was originally face-down
+                }
             }
-            UpdateDeckVisually(); // Update the display.
+            UpdateDeckVisually(); // Update the display again
         });
-        pause.play(); // Start the timer.
+
+        pause.play(); // Start the timer
     }
-
-
 }
