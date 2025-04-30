@@ -224,7 +224,13 @@ public class CurrentGameMenuController extends BaseController {
         mostRecentlySelectedDeck.getDeck().flipDeck();
         mostRecentlySelectedDeck.UpdateDeckVisually();
 
+
+        //deckRoot.setImage(BaseController.gameSetup.getCardsBack());
+
         hideAllMenus();
+
+
+
 
 
     }
@@ -259,6 +265,8 @@ public class CurrentGameMenuController extends BaseController {
 
         System.out.println("Old bottom card was : " + mostRecentlySelectedDeck.getDeck().getBottomCard().getCardName());
 
+        mostRecentlySelectedDeck.playShuffleAnimation();  // Play this animation for visual feedback (might want to use another one)
+        hideAllMenus();
 
 
         Deck deck = mostRecentlySelectedDeck.getDeck();
@@ -267,14 +275,14 @@ public class CurrentGameMenuController extends BaseController {
         deck.removeTopCard();                    // Remove from top
         deck.addCardAtIndex(topCard, 0);         // Add top card to the bottom
 
-        hideAllMenus();
-        mostRecentlySelectedDeck.playShuffleAnimation();  // Play this animation for visual feedback (might want to use another one)
+
         mostRecentlySelectedDeck.UpdateDeckVisually();
+
     }
 
     private void Random() {
         System.out.println("Random method called");
-
+        CardFaceMenu.setVisible(false);
 
         Deck deck = mostRecentlySelectedDeck.getDeck();
         Card topCard = deck.getTopCard();
@@ -288,15 +296,12 @@ public class CurrentGameMenuController extends BaseController {
 
         deck.addCardAtIndex(topCard, randIndex);
         topCard = deck.getTopCard();
+        mostRecentlySelectedDeck.playShuffleAnimation();
         BaseController.sounds.playShuffleSound();
         System.out.println("Top card after swap: " + topCard.ShowName());
         System.out.println("Card after swap at index " + randIndex + ": " + deck.getCards().get(randIndex).ShowName());
 
-        hideAllMenus();
-        mostRecentlySelectedDeck.playShuffleAnimation();
-        mostRecentlySelectedDeck.UpdateDeckVisually();
     }
-
 
 
     private void Deal() {
