@@ -10,7 +10,7 @@ Hours: 0
 
 Action 2: PS21 Change Naming Conventions for Assets
 
-Hours: 0
+Hours: 2
 
 Other project work
 ================
@@ -27,4 +27,4 @@ Attended internal meeting for sprint review.
 
 Hours: 2
 
-Total hours: 3
+Total hours: 5
