@@ -16,7 +16,7 @@ Action 3: US5.5 System Testing (Perform System Test)
 
 Hours: 1
 
-Action 4: Write System Tests for US7 & US10.
+Action 4: Write System Tests for US7 & US10 & US11.
 
 Hours: 1
 
