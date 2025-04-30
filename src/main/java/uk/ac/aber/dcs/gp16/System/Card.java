@@ -49,6 +49,8 @@ public class Card {
     }
 
     public void flipCard() {isFaceShowingUp = !isFaceShowingUp;}
+    public void faceCardUp() {isFaceShowingUp = true;}
+    public void faceCardDown() {isFaceShowingUp = false;}
     public boolean getFlip() {return isFaceShowingUp;}
 
 

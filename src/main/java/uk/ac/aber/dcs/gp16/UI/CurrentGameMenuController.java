@@ -237,15 +237,24 @@ public class CurrentGameMenuController extends BaseController {
     private void Reveal(){
         System.out.println("Reveal method called");
 
-        if (!mostRecentlySelectedDeck.getDeck().getTopCard().getFlip()) {
-            Flip();
+        Deck deck = mostRecentlySelectedDeck.getDeck(); // Get the deck.
+        Card topCard = deck.getTopCard(); // Get the top card.
+
+        if (!topCard.getFlip()) { // Check if the top card is face down.
+            topCard.flipCard();
+            mostRecentlySelectedDeck.UpdateDeckVisually(); // Show the back of the card
+            // Use PauseTransition for the 3-second delay.
+            PauseTransition pause = new PauseTransition(Duration.seconds(5));
+            pause.setOnFinished(event -> {
+                topCard.flipCard(); // Use the new flipCard method.
+                mostRecentlySelectedDeck.UpdateDeckVisually(); // Update the display.
+                hideAllMenus();
+            });
+            pause.play(); // Start the timer.
+        } else {
+            mostRecentlySelectedDeck.UpdateDeckVisually(); // Show the front
+            hideAllMenus();
         }
-
-
-        hideAllMenus();
-
-
-
     }
 
     // NOTE Shuffle, bottom, random and deal

@@ -1,11 +1,13 @@
 package uk.ac.aber.dcs.gp16.UI;
 
+import javafx.animation.PauseTransition;
 import javafx.animation.SequentialTransition;
 import javafx.animation.TranslateTransition;
 import javafx.fxml.FXML;
 import javafx.scene.image.ImageView;
 import javafx.scene.input.MouseEvent;
 import javafx.util.Duration;
+import uk.ac.aber.dcs.gp16.System.Card;
 import uk.ac.aber.dcs.gp16.System.Deck;
 import javafx.geometry.Point2D;
 
@@ -20,14 +22,16 @@ public class DeckGroupController {
         this.deck = deck;
     }
 
-    public Deck getDeck() { return deck;}
+    public Deck getDeck() {
+        return deck;
+    }
 
     @FXML
     public void initialize() {
         deckRoot.setId("deckRoot");
         deckRoot.setUserData(this); // optional, if you're using it elsewhere
         deckRoot.setImage(BaseController.gameSetup.getCardsBack());
-        if(BaseController.gameSetup.preset == 2){
+        if (BaseController.gameSetup.preset == 2) {
             deckRoot.setFitHeight(128);
             deckRoot.setFitWidth(128);
         }
@@ -95,11 +99,27 @@ public class DeckGroupController {
      */
 
     // NOTE NEED TO UPDATE CARD COUNT
-    public void UpdateDeckVisually(){
+    public void UpdateDeckVisually() {
         deckRoot.setImage(deck.getTopCard().returnFacingImageOfCard());
     }
 
+    public void revealDeck() {
+        System.out.println("Reveal method called");
 
+        for (Card card : deck.getCards()) {
+            card.faceCardUp();
+        }
+        UpdateDeckVisually(); // Show the back of the card
+        // Use PauseTransition for the 3-second delay.
+        PauseTransition pause = new PauseTransition(Duration.seconds(5));
+        pause.setOnFinished(event -> {
+            for (Card card : deck.getCards()) {
+                card.faceCardDown();
+            }
+            UpdateDeckVisually(); // Update the display.
+        });
+        pause.play(); // Start the timer.
+    }
 
 
 }

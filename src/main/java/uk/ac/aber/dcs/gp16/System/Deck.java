@@ -1,8 +1,10 @@
 package uk.ac.aber.dcs.gp16.System;
 
+import javafx.animation.PauseTransition;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.Group;
 import javafx.scene.layout.AnchorPane;
+import javafx.util.Duration;
 import uk.ac.aber.dcs.gp16.UI.DeckGroupController;
 
 import java.io.IOException;
@@ -123,8 +125,4 @@ public class Deck {
             card.flipCard();
         }
     }
-
-
-
-
 }
