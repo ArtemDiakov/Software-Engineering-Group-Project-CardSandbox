@@ -192,6 +192,12 @@ public class CurrentGameMenuController extends BaseController {
 
         // If the user clicked on a deck
         if ("deckRoot".equals(clickedNode.getId())) {
+
+            // Collapse previously fanned out deck before handling a new one
+            if (isDeckFannedOut && fannedOutDeck != null) {
+                collapseFannedOutDeck();
+            }
+
             mostRecentlySelectedDeck = (DeckGroupController) userData;
 
             if (event.getButton() == MouseButton.PRIMARY) {
@@ -215,6 +221,7 @@ public class CurrentGameMenuController extends BaseController {
             collapseFannedOutDeck();
         }
     }
+
 
     private boolean isDescendantOf(Node node, Pane potentialParent) {
         while (node != null) {
