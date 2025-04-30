@@ -1,0 +1,44 @@
+Author: ard38
+Sprint: 10 (30/04/25)
+
+Assigned actions
+==============
+
+Action 1: US8: Task 8.2: User interface
+
+Provided partial general responsive UI according to requirements.
+
+Hours: 6
+
+Action 2: PS18 Maintaining Sequence and UML diagrams
+
+Since I am in charge of sequence diagrams according to ATP3 there is supposed to be one sequence
+diagram per US. Therefore, I have separated one sequence diagram into multiple once, however  I was not
+able to make one per each US since some of them are correlated therefore I thought its suitable to
+have one sequence diagram represent actions of a few US.
+
+Hours: 6
+
+Action 3: PS19 Maintaining README file
+
+I have updated Readme file according to ATP3, now it contains more detailed explanation on set up.
+I also have added references for sound effects as well as some other card images and background images.
+
+Hours: 1
+
+
+Other project work
+================
+Action: Attend group review meeting
+
+I have attended face-to-face meeting, and we have sorted out things like: ATP3, work that needs to be done,
+system testing, Unit testing, Meeting time for the ATP4 and other.
+
+Hours: 2
+
+Action: Coordinating work among group members, monitoring quality of work and other
+live communication with group members.
+
+Hours: 1
+
+Total hours:
