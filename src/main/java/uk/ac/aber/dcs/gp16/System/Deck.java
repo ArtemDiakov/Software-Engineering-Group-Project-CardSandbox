@@ -43,6 +43,7 @@ public class Deck {
     }
 
 
+    // Top card = last in array
     public Card getTopCard() {
         return Cards.getLast();     // NOTE someone should test this stuff works correctly should be in the right order for in and out throughout the code
     }
@@ -62,6 +63,7 @@ public class Deck {
     public void addCardAtIndex(Card card, int index) {
         Cards.add(index, card); // cards is your ArrayList<Card>
     }
+
 
     public void drawTopCard(GameSetup gameSetup, AnchorPane root) {
         Card topCard = getTopCard();
