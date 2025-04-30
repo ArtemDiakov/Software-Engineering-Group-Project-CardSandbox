@@ -27,6 +27,10 @@ public class DeckGroupController {
         deckRoot.setId("deckRoot");
         deckRoot.setUserData(this); // optional, if you're using it elsewhere
         deckRoot.setImage(BaseController.gameSetup.getCardsBack());
+        if(BaseController.gameSetup.preset == 2){
+            deckRoot.setFitHeight(128);
+            deckRoot.setFitWidth(128);
+        }
 
         // Set this DeckGroupController as the "selected deck"
         deckRoot.setOnMouseClicked(mouseEvent -> {
