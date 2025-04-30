@@ -40,12 +40,18 @@ public class CurrentGameMenuController extends BaseController {
     @FXML
     private AnchorPane root;
     private boolean cooldown = false;
-    private CurrentGame currentGame = new CurrentGame();
+    private final CurrentGame currentGame = new CurrentGame();
     DeckGroupController mostRecentlySelectedDeck;
 
     private boolean isMultiSelectMode = false;
     private Pane fanOutPane = new Pane(); // Container for fan-out cards
     private Map<ImageView, Card> imageViewCardMap = new HashMap<>();
+
+    private Node movingCardNode; // Changed to movingCardNode and made a class field.
+    private double mouseOffsetX;
+    private double mouseOffsetY;
+
+
 
     private List<ImageView> allMenus; // This records all menus
 
@@ -220,7 +226,7 @@ public class CurrentGameMenuController extends BaseController {
             if (isMultiSelectMode) {
                 //MoveMultiple();
             } else {
-                Move();
+                Move(event);
             }
         } else if (clickY <= 64) {
             if (isMultiSelectMode) {
@@ -280,9 +286,55 @@ public class CurrentGameMenuController extends BaseController {
         }
     }
 
-    private void Move(){
+    private void Move(MouseEvent event) {
         System.out.println("Move method called");
-        MoveMenu.setVisible(false);
+
+        if (mostRecentlySelectedDeck != null) {
+            movingCardNode = mostRecentlySelectedDeck.getDeckRoot();
+            movingCardNode.setVisible(true);
+            movingCardNode.toFront();
+
+            double cardX = movingCardNode.getLayoutX();
+            double cardY = movingCardNode.getLayoutY();
+
+            mouseOffsetX = event.getSceneX() - cardX;
+            mouseOffsetY = event.getSceneY() - cardY;
+
+            root.setOnMouseMoved(this::handleMouseMoveToMove);
+
+            // ⏳ Delay the click handler to avoid placing instantly
+            PauseTransition delay = new PauseTransition(Duration.millis(100));
+            delay.setOnFinished(e -> root.setOnMouseClicked(this::handleMouseClickToPlace));
+            delay.play();
+        }
+    }
+
+
+    private void handleMouseClickToPlace(MouseEvent event) {
+        // Stop following the mouse
+        root.setOnMouseMoved(null);
+        root.setOnMouseClicked(null); // Remove the placement handler
+
+        // Don't hide the deck, let it stay visible after placing it
+        if (movingCardNode != null) {
+            movingCardNode.setVisible(true); // Ensure the card is visible after placing it
+            movingCardNode = null; // Reset the movingCardNode after placement
+        }
+
+        // After placing the deck, re-enable click handling for deck selection
+        root.setOnMouseClicked(this::handleRootMouseClick);  // Reattach the root mouse click handler
+
+        System.out.println("Deck placed at X: " + event.getSceneX() + ", Y: " + event.getSceneY());
+    }
+
+    private void handleMouseMoveToMove(MouseEvent event) {
+        if (movingCardNode != null) {
+            double newX = event.getSceneX() - mouseOffsetX;
+            double newY = event.getSceneY() - mouseOffsetY;
+            movingCardNode.setLayoutX(newX);
+            movingCardNode.setLayoutY(newY);
+            System.out.println("Moving Deck X: " + newX + ", Y: " + newY);
+        }
     }
 
     private void Rotate(){
@@ -387,5 +439,13 @@ public class CurrentGameMenuController extends BaseController {
     private void SettingsButtonPressed(){
         sounds.playButtonSound();
         sceneManager.changeScene("SettingsMenu.fxml");
+    }
+
+    public Map<ImageView, Card> getImageViewCardMap() {
+        return imageViewCardMap;
+    }
+
+    public void setImageViewCardMap(Map<ImageView, Card> imageViewCardMap) {
+        this.imageViewCardMap = imageViewCardMap;
     }
 }
