@@ -50,7 +50,7 @@ public class CurrentGameMenuController extends BaseController {
         // Initial UI setup
         MoveMenu.setVisible(false);
         CardFaceMenu.setVisible(false);
-        //SelectMenu.setVisible(false);
+        SelectMenu.setVisible(false);
 
         background.setImage(BaseController.gameSetup.getBackground());
         currentGame.CurrentGameRender(BaseController.gameSetup, root);
@@ -91,34 +91,41 @@ public class CurrentGameMenuController extends BaseController {
         double mouseX = event.getSceneX();
         double mouseY = event.getSceneY();
 
-        // This is for where to make the menu appear in relation to the deck clicked
         double offsetY = 0;
         double offsetX = -100;
 
+        javafx.scene.Node clickedNode = event.getPickResult().getIntersectedNode();
+        if (clickedNode == null) {
+            hideAllMenus();
+            return;
+        }
 
-        javafx.scene.Node clickedNode = event.getPickResult().getIntersectedNode(); // Example of what clicked node : ImageView[id=deckRoot, styleClass=image-view] (Ewan)
-        Object userData = clickedNode.getUserData();    // Other data is null unless a deck is clicked : "userData : null" OR "userData : uk.ac.aber.dcs.gp16.UI.DeckGroupController@3cff07c5" (Ewan)
+        Object userData = clickedNode.getUserData();
 
-        // Debugging
         System.out.println("clickedNode : " + clickedNode);
         System.out.println("userData : " + userData);
 
-
-        // If the user clicks on a deck then
-        // This controls which menu should appear depending on when a deck is clicked (the menus appear via left or right click) (Ewan)
+        // If the user clicked on a deck
         if ("deckRoot".equals(clickedNode.getId())) {
-            mostRecentlySelectedDeck = (DeckGroupController) userData;  // This code only runs when a deck is clicked so update the most recently selected deck. (Ewan)
+            mostRecentlySelectedDeck = (DeckGroupController) userData;
 
-
-            if (event.getButton() == MouseButton.PRIMARY) { //  && MoveMenu.isVisible()
+            if (event.getButton() == MouseButton.PRIMARY) {
                 System.out.println("The user left clicked a deck");
                 makeMenuAppearButHideTheOthers(SelectMenu, BaseController.closestDeckController.Xpos + offsetX, BaseController.closestDeckController.Ypos + offsetY);
             } else {
                 System.out.println("The user right clicked a deck");
                 makeMenuAppearButHideTheOthers(CardFaceMenu, BaseController.closestDeckController.Xpos + offsetX, BaseController.closestDeckController.Ypos + offsetY);
             }
+            return;
         }
 
+        // If the user clicked on one of the menus, do nothing
+        if (clickedNode == CardFaceMenu || clickedNode == MoveMenu || clickedNode == SelectMenu) {
+            return;
+        }
+
+        // Otherwise, clicked somewhere else — hide all menus
+        hideAllMenus();
     }
 
 
