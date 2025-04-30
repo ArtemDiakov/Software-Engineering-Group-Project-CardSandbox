@@ -9,151 +9,240 @@ import javafx.scene.image.ImageView;
 import javafx.scene.input.MouseButton;
 import javafx.scene.input.MouseEvent;
 import javafx.scene.layout.AnchorPane;
+import javafx.scene.layout.Pane;
 import javafx.scene.layout.StackPane;
 import javafx.util.Duration;
 import uk.ac.aber.dcs.gp16.System.Card;
 import uk.ac.aber.dcs.gp16.System.CurrentGame;
 import uk.ac.aber.dcs.gp16.System.Deck;
 
+import java.util.Arrays;
+import java.util.List;
+
 public class CurrentGameMenuController extends BaseController {
 
-    @FXML
-    private ImageView selectMenu;
+
+
+    // The menus are on the screen but the menu is controlled from here
+    // @FXML menus fx:id name spelt correctly will get that menu
     @FXML
     private ImageView background;
     @FXML
     private ImageView CardFaceMenu;
     @FXML
     private ImageView MoveMenu;
+    @FXML
+    private ImageView SelectMenu;
+
 
     @FXML
     private AnchorPane root;
     private boolean cooldown = false;
     private CurrentGame currentGame = new CurrentGame();
-    DeckGroupController deckCtrl;
+    DeckGroupController mostRecentlySelectedDeck;
+
+    private List<ImageView> allMenus; // This records all menus
 
     @FXML
     public void initialize() {
+        allMenus = Arrays.asList(MoveMenu, CardFaceMenu, SelectMenu);
+
+        // Initial UI setup
         MoveMenu.setVisible(false);
         CardFaceMenu.setVisible(false);
+        //SelectMenu.setVisible(false);
+
         background.setImage(BaseController.gameSetup.getBackground());
         currentGame.CurrentGameRender(BaseController.gameSetup, root);
 
-        root.setOnMouseClicked(event -> {
-            double mouseX = event.getSceneX();
-            double mouseY = event.getSceneY();
-            double offsetY = -150;
-            double offsetX = -50;
+        root.setOnMouseClicked(this::handleRootMouseClick);
+        //root.setOnMouseMoved(this::handleRootMouseMoved);
 
-            if (event.getButton() == MouseButton.SECONDARY && !MoveMenu.isVisible() && BaseController.closestDeckController != null) {
-                // Find the node under the mouse
-                javafx.scene.Node clickedNode = event.getPickResult().getIntersectedNode();
-
-                // Check if it's a deck image
-                if (clickedNode instanceof ImageView && clickedNode.getId() != null && clickedNode.getId().equals("deckRoot")) {
-                    if (clickedNode.getUserData() instanceof DeckGroupController deckCtrl) {
-                        deckCtrl.registerAsClosestDeck();
-                    }
-                }
-
-                cooldown = true;
-
-                // Hide the other menu if it's visible
-                if (MoveMenu.isVisible()) {
-                    MoveMenu.setVisible(false);
-                }
-
-                // Show the CardFaceMenu
-                CardFaceMenu.setLayoutX(BaseController.closestDeckController.Xpos + offsetX);
-                CardFaceMenu.setLayoutY(BaseController.closestDeckController.Ypos + offsetY);
-                CardFaceMenu.setVisible(true);
-            }
-            if (event.getButton() == MouseButton.PRIMARY && !CardFaceMenu.isVisible() && BaseController.closestDeckController != null) {
-                // Find the node under the mouse
-                javafx.scene.Node clickedNode = event.getPickResult().getIntersectedNode();
-
-                // Check if it's a deck image
-                if (clickedNode instanceof ImageView && clickedNode.getId() != null && clickedNode.getId().equals("deckRoot")) {
-                    if (clickedNode.getUserData() instanceof DeckGroupController deckCtrl) {
-                        deckCtrl.registerAsClosestDeck();
-                    }
-                }
-
-                cooldown = true;
-
-                // Hide the other menu if it's visible
-                if (CardFaceMenu.isVisible()) {
-                    CardFaceMenu.setVisible(false);
-                }
-
-                // Show the CardFaceMenu
-                MoveMenu.setLayoutX(BaseController.closestDeckController.Xpos);
-                MoveMenu.setLayoutY(BaseController.closestDeckController.Ypos + offsetY);
-                MoveMenu.setVisible(true);
-            }
-        });
-
-
-        root.setOnMouseMoved(event -> {
-            double mouseX = event.getSceneX();
-            double mouseY = event.getSceneY();
-            double threshold = 300;
-
-            double distToCardMenu = Math.hypot(mouseX - CardFaceMenu.getLayoutX(), mouseY - CardFaceMenu.getLayoutY());
-            double distToMoveMenu = Math.hypot(mouseX - MoveMenu.getLayoutX(), mouseY - MoveMenu.getLayoutY());
-
-            if (distToCardMenu > threshold) {
-                CardFaceMenu.setVisible(false);
-                cooldown = false;
-            }
-
-            if (distToMoveMenu > threshold) {
-                MoveMenu.setVisible(false);
-                cooldown = false;
-            }
-        });
-
-        MoveMenu.setOnMouseClicked(event -> {
-            double clickY = event.getY();
-            BaseController.sounds.playButtonSound();
-
-            if (clickY <= 50) {
-                Move();
-            } else if (clickY <= 64) {
-                Flip();
-            } else if (clickY <= 100) {
-                Reveal();
-            } else {
-                Rotate();
-            }
-
-            // Hide MoveMenu after a click
-            MoveMenu.setVisible(false);
-
-            cooldown = true;
-            PauseTransition delay = new PauseTransition(Duration.seconds(0.25));
-            delay.setOnFinished(e -> cooldown = false);
-            delay.play();
-        });
-
-        CardFaceMenu.setOnMouseClicked(event -> {
-            double clickY = event.getY();
-            BaseController.sounds.playButtonSound();
-
-            if (clickY <= 50) {
-                Shuffle();
-            } else if (clickY <= 64) {
-                Bottom();
-            } else if (clickY <= 100) {
-                Random();
-            } else {
-                Deal();
-            }
-        });
+        // TODO I HAVE TO MOVE THIS
+        MoveMenu.setOnMouseClicked(this::handleMoveMenuClick);
+        CardFaceMenu.setOnMouseClicked(this::handleCardFaceMenuClick);
+        SelectMenu.setOnMouseClicked(this::handleSelectMenuClick);
 
     }
 
+
+    private void makeMenuAppearButHideTheOthers(ImageView menuToShow, double posToAppearX, double posToAppearY) {
+        for (ImageView menu : allMenus) {
+            if (menu == menuToShow) {
+                menu.setLayoutX(posToAppearX);
+                menu.setLayoutY(posToAppearY);
+                menu.setVisible(true);
+            } else {
+                menu.setVisible(false);
+            }
+        }
+    }
+
+    private void hideAllMenus() {
+        for (ImageView menu : allMenus) {
+            menu.setVisible(false);
+        }
+    }
+
+
+
+    private void handleRootMouseClick(MouseEvent event) {
+        double mouseX = event.getSceneX();
+        double mouseY = event.getSceneY();
+
+        // This is for where to make the menu appear in relation to the deck clicked
+        double offsetY = 0;
+        double offsetX = -100;
+
+
+        javafx.scene.Node clickedNode = event.getPickResult().getIntersectedNode(); // Example of what clicked node : ImageView[id=deckRoot, styleClass=image-view] (Ewan)
+        Object userData = clickedNode.getUserData();    // Other data is null unless a deck is clicked : "userData : null" OR "userData : uk.ac.aber.dcs.gp16.UI.DeckGroupController@3cff07c5" (Ewan)
+
+        // Debugging
+        System.out.println("clickedNode : " + clickedNode);
+        System.out.println("userData : " + userData);
+
+
+        // If the user clicks on a deck then
+        // This controls which menu should appear depending on when a deck is clicked (the menus appear via left or right click) (Ewan)
+        if ("deckRoot".equals(clickedNode.getId())) {
+            mostRecentlySelectedDeck = (DeckGroupController) userData;  // This code only runs when a deck is clicked so update the most recently selected deck. (Ewan)
+
+
+            if (event.getButton() == MouseButton.PRIMARY) { //  && MoveMenu.isVisible()
+                System.out.println("The user left clicked a deck");
+                makeMenuAppearButHideTheOthers(SelectMenu, BaseController.closestDeckController.Xpos + offsetX, BaseController.closestDeckController.Ypos + offsetY);
+            } else {
+                System.out.println("The user right clicked a deck");
+                makeMenuAppearButHideTheOthers(CardFaceMenu, BaseController.closestDeckController.Xpos + offsetX, BaseController.closestDeckController.Ypos + offsetY);
+            }
+        }
+
+    }
+
+
+
+
+
+    private void handleRootMouseMoved(MouseEvent event) {
+        double mouseX = event.getSceneX();
+        double mouseY = event.getSceneY();
+        double threshold = 300;
+
+        double distToCardMenu = Math.hypot(mouseX - CardFaceMenu.getLayoutX(), mouseY - CardFaceMenu.getLayoutY());
+        double distToMoveMenu = Math.hypot(mouseX - MoveMenu.getLayoutX(), mouseY - MoveMenu.getLayoutY());
+
+        if (distToCardMenu > threshold) {
+            CardFaceMenu.setVisible(false);
+            cooldown = false;
+        }
+
+        if (distToMoveMenu > threshold) {
+            MoveMenu.setVisible(false);
+            cooldown = false;
+        }
+    }
+
+    private void handleMoveMenuClick(MouseEvent event) {
+        double clickY = event.getY();
+        BaseController.sounds.playButtonSound();
+
+        if (clickY <= 50) {
+            Move();
+        } else if (clickY <= 64) {
+            Flip();
+        } else if (clickY <= 100) {
+            Reveal();
+        } else {
+            Rotate();
+        }
+
+        MoveMenu.setVisible(false);
+        cooldown = true;
+
+        PauseTransition delay = new PauseTransition(Duration.seconds(0.25));
+        delay.setOnFinished(e -> cooldown = false);
+        delay.play();
+    }
+
+    private void handleCardFaceMenuClick(MouseEvent event) {
+        double clickY = event.getY();
+        BaseController.sounds.playButtonSound();
+
+        if (clickY <= 50) {
+            Shuffle();
+        } else if (clickY <= 64) {
+            Bottom();
+        } else if (clickY <= 100) {
+            Random();
+        } else {
+            Deal();
+        }
+    }
+
+
+
+
+
+
+    private void handleSelectMenuClick(MouseEvent event) {
+        double clickY = event.getY();
+//        BaseController.sounds.playButtonSound();
+
+        if (clickY <= 70) {
+            System.out.println("Select single");
+
+            makeMenuAppearButHideTheOthers(MoveMenu, SelectMenu.getLayoutX(), SelectMenu.getLayoutY());
+
+
+        } else {
+            System.out.println("Select multiple");
+        }
+    }
+
+
+
+
+
+
+
+
+
+
+    private void Move(){
+        System.out.println("Move method called");
+        MoveMenu.setVisible(false);
+    }
+
+    private void Rotate(){
+        System.out.println("Rotate method called");
+        MoveMenu.setVisible(false);}
+
+    private void Flip(){
+        System.out.println("Flip method called");
+
+        //deckRoot.setImage(BaseController.gameSetup.getCardsBack());
+
+        hideAllMenus();
+
+
+
+
+
+    }
+
+    private void Reveal(){
+        System.out.println("Reveal method called");
+        MoveMenu.setVisible(false);
+    }
+
+
+
+
+    // NOTE Shuffle, bottom, random and deal
     private void Shuffle() {
+        System.out.println("Shuffle method called from CurrentGameMenuController");
+
         if (BaseController.closestDeckController != null) {
             DeckGroupController deckCtrl = BaseController.closestDeckController;
             deckCtrl.ShuffleDeck(); // Shuffle the actual deck
@@ -169,8 +258,8 @@ public class CurrentGameMenuController extends BaseController {
         System.out.println("Bottom method called");
         CardFaceMenu.setVisible(false);
 
-        deckCtrl = BaseController.closestDeckController;
-        Deck deck = deckCtrl.getDeck();
+        mostRecentlySelectedDeck = BaseController.closestDeckController;
+        Deck deck = mostRecentlySelectedDeck.getDeck();
         Card topCard = deck.getTopCard();
         Card bottomCard = deck.getBottomCard();
 
@@ -188,8 +277,8 @@ public class CurrentGameMenuController extends BaseController {
         System.out.println("Random method called");
         CardFaceMenu.setVisible(false);
 
-        deckCtrl = BaseController.closestDeckController;
-        Deck deck = deckCtrl.getDeck();
+        mostRecentlySelectedDeck = BaseController.closestDeckController;
+        Deck deck = mostRecentlySelectedDeck.getDeck();
         Card topCard = deck.getTopCard();
         deck.removeTopCard();
         int totalCards = deck.getCards().size() + gameSetup.getCurrentJokers() + 1;
@@ -201,36 +290,23 @@ public class CurrentGameMenuController extends BaseController {
 
         deck.addCardAtIndex(topCard, randIndex);
         topCard = deck.getTopCard();
-        deckCtrl.playShuffleAnimation();
+        mostRecentlySelectedDeck.playShuffleAnimation();
         BaseController.sounds.playShuffleSound();
         System.out.println("Top card after swap: " + topCard.ShowName());
         System.out.println("Card after swap at index " + randIndex + ": " + deck.getCards().get(randIndex).ShowName());
 
     }
 
+
     private void Deal() {
         System.out.println("Deal method called");
         CardFaceMenu.setVisible(false);
     }
 
-    private void Move(){
-        System.out.println("Move method called");
-        MoveMenu.setVisible(false);
-    }
 
-    private void Rotate(){
-        System.out.println("Rotate method called");
-        MoveMenu.setVisible(false);}
 
-    private void Flip(){
-        System.out.println("Flip method called");
-        MoveMenu.setVisible(false);
-    }
 
-    private void Reveal(){
-        System.out.println("Reveal method called");
-        MoveMenu.setVisible(false);
-    }
+
 
     @FXML
     private void SettingsButtonPressed(){

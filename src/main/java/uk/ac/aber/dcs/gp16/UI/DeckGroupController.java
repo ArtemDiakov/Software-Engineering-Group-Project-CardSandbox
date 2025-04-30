@@ -49,6 +49,7 @@ public class DeckGroupController {
     }
 
     public void ShuffleDeck() {
+        System.out.println("ShuffleDeck method called from DeckGroupController");
         if (BaseController.closestDeckController == this) {
             deck.shuffle();
             playShuffleAnimation();
@@ -60,27 +61,7 @@ public class DeckGroupController {
     }
 
 
-
-    // This is a click on the deck this should decide which menu to show after this its dependent on which menus are visible
-    public void clickDeck(MouseEvent mouseEvent) {
-
-        //System.out.println("click deck");
-        //System.out.println(mouseEvent);
-    }
-
-
-    public void clickedSelectMenu(MouseEvent mouseEvent) {
-        //System.out.println("click select menu");
-        //System.out.println(mouseEvent);
-        //System.out.println(deck.getTopCard().ShowName());
-        //deck.shuffle();
-        //playShuffleAnimation();
-    }
-
-
     private boolean isShuffling = false;
-
-
 
 
     public void playShuffleAnimation() {
@@ -102,10 +83,17 @@ public class DeckGroupController {
         shuffle.setOnFinished(e -> isShuffling = false);
         shuffle.play();
     }
+
+    /*
     public void registerAsClosestDeck() {
         BaseController.closestDeckController = this;
     }
+     */
 
+    public void UpdateDeckVisually(){
+        deckRoot.setImage(BaseController.gameSetup.getCardsBack());
+
+    }
 
 
 
