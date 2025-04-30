@@ -25,7 +25,7 @@ Other project work
 
 Manage gitlab and reassign all tasks + complete review minutes and tutorial minutes (template)
 
-Hours: 0
+Hours: 3
 
 Attended online meeting with kes36 and ewb5.
 
@@ -35,4 +35,4 @@ Attended internal meeting for sprint review.
 
 Hours: 2
 
-Total hours: 7
+Total hours: 11
