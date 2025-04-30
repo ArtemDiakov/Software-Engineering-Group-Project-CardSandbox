@@ -16,6 +16,10 @@ Action 3: US5.5 System Testing (Perform System Test)
 
 Hours: 1
 
+Action 4: Write System Tests for US7 & US10.
+
+Hours: 1
+
 Other project work
 ================
 
@@ -31,4 +35,4 @@ Attended internal meeting for sprint review.
 
 Hours: 2
 
-Total hours: 5
+Total hours: 6
