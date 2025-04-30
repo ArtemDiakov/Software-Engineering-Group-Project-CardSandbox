@@ -12,6 +12,10 @@ Action 2: PS21 Change Naming Conventions for Assets
 
 Hours: 2
 
+Action 3: US5.5 System Testing (Perform System Test)
+
+Hours: 1
+
 Other project work
 ================
 
