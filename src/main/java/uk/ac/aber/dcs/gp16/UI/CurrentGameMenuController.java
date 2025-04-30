@@ -72,6 +72,7 @@ public class CurrentGameMenuController extends BaseController {
                 menu.setLayoutX(posToAppearX);
                 menu.setLayoutY(posToAppearY);
                 menu.setVisible(true);
+                menu.toFront();  // This ensures the menu appears on top of other elements
             } else {
                 menu.setVisible(false);
             }

@@ -1,0 +1,30 @@
+Author: kas149
+Sprint: 10 (30/04/25)
+
+Assigned actions
+==============
+
+Action 1: PS20 Create Maintenance Manual
+
+Hours: 0
+
+Action 2: PS21 Change Naming Conventions for Assets
+
+Hours: 0
+
+Other project work
+================
+
+Manage gitlab and reassign all tasks + complete review minutes and tutorial minutes (template)
+
+Hours: 0
+
+Attended online meeting with kes36 and ewb5.
+
+Hours: 1
+
+Attended internal meeting for sprint review.
+
+Hours: 2
+
+Total hours: 3
