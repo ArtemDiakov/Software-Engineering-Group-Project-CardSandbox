@@ -13,32 +13,32 @@
       </ImageView>
       <ImageView layoutX="231.0" layoutY="264.0" onMouseClicked="#PlayButtonClicked">
          <image>
-            <Image url="@../ASSETS/menu%20titles/PLAY%20x4.png" />
+            <Image url="@../ASSETS/menu%20titles/PlayHighRes.png" />
          </image>
       </ImageView>
       <ImageView layoutX="341.0" layoutY="264.0" onMouseClicked="#SettingsButtonClicked">
          <image>
-            <Image url="@../ASSETS/menu%20titles/Settings%20x4.png" />
+            <Image url="@../ASSETS/menu%20titles/SettingsHighRes.png" />
          </image>
       </ImageView>
       <ImageView layoutX="515.0" layoutY="264.0">
          <image>
-            <Image url="@../ASSETS/menu%20titles/Replay%20x4.png" />
+            <Image url="@../ASSETS/menu%20titles/ReplayHighRes.png" />
          </image>
       </ImageView>
       <ImageView layoutX="367.0" layoutY="322.0" onMouseClicked="#ExitPressed">
          <image>
-            <Image url="@../ASSETS/menu%20titles/exit%20x4.png" />
+            <Image url="@../ASSETS/menu%20titles/ExitHighRes.png" />
          </image>
       </ImageView>
       <ImageView layoutX="326.0" layoutY="104.0">
          <image>
-            <Image url="@../ASSETS/menu%20titles/CARD%20title%20x4.png" />
+            <Image url="@../ASSETS/menu%20titles/CardTitleHighRes.png" />
          </image>
       </ImageView>
       <ImageView fitHeight="64.0" fitWidth="240.0" layoutX="311.0" layoutY="143.0">
          <image>
-            <Image url="@../ASSETS/menu%20titles/SANDBOX%20title%20x4.png" />
+            <Image url="@../ASSETS/menu%20titles/SandboxTitleHighRes.png" />
          </image>
       </ImageView>
    </children>

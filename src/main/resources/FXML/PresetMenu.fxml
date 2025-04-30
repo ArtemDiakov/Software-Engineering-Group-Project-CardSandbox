@@ -13,27 +13,27 @@
       </ImageView>
       <ImageView fitHeight="62.0" fitWidth="130.0" layoutX="14.0" layoutY="524.0" onMouseClicked="#ExitClicked" pickOnBounds="true" preserveRatio="true">
          <image>
-            <Image url="@../ASSETS/menu%20titles/exit%20x4.png" />
+            <Image url="@../ASSETS/menu%20titles/ExitHighRes.png" />
          </image>
       </ImageView>
       <ImageView fitHeight="150.0" fitWidth="200.0" layoutX="20.0" layoutY="233.0" onMouseClicked="#Preset1Clicked" pickOnBounds="true" preserveRatio="true">
          <image>
-            <Image url="@../ASSETS/menu%20titles/Preset%201%20x4.png" />
+            <Image url="@../ASSETS/menu%20titles/Preset1HighRes.png" />
          </image>
       </ImageView>
       <ImageView fitHeight="150.0" fitWidth="200.0" layoutX="244.0" layoutY="233.0" onMouseClicked="#Preset2Clicked" pickOnBounds="true" preserveRatio="true">
          <image>
-            <Image url="@../ASSETS/menu%20titles/Preset%202%20x4.png" />
+            <Image url="@../ASSETS/menu%20titles/Preset2HighRes.png" />
          </image>
       </ImageView>
       <ImageView fitHeight="150.0" fitWidth="200.0" layoutX="463.0" layoutY="233.0" onMouseClicked="#Preset3Clicked" pickOnBounds="true" preserveRatio="true">
          <image>
-            <Image url="@../ASSETS/menu%20titles/Preset%203%20x4.png" />
+            <Image url="@../ASSETS/menu%20titles/Preset3HighRes.png" />
          </image>
       </ImageView>
       <ImageView fitHeight="150.0" fitWidth="200.0" layoutX="677.0" layoutY="233.0" onMouseClicked="#Preset4Clicked" pickOnBounds="true" preserveRatio="true">
          <image>
-            <Image url="@../ASSETS/menu%20titles/Preset%204%20x4.png" />
+            <Image url="@../ASSETS/menu%20titles/Preset4HighRes.png" />
          </image>
       </ImageView>
    </children>

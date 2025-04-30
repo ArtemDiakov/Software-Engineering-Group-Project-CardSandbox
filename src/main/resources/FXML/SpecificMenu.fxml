@@ -13,7 +13,7 @@
       </ImageView>
       <ImageView fx:id="ExitPressed" fitHeight="47.0" fitWidth="170.0" layoutX="14.0" layoutY="539.0" onMouseClicked="#ExitPressed" pickOnBounds="true" preserveRatio="true">
          <image>
-            <Image url="@../ASSETS/menu%20titles/exit%20x4.png" />
+            <Image url="@../ASSETS/menu%20titles/ExitHighRes.png" />
          </image>
       </ImageView>
       <ImageView fx:id="CAce" fitHeight="101.0" fitWidth="101.0" layoutX="90.0" layoutY="59.0" onMouseClicked="#CAceClicked" pickOnBounds="true" preserveRatio="true">
@@ -283,12 +283,12 @@
       </ImageView>
       <ImageView fitHeight="150.0" fitWidth="200.0" layoutX="566.0" layoutY="402.0" onMouseClicked="#UploadDesign" pickOnBounds="true" preserveRatio="true">
          <image>
-            <Image url="@../ASSETS/settings%20buttons/CardFace%20Menus/Upload%20design%20x4.png" />
+            <Image url="@../ASSETS/settings%20buttons/CardFace%20Menus/UploadDesignHighRes.png" />
          </image>
       </ImageView>
       <ImageView fx:id="InvalidAsset" fitHeight="147.0" fitWidth="251.0" layoutX="371.0" pickOnBounds="true" preserveRatio="true">
          <image>
-            <Image url="@../ASSETS/menu%20titles/Popup/Invalid%20File%20x4.png" />
+            <Image url="@../ASSETS/menu%20titles/Popup/InvalidFileHighRes.png" />
          </image>
       </ImageView>
    </children>

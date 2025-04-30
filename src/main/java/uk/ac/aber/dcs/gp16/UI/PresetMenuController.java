@@ -24,7 +24,7 @@ public class PresetMenuController extends BaseController {
         BaseController.gameSetup.setMultipleCardFront(new File("src/main/resources/ASSETS/GoldFantasyFront"));
 
         BaseController.gameSetup.setCardsBack(new Image(
-                getClass().getClassLoader().getResource("ASSETS/Gold Fantasy Preset.Back/back_black_design_02.png").toExternalForm()
+                getClass().getClassLoader().getResource("ASSETS/Gold Fantasy Preset.Back/GFPCardBack.png").toExternalForm()
         ));
     }
     @FXML
@@ -33,7 +33,7 @@ public class PresetMenuController extends BaseController {
         sounds.playButtonSound();
         BaseController.gameSetup.setMultipleCardFront(new File("src/main/resources/ASSETS/Pixel Fantasy Front"));
         BaseController.gameSetup.setCardsBack(new Image(
-                getClass().getClassLoader().getResource("ASSETS/Pixel Fantasy Back/card-back1.png").toExternalForm()
+                getClass().getClassLoader().getResource("ASSETS/Pixel Fantasy Back/PFCardBack.png").toExternalForm()
         ));
     }
     @FXML
@@ -41,14 +41,14 @@ public class PresetMenuController extends BaseController {
         BaseController.gameSetup.preset = 2;
         sounds.playButtonSound();
         BaseController.gameSetup.setMultipleCardFront(new File("src/main/resources/ASSETS/Playing Cards Pixelart Front"));
-        BaseController.gameSetup.setCardsBack(new Image(getClass().getClassLoader().getResource("ASSETS/Playing Cards Pixelart Back/Card Back 3.png").toExternalForm()));
+        BaseController.gameSetup.setCardsBack(new Image(getClass().getClassLoader().getResource("ASSETS/Playing Cards Pixelart Back/PACardBack.png").toExternalForm()));
     }
     @FXML
     private void Preset4Clicked(){
         BaseController.gameSetup.preset = 3;
         sounds.playButtonSound();
         BaseController.gameSetup.setMultipleCardFront(new File("src/main/resources/ASSETS/Hand Drawn Cards Front"));
-        BaseController.gameSetup.setCardsBack(new Image(getClass().getClassLoader().getResource("ASSETS/Hard Drawn Cards Back/Back Blue.png").toExternalForm()));
+        BaseController.gameSetup.setCardsBack(new Image(getClass().getClassLoader().getResource("ASSETS/Hard Drawn Cards Back/HandDrawnBack.png").toExternalForm()));
     }
 
 }

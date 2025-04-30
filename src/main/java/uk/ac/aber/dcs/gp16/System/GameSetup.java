@@ -52,7 +52,7 @@ public class GameSetup {
             preset = 0;
             setMultipleCardFront(new File("src/main/resources/ASSETS/GoldFantasyFront"));
             setCardsBack(new Image(
-                    getClass().getClassLoader().getResource("ASSETS/Gold Fantasy Preset.Back/back_black_design_02.png").toExternalForm()
+                    getClass().getClassLoader().getResource("ASSETS/Gold Fantasy Preset.Back/GFPCardBack.png").toExternalForm()
             ));
             setBackground(new Image(getClass().getResource("/ASSETS/PokerTable.png").toExternalForm()));
         }
@@ -60,20 +60,20 @@ public class GameSetup {
             preset = 1;
             setMultipleCardFront(new File("src/main/resources/ASSETS/Pixel Fantasy Front"));
             setCardsBack(new Image(
-                    getClass().getClassLoader().getResource("ASSETS/Pixel Fantasy Back/card-back1.png").toExternalForm()
+                    getClass().getClassLoader().getResource("ASSETS/Pixel Fantasy Back/PFCardBack.png").toExternalForm()
             ));
             setBackground(new Image(getClass().getResource("/ASSETS/SandBackground.png").toExternalForm()));
         }
         if (randomSetup == 2) {
             preset = 2;
             setMultipleCardFront(new File("src/main/resources/ASSETS/Playing Cards Pixelart Front"));
-            setCardsBack(new Image(getClass().getClassLoader().getResource("ASSETS/Playing Cards Pixelart Back/Card Back 3.png").toExternalForm()));
+            setCardsBack(new Image(getClass().getClassLoader().getResource("ASSETS/Playing Cards Pixelart Back/PACardBack.png").toExternalForm()));
             setBackground(new Image(getClass().getResource("/ASSETS/WoodBackground.png").toExternalForm()));
         }
         if (randomSetup == 3) {
             preset = 3;
             setMultipleCardFront(new File("src/main/resources/ASSETS/Hand Drawn Cards Front"));
-            setCardsBack(new Image(getClass().getClassLoader().getResource("ASSETS/Hard Drawn Cards Back/Back Blue.png").toExternalForm()));
+            setCardsBack(new Image(getClass().getClassLoader().getResource("ASSETS/Hard Drawn Cards Back/HandDrawnBack.png").toExternalForm()));
             setBackground(new Image(getClass().getResource("/ASSETS/PoolTable.png").toExternalForm()));
         }
         else{

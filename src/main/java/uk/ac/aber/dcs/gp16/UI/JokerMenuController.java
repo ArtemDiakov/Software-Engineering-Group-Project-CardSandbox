@@ -20,13 +20,13 @@ public class JokerMenuController extends BaseController {
     @FXML
     private ImageView Background;
 
-    Image zeroImage = new Image(getClass().getResourceAsStream("/ASSETS/numbers and frame/0 x4.png"));
-    Image oneImage = new Image(getClass().getResourceAsStream("/ASSETS/numbers and frame/1 x4.png"));
-    Image twoImage = new Image(getClass().getResourceAsStream("/ASSETS/numbers and frame/2 x4.png"));
-    Image threeImage = new Image(getClass().getResourceAsStream("/ASSETS/numbers and frame/3 x4.png"));
-    Image fourImage = new Image(getClass().getResourceAsStream("/ASSETS/numbers and frame/4 x4.png"));
-    Image fiveImage = new Image(getClass().getResourceAsStream("/ASSETS/numbers and frame/5 x4.png"));
-    Image sixImage = new Image(getClass().getResourceAsStream("/ASSETS/numbers and frame/6 x4.png"));
+    Image zeroImage = new Image(getClass().getResourceAsStream("/ASSETS/numbers and frame/0HighRes.png"));
+    Image oneImage = new Image(getClass().getResourceAsStream("/ASSETS/numbers and frame/1HighRes.png"));
+    Image twoImage = new Image(getClass().getResourceAsStream("/ASSETS/numbers and frame/2HighRes.png"));
+    Image threeImage = new Image(getClass().getResourceAsStream("/ASSETS/numbers and frame/3HighRes.png"));
+    Image fourImage = new Image(getClass().getResourceAsStream("/ASSETS/numbers and frame/4HighRes.png"));
+    Image fiveImage = new Image(getClass().getResourceAsStream("/ASSETS/numbers and frame/5HighRes.png"));
+    Image sixImage = new Image(getClass().getResourceAsStream("/ASSETS/numbers and frame/6HighRes.png"));
 
     public void initialize() {
         Background.setImage(BaseController.gameSetup.getBackground());

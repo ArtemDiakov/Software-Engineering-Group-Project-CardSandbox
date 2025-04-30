@@ -13,82 +13,82 @@
       </ImageView>
       <ImageView fitHeight="150.0" fitWidth="200.0" layoutX="343.0" layoutY="14.0" pickOnBounds="true" preserveRatio="true">
          <image>
-            <Image url="@../ASSETS/settings%20buttons/titles/Settings%20x4.png" />
+            <Image url="@../ASSETS/settings%20buttons/titles/SettingsHighRes.png" />
          </image>
       </ImageView>
       <ImageView fitHeight="150.0" fitWidth="200.0" layoutX="37.0" layoutY="222.0" pickOnBounds="true" preserveRatio="true">
          <image>
-            <Image url="@../ASSETS/settings%20buttons/titles/Record%20x4.png" />
+            <Image url="@../ASSETS/settings%20buttons/titles/RecordHighRes.png" />
          </image>
       </ImageView>
       <ImageView fitHeight="88.0" fitWidth="137.0" layoutX="284.0" layoutY="221.0" pickOnBounds="true" preserveRatio="true">
          <image>
-            <Image url="@../ASSETS/settings%20buttons/titles/Grid%20x4.png" />
+            <Image url="@../ASSETS/settings%20buttons/titles/GridHighRes.png" />
          </image>
       </ImageView>
       <ImageView fitHeight="88.0" fitWidth="137.0" layoutX="606.0" layoutY="152.0" pickOnBounds="true" preserveRatio="true">
          <image>
-            <Image url="@../ASSETS/settings%20buttons/titles/Audio%20x4.png" />
+            <Image url="@../ASSETS/settings%20buttons/titles/AudioHighRes.png" />
          </image>
       </ImageView>
       <ImageView fitHeight="69.0" fitWidth="162.0" layoutX="486.0" layoutY="221.0" pickOnBounds="true" preserveRatio="true">
          <image>
-            <Image url="@../ASSETS/settings%20buttons/titles/Music%20x4.png" />
+            <Image url="@../ASSETS/settings%20buttons/titles/MusicHighRes.png" />
          </image>
       </ImageView>
       <ImageView fitHeight="69.0" fitWidth="162.0" layoutX="727.0" layoutY="221.0" pickOnBounds="true" preserveRatio="true">
          <image>
-            <Image url="@../ASSETS/settings%20buttons/titles/SFX%20x4.png" />
+            <Image url="@../ASSETS/settings%20buttons/titles/SFXHighRes.png" />
          </image>
       </ImageView>
       <ImageView fx:id="Pause" fitHeight="69.0" fitWidth="97.0" layoutX="79.0" layoutY="300.0" onMouseClicked="#PausedClicked" pickOnBounds="true" preserveRatio="true">
          <image>
-            <Image url="@../ASSETS/settings%20buttons/Record%20indicator+buttons/Record%20-%20paused%20dark%20x4.png" />
+            <Image url="@../ASSETS/settings%20buttons/Record%20indicator+buttons/RecordPausedDarkHighRes.png" />
          </image>
       </ImageView>
       <ImageView fx:id="play" fitHeight="69.0" fitWidth="97.0" layoutX="79.0" layoutY="300.0" onMouseClicked="#PlayClicked" pickOnBounds="true" preserveRatio="true">
          <image>
-            <Image url="@../ASSETS/settings%20buttons/Record%20indicator+buttons/Record%20-%20play%20x4.png" />
+            <Image url="@../ASSETS/settings%20buttons/Record%20indicator+buttons/RecordPlayHighRes.png" />
          </image>
       </ImageView>
       <ImageView fx:id="GridOff" fitHeight="69.0" fitWidth="97.0" layoutX="309.0" layoutY="300.0" onMouseClicked="#GridOffPressed" pickOnBounds="true" preserveRatio="true">
          <image>
-            <Image url="@../ASSETS/settings%20buttons/grid%20buttons/grid%20button%20light%20x4.png" />
+            <Image url="@../ASSETS/settings%20buttons/grid%20buttons/GridButtonLightHighRes.png" />
          </image>
       </ImageView>
       <ImageView fx:id="MusicOn" fitHeight="69.0" fitWidth="97.0" layoutX="520.0" layoutY="300.0" onMouseClicked="#MusicOnPressed" pickOnBounds="true" preserveRatio="true">
          <image>
-            <Image url="@../ASSETS/settings%20buttons/Volume%20indicators+buttons/volume%203%20bar%20x4.png" />
+            <Image url="@../ASSETS/settings%20buttons/Volume%20indicators+buttons/Volume3BarHighRes.png" />
          </image>
       </ImageView>
       <ImageView fx:id="SFXOff" fitHeight="69.0" fitWidth="97.0" layoutX="743.0" layoutY="300.0" onMouseClicked="#SFXOffPressed" pickOnBounds="true" preserveRatio="true">
          <image>
-            <Image url="@../ASSETS/settings%20buttons/Volume%20indicators+buttons/volume%20off%20light%20x4.png" />
+            <Image url="@../ASSETS/settings%20buttons/Volume%20indicators+buttons/VolumeOffLightHighRes.png" />
          </image>
       </ImageView>
       <ImageView fx:id="exit" fitHeight="67.0" fitWidth="165.0" layoutX="752.0" layoutY="519.0" onMouseClicked="#ExitButtonClicked" pickOnBounds="true" preserveRatio="true">
          <image>
-            <Image url="@../ASSETS/menu%20titles/exit%20x4.png" />
+            <Image url="@../ASSETS/menu%20titles/ExitHighRes.png" />
          </image>
       </ImageView>
       <ImageView fx:id="MusicOff" fitHeight="69.0" fitWidth="97.0" layoutX="520.0" layoutY="300.0" onMouseClicked="#MusicOffPressed" pickOnBounds="true" preserveRatio="true">
          <image>
-            <Image url="@../ASSETS/settings%20buttons/Volume%20indicators+buttons/volume%20off%20light%20x4.png" />
+            <Image url="@../ASSETS/settings%20buttons/Volume%20indicators+buttons/VolumeOffLightHighRes.png" />
          </image>
       </ImageView>
       <ImageView fx:id="SFXOn" fitHeight="69.0" fitWidth="97.0" layoutX="743.0" layoutY="300.0" onMouseClicked="#SFXOnPressed" pickOnBounds="true" preserveRatio="true">
          <image>
-            <Image url="@../ASSETS/settings%20buttons/Volume%20indicators+buttons/volume%203%20bar%20x4.png" />
+            <Image url="@../ASSETS/settings%20buttons/Volume%20indicators+buttons/Volume3BarHighRes.png" />
          </image>
       </ImageView>
       <ImageView fx:id="GridOn" fitHeight="69.0" fitWidth="97.0" layoutX="309.0" layoutY="300.0" onMouseClicked="#GridOnPressed" pickOnBounds="true" preserveRatio="true">
          <image>
-            <Image url="@../ASSETS/settings%20buttons/grid%20buttons/grid%20button%20dark%20x4.png" />
+            <Image url="@../ASSETS/settings%20buttons/grid%20buttons/GridButtonDarkHighRes.png" />
          </image>
       </ImageView>
       <ImageView fx:id="Menu" fitHeight="60.0" fitWidth="118.0" layoutX="30.0" layoutY="22.0" onMouseClicked="#MenuPressed" pickOnBounds="true" preserveRatio="true">
          <image>
-            <Image url="@../ASSETS/menu%20titles/menu%20x4.png" />
+            <Image url="@../ASSETS/menu%20titles/MusicHighRes.png" />
          </image>
       </ImageView>
    </children>

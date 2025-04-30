@@ -84,22 +84,22 @@
        <!-- Settings button -->
        <ImageView id="i" fitHeight="87.0" fitWidth="94.0" layoutX="813.0" onMouseClicked="#SettingsButtonPressed" pickOnBounds="true" preserveRatio="true">
          <image>
-            <Image url="@../ASSETS/settings%20buttons/cog%20button/cog%20-%208%20teeth%20x4.png" />
+            <Image url="@../ASSETS/settings%20buttons/cog%20button/Cog8TeethHighRes.png" />
          </image>
       </ImageView>
       <ImageView fx:id="CardFaceMenu" fitHeight="150.0" fitWidth="200.0" layoutX="234.0" layoutY="145.0" pickOnBounds="true" preserveRatio="true">
          <image>
-            <Image url="@../ASSETS/CardMenus/SBRD%20x4.png" />
+            <Image url="@../ASSETS/CardMenus/SBRDHighRes.png" />
          </image>
       </ImageView>
       <ImageView fx:id="MoveMenu" fitHeight="150.0" fitWidth="200.0" layoutX="408.0" layoutY="145.0" pickOnBounds="true" preserveRatio="true">
          <image>
-            <Image url="@../ASSETS/CardMenus/MFRR%20card%20menu%20x4.png" />
+            <Image url="@../ASSETS/CardMenus/MFRRCardMenuHighRes.png" />
          </image>
       </ImageView>
       <ImageView fx:id="SelectMenu" fitHeight="150.0" fitWidth="200.0" layoutX="558.0" layoutY="145.0" pickOnBounds="true" preserveRatio="true">
          <image>
-            <Image url="@../ASSETS/CardMenus/Select%20cards%20x4.png" />
+            <Image url="@../ASSETS/CardMenus/SelectCardsHighRes.png" />
          </image>
       </ImageView>
 
