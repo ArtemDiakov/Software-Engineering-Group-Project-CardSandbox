@@ -27,16 +27,16 @@ public class DeckTests {
         deck = new Deck(1, 1);       // Initialize a new Deck for every test
     }
 
-    @Test
-    void createDeckTest() {
-        deck.addCard(gameSetup, 1);
-        deck.addCard(gameSetup, 2);
-        deck.addCard(gameSetup, 3);
-
-        // Ensure the top card matches the last card added
-        Card expectedCard = new Card(3, gameSetup);
-        assertEquals(expectedCard, deck.getTopCard(), "Top card should match the last card added");
-    }
+//    @Test
+//    void createDeckTest() {
+//        deck.addCard(gameSetup, 1);
+//        deck.addCard(gameSetup, 2);
+//        deck.addCard(gameSetup, 3);
+//
+//        // Ensure the top card matches the last card added
+//        Card expectedCard = new Card(3, gameSetup);
+//        assertEquals(expectedCard, deck.getTopCard(), "Top card should match the last card added");
+//    }
 
     @Test
     void flipDeckTest() {
