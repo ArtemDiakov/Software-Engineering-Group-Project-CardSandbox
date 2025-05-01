@@ -1,5 +1,5 @@
 Author: kes36
-Sprint: 10 (09/04/25)(Easter holiday Week 1)
+Sprint: 10 (09/04/25)(Easter holiday)
 
 Assigned actions
 ==============
@@ -11,9 +11,17 @@ Action 3: Assets for US18
 Hours: 1
 Action 4: Unit Testing for US18
 Hours: 1
+Action 5: Coding and implementing Card Face Menu.
+Hours: 2
+Action 6: Coding and implementing Move Menu.
+Hours: 1
+Action 7: Fixing Bugs throughout code
+Hours: 2
 Other Project Work
 ================
+Action 1: Attending Online Meeting
+Hours: 1
 Action 1: Fixing Main Game background and Updating Settings so it works with the Settings class
 Hours: 1
 
-Total hours: 6
+Total hours: 12
