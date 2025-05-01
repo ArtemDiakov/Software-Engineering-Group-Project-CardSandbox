@@ -6,16 +6,17 @@ Assigned actions
 
 Action 1: US8: Task 8.2: User interface
 
-Provided partial general responsive UI according to requirements.
+Provided partial general responsive UI according to requirements. As well as some tasks complete for US10,
+US11 and US6
 
-Hours: 6
+Hours: 12
 
 Action 2: PS18 Maintaining Sequence and UML diagrams
 
 Since I am in charge of sequence diagrams according to ATP3 there is supposed to be one sequence
 diagram per US. Therefore, I have separated one sequence diagram into multiple once, however  I was not
 able to make one per each US since some of them are correlated therefore I thought its suitable to
-have one sequence diagram represent actions of a few US.
+have one sequence diagram represent actions of a few US. Was done over the Easter break.
 
 Hours: 6
 
@@ -23,6 +24,7 @@ Action 3: PS19 Maintaining README file
 
 I have updated Readme file according to ATP3, now it contains more detailed explanation on set up.
 I also have added references for sound effects as well as some other card images and background images.
+Was done over the Easter break.
 
 Hours: 1
 
@@ -41,4 +43,4 @@ live communication with group members.
 
 Hours: 1
 
-Total hours:
+Total hours: 23
