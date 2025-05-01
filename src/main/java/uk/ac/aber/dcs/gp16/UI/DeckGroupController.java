@@ -12,6 +12,7 @@ import uk.ac.aber.dcs.gp16.System.Card;
 import uk.ac.aber.dcs.gp16.System.Deck;
 import javafx.geometry.Point2D;
 
+import javafx.scene.control.Label;
 import java.util.HashMap;
 import java.util.Map;
 
@@ -21,6 +22,8 @@ public class DeckGroupController {
     private Deck deck;
     public double Ypos;
     public double Xpos;
+    @FXML
+    private Label amountOfCards;
 
     public void setDeck(Deck deck) {
         this.deck = deck;
@@ -116,7 +119,16 @@ public class DeckGroupController {
 
     // NOTE NEED TO UPDATE CARD COUNT
     public void UpdateDeckVisually() {
-        deckRoot.setImage(deck.getTopCard().returnFacingImageOfCard());
+        if (deck.getCards().isEmpty()) {
+            // clear the image
+            deckRoot.setImage(null);
+            // hide the label
+            amountOfCards.setVisible(false);
+            System.out.println("Deck is empty; image cleared and label hidden.");
+        } else {
+            // Show the top card's image
+            deckRoot.setImage(deck.getTopCard().returnFacingImageOfCard());
+        }
     }
 
     public void revealDeck() {

@@ -321,48 +321,49 @@ public class CurrentGameMenuController extends BaseController {
     private void MoveTopCard(MouseEvent event) {
         System.out.println("MoveTopCard method called");
 
-        if (mostRecentlySelectedDeck != null && !mostRecentlySelectedDeck.getDeck().getCards().isEmpty()) {
-            // Get the top card from the selected deck
-            movedCard = mostRecentlySelectedDeck.getDeck().getTopCard();
-
-            // Create ImageView for the moving card
-            Image cardImage;
-            if (movedCard.getFlip()) {
-                cardImage = movedCard.getCardFront();
-            } else {
-                cardImage = movedCard.getCardBack();
-            }
-            movingCardNode = new ImageView(cardImage);
-            movingCardNode.setVisible(true);
-            movingCardNode.toFront();
-
-            // Get the initial position of the deck in scene coordinates
-            double deckSceneX = mostRecentlySelectedDeck.getDeckRoot().localToScene(0, 0).getX();
-            double deckSceneY = mostRecentlySelectedDeck.getDeckRoot().localToScene(0, 0).getY();
-
-            // Set the initial position of the moving card to be on top of the deck
-            movingCardNode.setLayoutX(deckSceneX);
-            movingCardNode.setLayoutY(deckSceneY);
-
-            // Add the moving card to the root
-            root.getChildren().add(movingCardNode);
-
-            // Calculate the mouse offset relative to the card's top-left corner
-            mouseOffsetX = event.getSceneX() - movingCardNode.getLayoutX();
-            mouseOffsetY = event.getSceneY() - movingCardNode.getLayoutY();
-
-            // Start following the mouse
-            root.setOnMouseMoved(this::handleMouseMoveToMove);
-            PauseTransition delay = new PauseTransition(Duration.millis(100));
-            delay.setOnFinished(e -> root.setOnMouseClicked(this::handleMouseClickToPlaceTopCard));
-            delay.play();
-
-            // Immediately remove the top card from the Deck (logic)
-            mostRecentlySelectedDeck.getDeck().removeTopCard();
-            // Immediately update the visual of the original deck
-            mostRecentlySelectedDeck.UpdateDeckVisually();
+        // 1) Guard: if no deck selected or deck is empty, do nothing
+        if (mostRecentlySelectedDeck == null || mostRecentlySelectedDeck.getDeck().getCards().isEmpty()) {
+            System.out.println("Cannot move: deck is empty or not selected!");
+            hideAllMenus();  // Optional: hide menus so user sees nothing happened
+            return;
         }
+
+        // 2) Now safe to grab the top card
+        movedCard = mostRecentlySelectedDeck.getDeck().getTopCard();
+
+        // 3) Create ImageView for the moving card
+        Image cardImage = movedCard.getFlip()
+                ? movedCard.getCardFront()
+                : movedCard.getCardBack();
+        movingCardNode = new ImageView(cardImage);
+        movingCardNode.setVisible(true);
+        movingCardNode.toFront();
+
+        // 4) Position the card at the deck’s location
+        double deckSceneX = mostRecentlySelectedDeck.getDeckRoot().localToScene(0, 0).getX();
+        double deckSceneY = mostRecentlySelectedDeck.getDeckRoot().localToScene(0, 0).getY();
+        movingCardNode.setLayoutX(deckSceneX);
+        movingCardNode.setLayoutY(deckSceneY);
+
+        // 5) Add it to the root for dragging
+        root.getChildren().add(movingCardNode);
+
+        // 6) Compute mouse offset for smooth dragging
+        mouseOffsetX = event.getSceneX() - deckSceneX;
+        mouseOffsetY = event.getSceneY() - deckSceneY;
+
+        // 7) Begin drag interactions
+        root.setOnMouseMoved(this::handleMouseMoveToMove);
+        PauseTransition delay = new PauseTransition(Duration.millis(100));
+        delay.setOnFinished(e -> root.setOnMouseClicked(this::handleMouseClickToPlaceTopCard));
+        delay.play();
+
+        // 8) Update deck (remove top card and update visuals)
+        mostRecentlySelectedDeck.getDeck().removeTopCard();
+        mostRecentlySelectedDeck.UpdateDeckVisually(); // Updates the deck’s visual root (the top card)
     }
+
+
 
 
     private void MoveDeck(MouseEvent event) {
@@ -422,18 +423,24 @@ public class CurrentGameMenuController extends BaseController {
             } catch (IOException e) {
                 System.err.println("Error loading DeckGroup.fxml: " + e.getMessage());
                 e.printStackTrace();
-                // Handle the error appropriately (e.g., show an alert)
             }
 
             System.out.println("Card placed in a new deck at X: " + dropX + ", Y: " + dropY);
-            root.getChildren().remove(movingCardNode); // Remove the moving card visual
-            movingCardNode = null; // Clear the moving card reference
-            movedCard = null; // Clear the stored moved card
+
+            // Remove the moving card visual completely and ensure it's cleared
+            if (movingCardNode != null) {
+                root.getChildren().remove(movingCardNode); // Remove the moving card visual
+                movingCardNode = null; // Clear the moving card reference
+                movedCard = null; // Clear the stored moved card
+                System.out.println("Moving card visual removed from root.");
+            }
         }
 
         // Re-enable click handling for deck selection
         root.setOnMouseClicked(this::handleRootMouseClick); // Reattach the root mouse click handler
     }
+
+
 
 
 
