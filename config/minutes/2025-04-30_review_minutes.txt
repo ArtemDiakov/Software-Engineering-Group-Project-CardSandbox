@@ -3,7 +3,7 @@ Meeting: Weekly Review Meeting
 Persons present: All project members except thn29, ryd15, ray13, kes36 (Out of Aberystwyth).
 Place and date of meeting: Hugh Owen Group Study Room 5, 30th April 2025.
 Author: Kacper Szymanczyk
-Version: 1.1
+Version: 1.0
 Circulation list:
 - ewb5: Ewan Begley
 - ard38: Artem Diakov	
