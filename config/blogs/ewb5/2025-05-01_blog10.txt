@@ -1,0 +1,38 @@
+Author: ewb5
+Sprint: 10 (01/05/25)
+
+Assigned actions
+==============
+
+Action 1: US9
+Hours : 3
+
+Other project work
+================
+Action: Attend group review meeting
+I have attended face-to-face meeting where we talked about the work that was done.
+Hours: 2
+
+Action: Created navigation for all menus
+Hours: 3
+
+Action: Refactored code for contorlers (mostly CurrentGameMenuController)
+Hours: 5
+
+Action: US7
+Did part of US7 allowing cards to be placed at the bottom
+Hours: 2
+
+Action: US8
+Fixed cards images in panel
+Hours: 1
+
+Action: US6
+Fixed very big sizes for panels however have not fine tuned the size. Also indenfitied where problems for placing on deck would be.
+Hours: 2
+
+Action: US5 Fixed the shuffling 
+Hours: 3
+
+Total hours: 21
+
