@@ -3,6 +3,7 @@ package uk.ac.aber.dcs.gp16.UI;
 import uk.ac.aber.dcs.gp16.System.Sounds;
 import uk.ac.aber.dcs.gp16.System.GameSetup;
 import uk.ac.aber.dcs.gp16.System.Settings;
+import uk.ac.aber.dcs.gp16.System.GameRecorder;
 
 public class BaseController {
     protected static GameSetup gameSetup;
@@ -11,6 +12,7 @@ public class BaseController {
     public static DeckGroupController closestDeckController; // I think this is a group of the decks inside the game but im unsure at this time (ewan)
 
     protected static Settings settings = createDefaultSettings();
+    protected static final GameRecorder recorder = new GameRecorder();
 
     private static Settings createDefaultSettings() {
         Settings s = new Settings();

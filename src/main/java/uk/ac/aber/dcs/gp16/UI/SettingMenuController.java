@@ -4,6 +4,15 @@ import javafx.fxml.FXML;
 import javafx.scene.image.ImageView;
 import javafx.scene.input.MouseEvent;
 import uk.ac.aber.dcs.gp16.System.Settings;
+import javafx.scene.control.Alert;  // For the Alert class
+import javafx.scene.control.Alert.AlertType;  // For Alert types
+import javafx.scene.control.ButtonType;  // For ButtonType (used in your Yes/No buttons)
+import javafx.scene.control.ButtonBar;
+import javafx.stage.FileChooser;
+import java.io.BufferedWriter;
+import java.io.File;
+import java.io.FileWriter;
+import java.io.IOException;
 
 public class SettingMenuController extends BaseController {
 
@@ -112,6 +121,8 @@ public class SettingMenuController extends BaseController {
         settings.setRecording(true);
         Pause.setVisible(true);
         play.setVisible(false);
+        recorder.startRecording();
+        BaseController.recorder.startRecording();
     }
 
     public void PausedClicked() {
@@ -119,7 +130,86 @@ public class SettingMenuController extends BaseController {
         settings.setRecording(false);
         Pause.setVisible(false);
         play.setVisible(true);
+        showSaveOrDiscardPopup();
+        BaseController.recorder.stopRecording();
+
     }
+    private void showSaveDiscardAlert() {
+        Alert alert = new Alert(AlertType.CONFIRMATION);
+        alert.setTitle("Save Recording");
+        alert.setHeaderText("Recording Finished");
+        alert.setContentText("Would you like to save your recording?");
+        alert.setContentText("Choose an option below:");
+
+
+        ButtonType saveButton = new ButtonType("Save");
+        ButtonType discardButton = new ButtonType("Discard");
+        ButtonType cancelButton = new ButtonType("Cancel", ButtonBar.ButtonData.CANCEL_CLOSE);
+
+
+        alert.getButtonTypes().setAll(saveButton, discardButton, cancelButton);
+
+
+        alert.showAndWait().ifPresent(response -> {
+            if (response == saveButton) {
+                // Trigger saving functionality here (e.g., save to a file)
+                saveRecordingToFile();
+            } else if (response == discardButton) {
+                // Discard the recording (e.g., delete the temporary file)
+                if (BaseController.recorder != null) {
+                    BaseController.recorder.discard();  // <-- Here
+                }
+
+
+            }
+        });
+    }
+
+
+    private void showSaveOrDiscardPopup() {
+        Alert alert = new Alert(Alert.AlertType.CONFIRMATION);
+        alert.setTitle("Save Recording");
+        alert.setHeaderText("Do you want to save the game recording?");
+        alert.setContentText("Choose an option below:");
+
+
+        ButtonType saveButton = new ButtonType("Save");
+        ButtonType discardButton = new ButtonType("Discard");
+        ButtonType cancelButton = new ButtonType("Cancel", ButtonBar.ButtonData.CANCEL_CLOSE);
+
+
+        alert.getButtonTypes().setAll(saveButton, discardButton, cancelButton);
+
+
+        alert.showAndWait().ifPresent(response -> {
+            if (response == saveButton) {
+                saveRecordingToFile();
+            } else if (response == discardButton) {
+                if (BaseController.recorder != null) {
+                    BaseController.recorder.discard();  // <-- Here
+                }
+            }
+        });
+    }
+    private void saveRecordingToFile() {
+        FileChooser fileChooser = new FileChooser();
+        fileChooser.setTitle("Save Recording");
+        fileChooser.getExtensionFilters().add(new FileChooser.ExtensionFilter("Video Files", "*.mp4", "*.avi"));
+        File file = fileChooser.showSaveDialog(play.getScene().getWindow());
+
+
+        if (file != null) {
+            try (BufferedWriter writer = new BufferedWriter(new FileWriter(file))) {
+                for (String line : BaseController.recorder.getActions()) {
+                    writer.write(line);
+                    writer.newLine();
+                }
+            } catch (IOException e) {
+                e.printStackTrace();
+            }
+        }
+    }
+
 
     @FXML
     public void SFXOnPressed(){
