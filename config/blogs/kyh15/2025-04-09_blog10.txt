@@ -1,5 +1,5 @@
 Author: kyh15
-Sprint: 10 (09/04/25)(Easter holiday Week 1)
+Sprint: 10 (09/04/25)
 
 Assigned actions
 ==============
@@ -13,15 +13,39 @@ Hours: 0
 
 Action 3: US7.4 Unit Testing 
 
-Hours: 0
+Hours: 3
 
 Action 4: US7.2 User Interface 
 
-Hours: 0
+Hours: 3
 
 Action 5: US7.1 Coding 
 
-Hours: 0
+Hours: 3
+
+Action 5: US6.1 Coding 
+
+Hours: 3
+
+Action 5: US6.2 User Interface 
+
+Hours: 3
+
+Action 5: US8.1 Coding 
+
+Hours: 2
+
+Action 5: US8.2 User Interface 
+
+Hours: 2
+
+Action 5: US11.1 Coding 
+
+Hours: 3
+
+Action 5: US11.2 User Interface 
+
+Hours: 3
 
 
 
@@ -29,4 +53,5 @@ Other Project Work
 ================
 
 
-Total hours: 0
+Total hours: 25
+
