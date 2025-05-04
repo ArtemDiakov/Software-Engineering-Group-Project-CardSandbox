@@ -1,0 +1,30 @@
+Author: kas149
+Sprint: 11 (07/05/25)
+
+Assigned actions
+==============
+
+Action 1: PS20 Create Maintenance Manual
+
+Hours: 0
+
+Action 2: DS2.4 Discussion of Key Data Structures
+
+Hours: 0
+
+Action 3: DS2.8 Quality Assurance Check
+
+Hours: 0
+
+Action 4: System Testing
+
+Hours: 0
+
+Other project work
+================
+
+Manage gitlab 
+
+Hours: 0
+
+Total hours: 0
