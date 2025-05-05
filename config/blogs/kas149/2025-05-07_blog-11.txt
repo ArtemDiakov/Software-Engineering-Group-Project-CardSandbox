@@ -27,4 +27,8 @@ Manage gitlab
 
 Hours: 0
 
+Attended internal meeting for Sprint Review
+
+Hours: 0
+
 Total hours: 0
