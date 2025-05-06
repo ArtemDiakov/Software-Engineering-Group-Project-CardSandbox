@@ -8,8 +8,9 @@ This project is a card manipulation game where players can shuffle, move, flip, 
 2. Team
 3. Current Status
 4. Setting Up the Project
-5. Credits for Sources
-6. License
+5. Running Unit Tests
+6. Credits for Sources
+7. License
 
 ## Project Description
 
@@ -42,35 +43,27 @@ The uk.ac.aber.dcs.gp16.System.Card Manipulation Game allows players to interact
 - **Completed:**
     - DS1: UI preview (in slides) for US1-18
     - DS2: deployment diagram, package diagram, sequence diagram and pseudo code
-    - US1: complete coding logic and UI
-    - US2: complete coding logic and UI
-    - US3: complete coding logic and UI
-    - US4: complete coding logic and UI
+    - US1: complete coding logic and UI, unit testing, system testing
+    - US2: complete coding logic and UI, unit testing, system testing
+    - US3: complete coding logic and UI, unit testing, system testing
+    - US4: complete coding logic and UI, unit testing, system testing
     - US5: complete coding logic
     - US6: system test is written up but not tested
-    - US9: partial coding logic
-    - US10: partial coding logic
-    - US11: partial coding logic
-    - US12: partial UI
-    - US13: partial UI
+    - US7: partial coding logic and UI, system testing 
+    - US8: partial coding logic and UI, system testing
+    - US9: partial coding logic and UI, system testing
+    - US10: partial coding logic and UI, system testing
+    - US11: partial coding logic and UI, system testing
+    - US12: partial coding logic and UI, system testing
+    - US13: partial coding logic and UI, system testing
+    - US18: complete coding logic and UI, unit testing, system testing
+  
 - **In Progress:**
     - DS2: UML diagram, Discussion of key data structures, Table mapping user stories, State diagram
-    - US1: unit testing, system testing
-    - US2: unit testing, system testing
-    - US3: unit testing, system testing
-    - US4: unit testing, system testing
-    - US5: UI, unit testing, system testing
-    - US6: coding, UI, unit testing, system testing
-    - US7: coding, UI, unit testing, system testing
-    - US8: coding, UI, unit testing, system testing
-    - US9: UI, unit testing, system testing
-    - US10: UI, unit testing, system testing
-    - US11: UI, unit testing, system testing
-    - US12: coding, UI, unit testing, system testing
-    - US13: coding, UI, unit testing, system testing
+    - Final report
 
 - **Upcoming:**
-    - US14-US18
+  - no further updates
 
 ### Setting Up the Project
 
@@ -89,6 +82,21 @@ The uk.ac.aber.dcs.gp16.System.Card Manipulation Game allows players to interact
 4. Confirm that Java is installed and configured in IntelliJ. If it is not, download it from the official JDK website and add it in **Project Structure > SDKs**.
 
 5. Once Maven has finished resolving dependencies and indexing is complete, you can build and run the project using IntelliJ's **Run** button.
+
+## Running Unit Tests
+
+All unit tests are located in:  
+`src/test/java/uk/ac/aber/dsc/gp16/System/`
+
+### Recommended (Using IntelliJ IDEA)
+
+Tests are easiest to run directly inside IntelliJ:
+
+1. Navigate to any test class or method.
+2. Click the green **Run** icon next to the class or method, or right-click the file and choose **Run**.
+3. IntelliJ takes care of JavaFX and classpath handling automatically.
+
+> **Note**: This is the recommended way, especially for tests involving JavaFX components, as Maven may cause issues with JavaFX initialization.
 
 ## Credits for Sources
 
