@@ -19,7 +19,7 @@ Hours: 3
 Other project work
 ================
 
-Manage gitlab 
+Manage gitlab & minutes
 
 Hours: 1
 
