@@ -12,23 +12,19 @@ Action 2: DS2.4 Discussion of Key Data Structures
 
 Hours: 0
 
-Action 3: DS2.8 Quality Assurance Check
+Action 3: System Testing US15,US16,US17. Plus checking and completing all other system tests that have not been done.
 
-Hours: 0
-
-Action 4: System Testing
-
-Hours: 0
+Hours: 3
 
 Other project work
 ================
 
 Manage gitlab 
 
-Hours: 0
+Hours: 1
 
 Attended internal meeting for Sprint Review
 
-Hours: 0
+Hours: 2
 
-Total hours: 0
+Total hours: 6
