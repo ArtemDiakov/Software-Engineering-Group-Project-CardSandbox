@@ -1,0 +1,41 @@
+Author: ard38
+Sprint: 11 (07/05/25)
+
+Assigned actions
+==============
+
+Action 1: US8, US9, US10, US11, US14 System testing
+
+I performed system testing on already written up tests mentioned above.
+
+Hours: 1
+
+Action 2: PS21 create Final Report
+
+After Ewan has created the report, I filled in information in weekly history of sprints
+as well as feedback on Ewan's performance.
+
+Hours: 3
+
+Action 3: PS19 Maintaining README file
+
+I have updated Readme file Current status as well as How to run unit tests sections.
+
+Hours: 1
+
+
+Other project work
+================
+Action: Attend group review meeting
+
+I have attended face-to-face meeting, and we have sorted out things like: leftover system tests,
+DS2 leftover/missed documentation(state diagrams, DS2.4, DS2.5), final report and maintenance manual.
+
+Hours: 2
+
+Action: Coordinating work among group members, monitoring quality of work and other
+live communication with group members.
+
+Hours: 1
+
+Total hours: 8
