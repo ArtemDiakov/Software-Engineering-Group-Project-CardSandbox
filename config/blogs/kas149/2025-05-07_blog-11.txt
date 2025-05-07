@@ -6,7 +6,7 @@ Assigned actions
 
 Action 1: PS20 Create Maintenance Manual
 
-Hours: 0
+Hours: 1
 
 Action 2: DS2.4 Discussion of Key Data Structures
 
@@ -27,4 +27,4 @@ Attended internal meeting for Sprint Review
 
 Hours: 2
 
-Total hours: 6
+Total hours: 7
