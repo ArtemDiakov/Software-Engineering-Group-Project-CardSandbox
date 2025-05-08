@@ -1,0 +1,19 @@
+Author: kyh15
+Sprint: 11 (07/05/25)
+
+Assigned actions
+==============
+Action 1: Maintenance Manual development
+
+Hours: 5
+
+Action 2: New state Diagram addition
+
+Hours: 1
+
+
+Other Project Work
+================
+
+
+Total hours: 6
